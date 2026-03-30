@@ -1,0 +1,854 @@
+[
+  {
+    "id": 1,
+    "en": "Citizens",
+    "vi": "Công dân",
+    "category": "Civics"
+  },
+  {
+    "id": 2,
+    "en": "People",
+    "vi": "Người dân",
+    "category": "Civics"
+  },
+  {
+    "id": 3,
+    "en": "President of the United States",
+    "vi": "Tổng thống Hoa Kỳ",
+    "category": "Government"
+  },
+  {
+    "id": 4,
+    "en": "Vice President",
+    "vi": "Phó Tổng thống",
+    "category": "Government"
+  },
+  {
+    "id": 5,
+    "en": "U.S. Representatives",
+    "vi": "Đại diện Hoa Kỳ",
+    "category": "Government"
+  },
+  {
+    "id": 6,
+    "en": "U.S. Senators",
+    "vi": "Thượng nghị sĩ Hoa Kỳ",
+    "category": "Government"
+  },
+  {
+    "id": 7,
+    "en": "Supreme Court",
+    "vi": "Tòa án Tối cao",
+    "category": "Government"
+  },
+  {
+    "id": 8,
+    "en": "Congress",
+    "vi": "Quốc hội",
+    "category": "Government"
+  },
+  {
+    "id": 9,
+    "en": "Cabinet",
+    "vi": "Nội các",
+    "category": "Government"
+  },
+  {
+    "id": 10,
+    "en": "Governor",
+    "vi": "Thống đốc",
+    "category": "Government"
+  },
+  {
+    "id": 11,
+    "en": "Executive branch",
+    "vi": "Nhánh hành pháp",
+    "category": "Government"
+  },
+  {
+    "id": 12,
+    "en": "Judicial branch",
+    "vi": "Nhánh tư pháp",
+    "category": "Government"
+  },
+  {
+    "id": 13,
+    "en": "Speaker of the House of Representatives",
+    "vi": "Chủ tịch Hạ viện",
+    "category": "Government"
+  },
+  {
+    "id": 14,
+    "en": "Chief Justice",
+    "vi": "Chánh án",
+    "category": "Government"
+  },
+  {
+    "id": 15,
+    "en": "Federal Courts",
+    "vi": "Tòa án Liên bang",
+    "category": "Government"
+  },
+  {
+    "id": 16,
+    "en": "Federal judges",
+    "vi": "Thẩm phán liên bang",
+    "category": "Government"
+  },
+  {
+    "id": 17,
+    "en": "Justices",
+    "vi": "Thẩm phán",
+    "category": "Government"
+  },
+  {
+    "id": 18,
+    "en": "Freedom of expression/speech",
+    "vi": "Tự do ngôn luận",
+    "category": "Rights"
+  },
+  {
+    "id": 19,
+    "en": "Freedom of assembly",
+    "vi": "Tự do hội họp",
+    "category": "Rights"
+  },
+  {
+    "id": 20,
+    "en": "Right to bear arms",
+    "vi": "Quyền mang vũ khí",
+    "category": "Rights"
+  },
+  {
+    "id": 21,
+    "en": "Power",
+    "vi": "Quyền lực",
+    "category": "Government"
+  },
+  {
+    "id": 22,
+    "en": "Commander in Chief",
+    "vi": "Tổng Tư lệnh",
+    "category": "Government"
+  },
+  {
+    "id": 23,
+    "en": "Signs bills into law",
+    "vi": "Ký dự luật thành luật",
+    "category": "Government"
+  },
+  {
+    "id": 24,
+    "en": "Vetoes",
+    "vi": "Phủ quyết",
+    "category": "Government"
+  },
+  {
+    "id": 25,
+    "en": "Enforces laws",
+    "vi": "Thi hành luật",
+    "category": "Government"
+  },
+  {
+    "id": 26,
+    "en": "Appoints",
+    "vi": "Bổ nhiệm",
+    "category": "Government"
+  },
+  {
+    "id": 27,
+    "en": "Advises",
+    "vi": "Tư vấn",
+    "category": "Government"
+  },
+  {
+    "id": 28,
+    "en": "Reviews",
+    "vi": "Xem xét",
+    "category": "Government"
+  },
+  {
+    "id": 29,
+    "en": "Resolves disputes",
+    "vi": "Giải quyết tranh chấp",
+    "category": "Government"
+  },
+  {
+    "id": 30,
+    "en": "Term(s)",
+    "vi": "Nhiệm kỳ",
+    "category": "Government"
+  },
+  {
+    "id": 31,
+    "en": "Electoral College",
+    "vi": "Đoàn Bầu cử",
+    "category": "Government"
+  },
+  {
+    "id": 32,
+    "en": "Popular election",
+    "vi": "Bầu cử phổ thông",
+    "category": "Government"
+  },
+  {
+    "id": 33,
+    "en": "(Congressional) district",
+    "vi": "Khu vực (quốc hội)",
+    "category": "Government"
+  },
+  {
+    "id": 34,
+    "en": "Equal representation",
+    "vi": "Đại diện bình đẳng",
+    "category": "Government"
+  },
+  {
+    "id": 35,
+    "en": "Public opinion",
+    "vi": "Dư luận công chúng",
+    "category": "Civics"
+  },
+  {
+    "id": 36,
+    "en": "Population",
+    "vi": "Dân số",
+    "category": "Geography"
+  },
+  {
+    "id": 37,
+    "en": "Original states",
+    "vi": "Tiểu bang ban đầu",
+    "category": "History"
+  },
+  {
+    "id": 38,
+    "en": "Capital",
+    "vi": "Thủ phủ",
+    "category": "Geography"
+  },
+  {
+    "id": 39,
+    "en": "Territory",
+    "vi": "Lãnh thổ",
+    "category": "Geography"
+  },
+  {
+    "id": 40,
+    "en": "Founding document",
+    "vi": "Văn kiện sáng lập",
+    "category": "History"
+  },
+  {
+    "id": 41,
+    "en": "The Federalist Papers",
+    "vi": "Các Bài viết Liên bang",
+    "category": "History"
+  },
+  {
+    "id": 42,
+    "en": "22nd Amendment",
+    "vi": "Tu chính án thứ 22",
+    "category": "Government"
+  },
+  {
+    "id": 43,
+    "en": "10th Amendment",
+    "vi": "Tu chính án thứ 10",
+    "category": "Government"
+  },
+  {
+    "id": 44,
+    "en": "Federal departments and agencies",
+    "vi": "Các bộ và cơ quan liên bang",
+    "category": "Government"
+  },
+  {
+    "id": 45,
+    "en": "Secretary (of a department)",
+    "vi": "Bộ trưởng",
+    "category": "Government"
+  },
+  {
+    "id": 46,
+    "en": "Secretary of State",
+    "vi": "Bộ trưởng Ngoại giao",
+    "category": "Government"
+  },
+  {
+    "id": 47,
+    "en": "Secretary of the Treasury",
+    "vi": "Bộ trưởng Tài chính",
+    "category": "Government"
+  },
+  {
+    "id": 48,
+    "en": "Director/Administrator",
+    "vi": "Giám đốc",
+    "category": "Government"
+  },
+  {
+    "id": 49,
+    "en": "Representative",
+    "vi": "Đại diện",
+    "category": "Government"
+  },
+  {
+    "id": 50,
+    "en": "Nonvoting Delegates",
+    "vi": "Đại biểu không có quyền bỏ phiếu",
+    "category": "Government"
+  },
+  {
+    "id": 51,
+    "en": "Resident Commissioners",
+    "vi": "Ủy viên Thường trú",
+    "category": "Government"
+  },
+  {
+    "id": 52,
+    "en": "Seats (positions)",
+    "vi": "Ghế",
+    "category": "Government"
+  },
+  {
+    "id": 53,
+    "en": "Case",
+    "vi": "Vụ án",
+    "category": "Government"
+  },
+  {
+    "id": 54,
+    "en": "For life/Lifetime",
+    "vi": "Suốt đời",
+    "category": "Government"
+  },
+  {
+    "id": 55,
+    "en": "Retirement",
+    "vi": "Nghỉ hưu",
+    "category": "Government"
+  },
+  {
+    "id": 56,
+    "en": "Independent",
+    "vi": "Độc lập",
+    "category": "Government"
+  },
+  {
+    "id": 57,
+    "en": "Limit influence",
+    "vi": "Hạn chế ảnh hưởng",
+    "category": "Government"
+  },
+  {
+    "id": 58,
+    "en": "Too powerful",
+    "vi": "Quá mạnh",
+    "category": "Government"
+  },
+  {
+    "id": 59,
+    "en": "Becomes",
+    "vi": "Trở thành",
+    "category": "General"
+  },
+  {
+    "id": 60,
+    "en": "Can no longer serve",
+    "vi": "Không thể phục vụ nữa",
+    "category": "Government"
+  },
+  {
+    "id": 61,
+    "en": "Print paper money",
+    "vi": "In tiền giấy",
+    "category": "Government"
+  },
+  {
+    "id": 62,
+    "en": "Mint coins",
+    "vi": "Đúc tiền xu",
+    "category": "Government"
+  },
+  {
+    "id": 63,
+    "en": "Declare war",
+    "vi": "Tuyên chiến",
+    "category": "Government"
+  },
+  {
+    "id": 64,
+    "en": "Make treaties",
+    "vi": "Ký kết hiệp ước",
+    "category": "Government"
+  },
+  {
+    "id": 65,
+    "en": "Foreign policy",
+    "vi": "Chính sách đối ngoại",
+    "category": "Government"
+  },
+  {
+    "id": 66,
+    "en": "Provide education/schooling",
+    "vi": "Cung cấp giáo dục",
+    "category": "Government"
+  },
+  {
+    "id": 67,
+    "en": "Police",
+    "vi": "Cảnh sát",
+    "category": "Government"
+  },
+  {
+    "id": 68,
+    "en": "Fire departments",
+    "vi": "Sở cứu hỏa",
+    "category": "Government"
+  },
+  {
+    "id": 69,
+    "en": "Driver's license",
+    "vi": "Bằng lái xe",
+    "category": "Government"
+  },
+  {
+    "id": 70,
+    "en": "Zoning",
+    "vi": "Phân vùng",
+    "category": "Government"
+  },
+  {
+    "id": 71,
+    "en": "Local government",
+    "vi": "Chính quyền địa phương",
+    "category": "Government"
+  },
+  {
+    "id": 72,
+    "en": "Jury",
+    "vi": "Bồi thẩm đoàn",
+    "category": "Government"
+  },
+  {
+    "id": 73,
+    "en": "Petition",
+    "vi": "Kiến nghị",
+    "category": "Rights"
+  },
+  {
+    "id": 74,
+    "en": "Goes against",
+    "vi": "Vi phạm",
+    "category": "Government"
+  },
+  {
+    "id": 75,
+    "en": "Loyalty",
+    "vi": "Lòng trung thành",
+    "category": "Civics"
+  },
+  {
+    "id": 76,
+    "en": "Pledge of Allegiance",
+    "vi": "Tuyên thệ lòng trung thành",
+    "category": "Civics"
+  },
+  {
+    "id": 77,
+    "en": "Oath of Allegiance",
+    "vi": "Lời tuyên thệ trung thành",
+    "category": "Civics"
+  },
+  {
+    "id": 78,
+    "en": "Give up",
+    "vi": "Từ bỏ",
+    "category": "Civics"
+  },
+  {
+    "id": 79,
+    "en": "Naturalize",
+    "vi": "Nhập tịch",
+    "category": "Civics"
+  },
+  {
+    "id": 80,
+    "en": "Derive citizenship",
+    "vi": "Nhận quyền công dân",
+    "category": "Civics"
+  },
+  {
+    "id": 81,
+    "en": "Civic participation",
+    "vi": "Sự tham gia công dân",
+    "category": "Civics"
+  },
+  {
+    "id": 82,
+    "en": "Political party",
+    "vi": "Đảng chính trị",
+    "category": "Civics"
+  },
+  {
+    "id": 83,
+    "en": "Campaign",
+    "vi": "Chiến dịch",
+    "category": "Civics"
+  },
+  {
+    "id": 84,
+    "en": "Pay taxes",
+    "vi": "Đóng thuế",
+    "category": "Civics"
+  },
+  {
+    "id": 85,
+    "en": "Federal taxes",
+    "vi": "Thuế liên bang",
+    "category": "Civics"
+  },
+  {
+    "id": 86,
+    "en": "Poll tax",
+    "vi": "Thuế bầu cử",
+    "category": "History"
+  },
+  {
+    "id": 87,
+    "en": "Fund",
+    "vi": "Tài trợ",
+    "category": "Government"
+  },
+  {
+    "id": 88,
+    "en": "Civic duty",
+    "vi": "Nghĩa vụ công dân",
+    "category": "Civics"
+  },
+  {
+    "id": 89,
+    "en": "Selective Service",
+    "vi": "Dịch vụ Tuyển chọn",
+    "category": "Civics"
+  },
+  {
+    "id": 90,
+    "en": "Draft (military)",
+    "vi": "Tuyển quân",
+    "category": "Civics"
+  },
+  {
+    "id": 91,
+    "en": "American Revolution",
+    "vi": "Cách mạng Mỹ",
+    "category": "History"
+  },
+  {
+    "id": 92,
+    "en": "Revolutionary War",
+    "vi": "Chiến tranh Cách mạng",
+    "category": "History"
+  },
+  {
+    "id": 93,
+    "en": "Civil War",
+    "vi": "Nội chiến",
+    "category": "History"
+  },
+  {
+    "id": 94,
+    "en": "War of 1812",
+    "vi": "Chiến tranh năm 1812",
+    "category": "History"
+  },
+  {
+    "id": 95,
+    "en": "Mexican-American War",
+    "vi": "Chiến tranh Mỹ-Mexico",
+    "category": "History"
+  },
+  {
+    "id": 96,
+    "en": "Spanish-American War",
+    "vi": "Chiến tranh Tây Ban Nha-Mỹ",
+    "category": "History"
+  },
+  {
+    "id": 97,
+    "en": "Battle",
+    "vi": "Trận",
+    "category": "History"
+  },
+  {
+    "id": 98,
+    "en": "Surrender",
+    "vi": "Đầu hàng",
+    "category": "History"
+  },
+  {
+    "id": 99,
+    "en": "Win independence",
+    "vi": "Giành độc lập",
+    "category": "History"
+  },
+  {
+    "id": 100,
+    "en": "Colonists",
+    "vi": "Người thực dân",
+    "category": "History"
+  },
+  {
+    "id": 101,
+    "en": "Taxation without representation",
+    "vi": "Đánh thuế mà không có đại diện",
+    "category": "History"
+  },
+  {
+    "id": 102,
+    "en": "Quartering",
+    "vi": "Đóng quân",
+    "category": "History"
+  },
+  {
+    "id": 103,
+    "en": "Self-government",
+    "vi": "Chính quyền tự trị",
+    "category": "History"
+  },
+  {
+    "id": 104,
+    "en": "Boston Massacre",
+    "vi": "Thảm sát Boston",
+    "category": "History"
+  },
+  {
+    "id": 105,
+    "en": "Boston Tea Party",
+    "vi": "Tiệc trà Boston",
+    "category": "History"
+  },
+  {
+    "id": 106,
+    "en": "Act",
+    "vi": "Đạo luật",
+    "category": "History"
+  },
+  {
+    "id": 107,
+    "en": "Statute",
+    "vi": "Đạo luật",
+    "category": "History"
+  },
+  {
+    "id": 108,
+    "en": "Adopted",
+    "vi": "Thông qua",
+    "category": "History"
+  },
+  {
+    "id": 109,
+    "en": "Passage/passing",
+    "vi": "Thông qua",
+    "category": "History"
+  },
+  {
+    "id": 110,
+    "en": "Crossing",
+    "vi": "Băng qua",
+    "category": "History"
+  },
+  {
+    "id": 111,
+    "en": "Emancipation Proclamation",
+    "vi": "Tuyên ngôn Giải phóng",
+    "category": "History"
+  },
+  {
+    "id": 112,
+    "en": "Freed the slaves",
+    "vi": "Giải phóng nô lệ",
+    "category": "History"
+  },
+  {
+    "id": 113,
+    "en": "Slaves",
+    "vi": "Nô lệ",
+    "category": "History"
+  },
+  {
+    "id": 114,
+    "en": "North and South",
+    "vi": "Miền Bắc và miền Nam",
+    "category": "History"
+  },
+  {
+    "id": 115,
+    "en": "Confederacy/Confederate states",
+    "vi": "Liên minh miền Nam",
+    "category": "History"
+  },
+  {
+    "id": 116,
+    "en": "Saved/preserved the Union",
+    "vi": "Cứu/Bảo tồn Liên bang",
+    "category": "History"
+  },
+  {
+    "id": 117,
+    "en": "Gettysburg Address",
+    "vi": "Diễn văn Gettysburg",
+    "category": "History"
+  },
+  {
+    "id": 118,
+    "en": "March",
+    "vi": "Cuộc hành quân",
+    "category": "History"
+  },
+  {
+    "id": 119,
+    "en": "Assassinated",
+    "vi": "Ám sát",
+    "category": "History"
+  },
+  {
+    "id": 120,
+    "en": "Father of Our Country",
+    "vi": "Cha đẻ của Đất nước",
+    "category": "History"
+  },
+  {
+    "id": 121,
+    "en": "Father of the Constitution",
+    "vi": "Cha đẻ của Hiến pháp",
+    "category": "History"
+  },
+  {
+    "id": 122,
+    "en": "Continental Army",
+    "vi": "Quân đội Lục địa",
+    "category": "History"
+  },
+  {
+    "id": 123,
+    "en": "Continental Congress",
+    "vi": "Quốc hội Lục địa",
+    "category": "History"
+  },
+  {
+    "id": 124,
+    "en": "Constitutional Convention",
+    "vi": "Hội nghị Hiến pháp",
+    "category": "History"
+  },
+  {
+    "id": 125,
+    "en": "Writer",
+    "vi": "Tác giả",
+    "category": "History"
+  },
+  {
+    "id": 126,
+    "en": "Writers",
+    "vi": "Tác giả",
+    "category": "History"
+  },
+  {
+    "id": 127,
+    "en": "Doubled the size",
+    "vi": "Tăng gấp đôi diện tích",
+    "category": "History"
+  },
+  {
+    "id": 128,
+    "en": "Louisiana Purchase",
+    "vi": "Mua Louisiana",
+    "category": "History"
+  },
+  {
+    "id": 129,
+    "en": "Founded",
+    "vi": "Sáng lập",
+    "category": "History"
+  },
+  {
+    "id": 130,
+    "en": "Aide",
+    "vi": "Phụ tá",
+    "category": "History"
+  },
+  {
+    "id": 131,
+    "en": "Free public libraries",
+    "vi": "Thư viện công cộng miễn phí",
+    "category": "History"
+  },
+  {
+    "id": 132,
+    "en": "Postmaster General",
+    "vi": "Tổng Giám đốc Bưu điện",
+    "category": "History"
+  },
+  {
+    "id": 133,
+    "en": "Inventor",
+    "vi": "Nhà phát minh",
+    "category": "History"
+  },
+  {
+    "id": 134,
+    "en": "Diplomat",
+    "vi": "Nhà ngoại giao",
+    "category": "History"
+  },
+  {
+    "id": 135,
+    "en": "Chief diplomat",
+    "vi": "Nhà ngoại giao trưởng",
+    "category": "Government"
+  },
+  {
+    "id": 136,
+    "en": "American Indians / Native Americans",
+    "vi": "Người Mỹ da đỏ / Thổ dân Mỹ",
+    "category": "History"
+  },
+  {
+    "id": 137,
+    "en": "Political liberty",
+    "vi": "Tự do chính trị",
+    "category": "History"
+  },
+  {
+    "id": 138,
+    "en": "Economic opportunity",
+    "vi": "Cơ hội kinh tế",
+    "category": "History"
+  },
+  {
+    "id": 139,
+    "en": "Persecution",
+    "vi": "Bức hại",
+    "category": "History"
+  },
+  {
+    "id": 140,
+    "en": "Compromise",
+    "vi": "Sự thỏa hiệp",
+    "category": "History"
+  },
+  {
+    "id": 141,
+    "en": "The Great Compromise",
+    "vi": "Thỏa hiệp Vĩ đại",
+    "category": "History"
+  },
+  {
+    "id": 142,
+    "en": "Name (as a command)",
+    "vi": "Kể tên",
+    "category": "General"
+  }
+]

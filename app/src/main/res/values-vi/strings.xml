@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CitiPrep</string>
+
+    <!-- Main Navigation -->
+    <string name="home">Trang chủ</string>
+    <string name="quiz">Bài kiểm tra</string>
+    <string name="practice">Luyện tập</string>
+    <string name="study_modules">Mô-đun học tập</string>
+    <string name="progress">Tiến độ</string>
+    <string name="settings">Cài đặt</string>
+    <string name="about">Về ứng dụng</string>
+
+    <!-- Quiz/Test Types -->
+    <string name="writing_test">Bài kiểm tra viết</string>
+    <string name="reading_test">Bài kiểm tra đọc</string>
+    <string name="civics_test">Bài kiểm tra Công dân</string>
+    <string name="practice_test">Bài kiểm tra thực hành</string>
+    <string name="mock_exam">Kỳ thi mô phỏng</string>
+    <string name="flash_cards">Thẻ ghi nhớ</string>
+
+    <!-- Test Content -->
+    <string name="question">Câu hỏi</string>
+    <string name="questions">Các câu hỏi</string>
+    <string name="answer">Câu trả lời</string>
+    <string name="answers">Các câu trả lời</string>
+    <string name="correct_answer">Câu trả lời đúng</string>
+    <string name="your_answer">Câu trả lời của bạn</string>
+    <string name="explanation">Giải thích</string>
+    <string name="hint">Gợi ý</string>
+
+    <!-- Actions -->
+    <string name="start">Bắt đầu</string>
+    <string name="start_practice">Bắt đầu luyện tập</string>
+    <string name="continue_btn">Tiếp tục</string>
+    <string name="next">Tiếp theo</string>
+    <string name="previous">Trước đó</string>
+    <string name="submit">Gửi</string>
+    <string name="finish">Hoàn thành</string>
+    <string name="retry">Thử lại</string>
+    <string name="review">Xem xét</string>
+    <string name="skip">Bỏ qua</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="apply">Apply</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="confirm">Xác nhận</string>
+    <string name="close">Đóng</string>
+    <string name="back">Quay lại</string>
+
+    <!-- Results -->
+    <string name="score">Điểm</string>
+    <string name="results">Kết quả</string>
+    <string name="correct">Đúng</string>
+    <string name="incorrect">Sai</string>
+    <string name="passed">Đạt</string>
+    <string name="failed">Không đạt</string>
+    <string name="completion">Hoàn thành</string>
+    <string name="accuracy">Độ chính xác</string>
+    <string name="time_spent">Thời gian dành</string>
+    <string name="attempts">Lần thử</string>
+
+    <!-- Categories -->
+    <string name="category">Danh mục</string>
+    <string name="categories">Các danh mục</string>
+    <string name="government">Chính phủ</string>
+    <string name="history">Lịch sử</string>
+    <string name="geography">Địa lý</string>
+    <string name="rights">Quyền lợi</string>
+    <string name="civics">Kiến thức công dân</string>
+    <string name="all_categories">Tất cả danh mục</string>
+
+    <!-- Versions -->
+    <string name="version_2008">Phiên bản 2008</string>
+    <string name="version_2025">Phiên bản 2025</string>
+    <string name="test_version">Phiên bản kiểm tra</string>
+
+    <!-- Language -->
+    <string name="language">Ngôn ngữ</string>
+    <string name="english">Tiếng Anh</string>
+    <string name="vietnamese">Tiếng Việt</string>
+    <string name="select_language">Chọn ngôn ngữ</string>
+
+    <!-- Study Materials -->
+    <string name="vocabulary">Từ vựng</string>
+    <string name="sentences">Câu</string>
+    <string name="bookmarks">Dấu trang</string>
+    <string name="favorites">Yêu thích</string>
+    <string name="notes">Ghi chú</string>
+    <string name="study_guide">Hướng dẫn học tập</string>
+
+    <!-- Progress Tracking -->
+    <string name="statistics">Thống kê</string>
+    <string name="history_label">Lịch sử</string>
+    <string name="achievements">Thành tựu</string>
+    <string name="streak">Chuỗi liên tiếp</string>
+    <string name="total_questions">Tổng cộng câu hỏi</string>
+    <string name="questions_answered">Câu hỏi đã trả lời</string>
+    <string name="best_score">Điểm cao nhất</string>
+    <string name="average_score">Điểm trung bình</string>
+    <string name="completed">Hoàn thành</string>
+    <string name="study_in_progress">Đang học</string>
+
+    <!-- Settings -->
+    <string name="preferences">Tùy chọn</string>
+    <string name="notifications">Thông báo</string>
+    <string name="sound">Âm thanh</string>
+    <string name="vibration">Rung</string>
+    <string name="theme">Chủ đề</string>
+    <string name="font_size">Kích thước phông chữ</string>
+    <string name="auto_play">Tự động phát</string>
+
+    <!-- Time -->
+    <string name="time">Thời gian</string>
+    <string name="timer">Bộ đếm giờ</string>
+    <string name="duration">Thời lượng</string>
+    <string name="seconds">Giây</string>
+    <string name="minutes">Phút</string>
+    <string name="hours">Giờ</string>
+    <string name="days">Ngày</string>
+
+    <!-- Status Messages -->
+    <string name="loading">Đang tải…</string>
+    <string name="no_data">Không có dữ liệu</string>
+    <string name="error">Lỗi</string>
+    <string name="success">Thành công</string>
+    <string name="warning">Cảnh báo</string>
+    <string name="try_again">Thử lại</string>
+    <string name="coming_soon">Sắp ra mắt</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty">Độ khó</string>
+    <string name="easy">Dễ</string>
+    <string name="medium">Trung bình</string>
+    <string name="hard">Khó</string>
+
+    <!-- Search & Filter -->
+    <string name="search">Tìm kiếm</string>
+    <string name="filter">Lọc</string>
+    <string name="sort">Sắp xếp</string>
+    <string name="sort_by">Sắp xếp theo</string>
+    <string name="filter_by">Lọc theo</string>
+
+    <!-- Misc -->
+    <string name="total">Tổng cộng</string>
+    <string name="of">của</string>
+    <string name="clear">Xóa</string>
+    <string name="reset">Đặt lại</string>
+    <string name="share">Chia sẻ</string>
+    <string name="help">Trợ giúp</string>
+    <string name="feedback">Phản hồi</string>
+    <string name="rate_app">Đánh giá ứng dụng</string>
+    <string name="privacy_policy">Chính sách bảo mật</string>
+    <string name="terms_of_service">Điều khoản dịch vụ</string>
+
+    <!-- Question screen -->
+    <string name="start_auto_play">Bắt đầu tự động phát</string>
+    <string name="stop_auto_play">Dừng tự động phát</string>
+    <string name="previous_page">Trang trước</string>
+    <string name="next_page">Trang tiếp</string>
+    <string name="page_x_of_y_showing_z">Trang %1$d / %2$d • Hiển thị %3$d câu hỏi</string>
+    <string name="question_number">Câu hỏi #%1$d</string>
+    <string name="toggle_translations">Bật/tắt bản dịch</string>
+    <string name="play_question_audio">Phát âm thanh câu hỏi</string>
+    <string name="play_answer_audio">Phát âm thanh câu trả lời</string>
+    <string name="translation_label">Bản dịch:</string>
+    <string name="answer_label">Câu trả lời:</string>
+
+    <!-- Generic -->
+    <string name="unknown_error">Lỗi không xác định</string>
+    <string name="mastered">Đã nắm vững</string>
+    <string name="flashcard_progress">Tiến độ Thẻ ghi nhớ</string>
+    <string name="cards_reviewed_due_today">%1$d thẻ đã xem xét • %2$d cần xem hôm nay</string>
+    <string name="review_questions_with_spaced_repetition">Xem xét câu hỏi với lặp lại cách quãng</string>
+    <string name="test_your_knowledge_with_practice_questions">Kiểm tra kiến thức của bạn với câu hỏi thực hành</string>
+    <string name="practice_writing_sentences_for_the_test">Luyện tập viết câu cho bài kiểm tra</string>
+    <string name="dictionary">Từ điển</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Chào mừng đến với Chuẩn bị Kỳ thi Công dân Hoa Kỳ</string>
+    <string name="onboarding_welcome_desc">Nắm vững các câu hỏi công dân, bài kiểm tra viết và thẻ ghi nhớ để chuẩn bị cho cuộc phỏng vấn xin quốc tịch.</string>
+    <string name="onboarding_practice_title">Luyện tập với các câu hỏi thực tế</string>
+    <string name="onboarding_practice_desc">Học 100 câu hỏi công dân với phiên bản 2008 và 2025. Làm bài kiểm tra để kiểm tra kiến thức của bạn.</string>
+    <string name="onboarding_bilingual_title">Hỗ trợ song ngữ</string>
+    <string name="onboarding_bilingual_desc">Học bằng tiếng Anh và tiếng Việt. Chuyển đổi giữa các ngôn ngữ bất kỳ lúc nào trong phiên học của bạn.</string>
+    <string name="onboarding_zipcode_title">Mã bưu điện của bạn là gì?</string>
+    <string name="onboarding_zipcode_desc">Chúng tôi sẽ sử dụng điều này để cá nhân hóa các câu hỏi thực hành của bạn với thông tin về tiểu bang, thượng nghị sĩ và đại diện của bạn.</string>
+    <string name="state_information">Thông tin tiểu bang</string>
+    <string name="state">Tiểu bang</string>
+    <string name="capital">Thủ đô</string>
+    <string name="governor">Thống đốc</string>
+    <string name="senators">Thượng nghị sĩ:</string>
+    <string name="skip_for_now">Bỏ qua bây giờ</string>
+    <string name="valid">Hợp lệ</string>
+
+    <!-- Settings -->
+    <string name="reset_to_defaults">Đặt lại mặc định</string>
+    <string name="settings_reset_to_defaults">Cài đặt đã được đặt lại về mặc định</string>
+    <string name="test_version_updated_to">Phiên bản kiểm tra đã cập nhật thành %1$s</string>
+    <string name="zipcode_cleared">Mã bưu điện đã xóa</string>
+    <string name="zipcode_updated_to">Mã bưu điện đã cập nhật thành %1$s</string>
+    <string name="choose_your_preferred_app_theme">Chọn chủ đề ứng dụng ưa thích của bạn</string>
+    <string name="choose_your_preferred_color_palette">Chọn bảng màu ưa thích của bạn</string>
+    <string name="system_default">Mặc định hệ thống</string>
+    <string name="color_scheme">Bảng màu</string>
+    <string name="dynamic_android_12">Động (Android 12+)</string>
+    <string name="classic_purple_theme">Chủ đề tím cổ điển</string>
+    <string name="nature_inspired_green_theme">Chủ đề xanh lấy cảm hứng từ thiên nhiên</string>
+    <string name="match_your_wallpaper">Khớp với hình nền của bạn</string>
+    <string name="select_which_citizenship_test_version_to_study">Chọn phiên bản kỳ thi công dân nào để học</string>
+    <string name="classic_test_format">Định dạng kỳ thi cổ điển • 100 câu hỏi</string>
+    <string name="updated_test_format_recommended">Định dạng kỳ thi được cập nhật • 100 câu hỏi (Được khuyến nghị)</string>
+    <string name="apply_will_reload_warning">Áp dụng sẽ tải lại tất cả các câu hỏi và đặt lại tiến độ học của bạn cho phiên bản đã chọn</string>
+    <string name="current_zipcode">Mã bưu điện hiện tại</string>
+    <string name="not_set">Chưa được đặt</string>
+    <string name="for_personalized_civics_information">Để có thông tin công dân được cá nhân hóa</string>
+    <string name="please_enter_valid_zipcode">Vui lòng nhập mã bưu điện 5 chữ số hợp lệ</string>
+    <string name="leave_empty_if_you_dont_want_to_provide">Để trống nếu bạn không muốn cung cấp</string>
+    <string name="zipcode_used_to_determine">Được sử dụng để xác định đại diện Quốc hội và khu vực USCIS của bạn</string>
+    <string name="zipcode_info_long">Mã bưu điện này được sử dụng để cung cấp thông tin về thượng nghị sĩ, thống đốc và đại diện của tiểu bang của bạn cho các câu hỏi kỳ thi công dân.</string>
+
+    <!-- Writing test -->
+    <string name="write_this_sentence">Viết câu này:</string>
+    <string name="speak">Nói</string>
+    <string name="hide">Ẩn</string>
+    <string name="show">Hiển thị</string>
+    <string name="hide_translation">Ẩn bản dịch</string>
+    <string name="show_translation">Hiển thị bản dịch</string>
+    <string name="show_english">Hiển thị Tiếng Anh</string>
+    <string name="type_your_answer_here">Nhập câu trả lời của bạn ở đây</string>
+    <string name="write_the_sentence">Viết câu…</string>
+    <string name="submit_answer">Gửi câu trả lời</string>
+    <string name="next_question">Câu hỏi tiếp theo</string>
+    <string name="finish_test">Kết thúc bài kiểm tra</string>
+    <string name="practice_writing_sentences">Luyện tập viết câu kỳ thi công dân</string>
+    <string name="number_of_sentences">Số lượng câu: %1$d</string>
+    <string name="start_test">Bắt đầu bài kiểm tra</string>
+    <string name="no_sentences_available">Không có câu nào</string>
+    <string name="go_back">Quay lại</string>
+    <string name="no_question_available">Không có câu hỏi nào</string>
+
+    <string name="light">Sáng</string>
+    <string name="dark">Tối</string>
+    <string name="choose_your_preferred_language">Chọn ngôn ngữ bạn muốn</string>
+    <string name="select_your_preferred_color_scheme">Select your preferred color scheme</string>
+    <string name="blue">Xanh dương</string>
+    <string name="purple">Tím</string>
+    <string name="green">Xanh lá</string>
+    <string name="modern_blue_theme">Xanh dương(Default)</string>
+    <string name="zipcode">Zipcode</string>
+    <string name="this_zipcode_is_used_to_determine_your_state_s_senators_governor_and_representative">This zipcode is used to determine your state\'s senators, governor, and representative</string>
+    <string name="about_this_app">Về ứng dụng</string>
+    <string name="disclaimer">ℹ️ Disclaimer</string>
+    <string name="this_is_not_an_official_government_app">This is not an official government app. This app provides publicly available information for educational purposes only.</string>
+    <string name="app_version">Phiên bản 1.0.0</string>
+
+    <!-- Onboarding Screen -->
+    <string name="welcome_to_citizenship_prep">Chào mừng đến Chuẩn bị Bài thi Công dân Hoa Kỳ</string>
+    <string name="master_civics_and_writing">Nắm vững các câu hỏi về công dân, bài kiểm tra viết và thẻ ghi nhớ để chuẩn bị cho cuộc phỏng vấn xin quốc tịch Hoa Kỳ.</string>
+    <string name="practice_with_real_questions">Luyện tập với Các câu hỏi thực tế</string>
+    <string name="study_100_questions">Học 100 câu hỏi công dân với cả hai phiên bản 2008 và 2025. Làm bài kiểm tra để kiểm tra kiến thức của bạn.</string>
+    <string name="bilingual_support">Hỗ trợ song ngữ</string>
+    <string name="learn_english_vietnamese">Học bằng cả tiếng Anh và tiếng Việt. Chuyển đổi giữa các ngôn ngữ bất kỳ lúc nào trong các buổi học của bạn.</string>
+    <string name="what_is_your_zipcode">Mã bưu chính của bạn là gì?</string>
+    <string name="zipcode_personalization">Chúng tôi sẽ sử dụng điều này để cá nhân hóa các câu hỏi luyện tập của bạn với thông tin về thượng nghị sĩ, thống đốc và đại diện của tiểu bang bạn.</string>
+
+
+    <!-- Flashcard Screen -->
+    <string name="flashcards">Thẻ ghi nhớ</string>
+    <string name="reviewed_today">Đã xem xét hôm nay: %1$d</string>
+    <string name="next_review_in_days">Xem xét tiếp theo trong %1$d ngày</string>
+    <string name="new_card">Thẻ mới</string>
+    <string name="question_label">Câu hỏi</string>
+    <string name="answer_label_flashcard">Câu trả lời</string>
+    <string name="tap_to_reveal_answer">Chạm để tiết lộ câu trả lời</string>
+    <string name="how_well_did_you_know">Bạn biết điều này tốt như thế nào?</string>
+    <string name="again">Lại</string>
+    <string name="again_interval">&lt; 1 phút</string>
+    <string name="hard_interval">1 ngày</string>
+    <string name="good">Tốt</string>
+    <string name="good_interval">3 ngày</string>
+    <string name="easy_button">Dễ</string>
+    <string name="easy_interval">7 ngày+</string>
+    <string name="previous_flashcard">← Trước đó</string>
+    <string name="no_flashcards_available">Không có thẻ ghi nhớ nào</string>
+
+    <!-- Dictionary Screen -->
+    <string name="search_vocabulary">Tìm kiếm từ vựng...</string>
+    <string name="writing_vocab">Từ vựng viết</string>
+    <string name="question_vocab">Từ vựng câu hỏi</string>
+    <string name="all">Tất cả</string>
+
+    <!-- Dashboard Screen -->
+    <string name="your_progress">Tiến độ của bạn</string>
+    <string name="statistics_for_version">Thống kê cho Phiên bản %1$s</string>
+    <string name="version_2008_name">2008</string>
+    <string name="version_2025_name">2025</string>
+    <string name="quiz_performance">Hiệu suất Bài kiểm tra</string>
+    <string name="category_mastery">Thành thạo danh mục</string>
+    <string name="start_learning">Bắt đầu học!</string>
+    <string name="mastery_progress_description">Làm bài kiểm tra hoặc xem xét thẻ ghi nhớ để xem tiến độ thành thạo danh mục của bạn tại đây.</string>
+    <string name="overall_accuracy">Độ chính xác tổng thể</string>
+    <string name="mastery_progress">Tiến độ Thành thạo</string>
+    <string name="attempted">Đã cố gắng: %1$d</string>
+    <string name="accuracy_format">Độ chính xác: %1$.0f%%</string>
+
+    <!-- StatItem Labels - Dashboard -->
+    <string name="total_questions_label">Tổng câu hỏi</string>
+    <string name="attempted_label">Đã cố gắng</string>
+    <string name="correct_label">Đúng</string>
+    <string name="incorrect_label">Sai</string>
+    <string name="total_attempts_label">Tổng lần thử</string>
+    <string name="total_cards_label">Tổng thẻ</string>
+    <string name="due_today_label">Cần xem hôm nay</string>
+    <string name="reviewed_label">Đã xem xét</string>
+    <string name="avg_ease_label">Độ dễ trung bình</string>
+    <string name="avg_interval_label">Khoảng trung bình</string>
+    <string name="days_format">%1$d ngày</string>
+
+    <!-- Quiz Select Screen -->
+    <string name="choose_quiz_length">Chọn độ dài bài kiểm tra</string>
+    <string name="quick_quiz">Bài kiểm tra nhanh</string>
+    <string name="quick_quiz_description">10 câu hỏi</string>
+    <string name="medium_quiz">Bài kiểm tra trung bình (Tiêu chuẩn)</string>
+    <string name="medium_quiz_description">20 câu hỏi</string>
+    <string name="full_quiz">Bài kiểm tra đầy đủ</string>
+    <string name="full_quiz_description">30 câu hỏi</string>
+
+    <!-- Screen Titles -->
+    <string name="title_splash">Splash</string>
+    <string name="title_onboarding">Chào mừng</string>
+    <string name="title_home">Trang chủ</string>
+    <string name="title_quiz">Bài kiểm tra</string>
+    <string name="title_quiz_select">Chọn bài kiểm tra</string>
+    <string name="title_quiz_question">Câu hỏi kiểm tra</string>
+    <string name="title_quiz_result">Kết quả kiểm tra</string>
+    <string name="title_writing_test">Bài kiểm tra viết</string>
+    <string name="title_writing_test_result">Kết quả bài kiểm tra viết</string>
+    <string name="title_flashcards">Thẻ ghi nhớ</string>
+    <string name="title_dictionary">Từ điển</string>
+    <string name="title_questions">Câu hỏi</string>
+    <string name="title_settings">Cài đặt</string>
+    <string name="title_dashboard">Bảng điều khiển</string>
+
+</resources>
+

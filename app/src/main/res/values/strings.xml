@@ -1,0 +1,343 @@
+<resources>
+    <string name="app_name">CitiPrep</string>
+
+    <!-- Main Navigation -->
+    <string name="home">Home</string>
+    <string name="quiz">Quiz</string>
+    <string name="practice">Practice</string>
+    <string name="study_modules">Study Modules</string>
+    <string name="progress">Progress</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+
+    <!-- Quiz/Test Types -->
+    <string name="writing_test">Writing Test</string>
+    <string name="reading_test">Reading Test</string>
+    <string name="civics_test">Civics Test</string>
+    <string name="practice_test">Practice Test</string>
+    <string name="mock_exam">Mock Exam</string>
+    <string name="flash_cards">Flash Cards</string>
+
+    <!-- Test Content -->
+    <string name="question">Question</string>
+    <string name="questions">Questions</string>
+    <string name="answer">Answer</string>
+    <string name="answers">Answers</string>
+    <string name="correct_answer">Correct Answer</string>
+    <string name="your_answer">Your Answer</string>
+    <string name="explanation">Explanation</string>
+    <string name="hint">Hint</string>
+
+    <!-- Actions -->
+    <string name="start">Start</string>
+    <string name="start_practice">Start Practice</string>
+    <string name="continue_btn">Continue</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="submit">Submit</string>
+    <string name="finish">Finish</string>
+    <string name="retry">Retry</string>
+    <string name="review">Review</string>
+    <string name="skip">Skip</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="confirm">Confirm</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+
+    <!-- Results -->
+    <string name="score">Score</string>
+    <string name="results">Results</string>
+    <string name="correct">Correct</string>
+    <string name="incorrect">Incorrect</string>
+    <string name="passed">Passed</string>
+    <string name="failed">Failed</string>
+    <string name="completion">Completion</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="time_spent">Time Spent</string>
+    <string name="attempts">Attempts</string>
+
+    <!-- Categories -->
+    <string name="category">Category</string>
+    <string name="categories">Categories</string>
+    <string name="government">Government</string>
+    <string name="history">History</string>
+    <string name="geography">Geography</string>
+    <string name="rights">Rights</string>
+    <string name="civics">Civics</string>
+    <string name="all_categories">All Categories</string>
+
+    <!-- Versions -->
+    <string name="version_2008">2008 Version</string>
+    <string name="version_2025">2025 Version</string>
+    <string name="test_version">Test Version</string>
+
+    <!-- Language -->
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="vietnamese">Vietnamese</string>
+    <string name="select_language">Select Language</string>
+
+    <!-- Study Materials -->
+    <string name="vocabulary">Vocabulary</string>
+    <string name="sentences">Sentences</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="favorites">Favorites</string>
+    <string name="notes">Notes</string>
+    <string name="study_guide">Study Guide</string>
+
+    <!-- Progress Tracking -->
+    <string name="statistics">Statistics</string>
+    <string name="history_label">History</string>
+    <string name="achievements">Achievements</string>
+    <string name="streak">Streak</string>
+    <string name="total_questions">Total Questions</string>
+    <string name="questions_answered">Questions Answered</string>
+    <string name="best_score">Best Score</string>
+    <string name="average_score">Average Score</string>
+    <string name="completed">Completed</string>
+    <string name="study_in_progress">In Progress</string>
+
+    <!-- Settings -->
+    <string name="preferences">Preferences</string>
+    <string name="notifications">Notifications</string>
+    <string name="sound">Sound</string>
+    <string name="vibration">Vibration</string>
+    <string name="theme">Theme</string>
+    <string name="font_size">Font Size</string>
+    <string name="auto_play">Auto Play</string>
+
+    <!-- Time -->
+    <string name="time">Time</string>
+    <string name="timer">Timer</string>
+    <string name="duration">Duration</string>
+    <string name="seconds">Seconds</string>
+    <string name="minutes">Minutes</string>
+    <string name="hours">Hours</string>
+    <string name="days">Days</string>
+
+    <!-- Status Messages -->
+    <string name="loading">Loading…</string>
+    <string name="no_data">No Data Available</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="warning">Warning</string>
+    <string name="try_again">Try Again</string>
+    <string name="coming_soon">Coming Soon</string>
+
+    <!-- Difficulty -->
+    <string name="difficulty">Difficulty</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+
+    <!-- Search & Filter -->
+    <string name="search">Search</string>
+    <string name="filter">Filter</string>
+    <string name="sort">Sort</string>
+    <string name="sort_by">Sort By</string>
+    <string name="filter_by">Filter By</string>
+
+    <!-- Misc -->
+    <string name="total">Total</string>
+    <string name="of">of</string>
+    <string name="clear">Clear</string>
+    <string name="reset">Reset</string>
+    <string name="share">Share</string>
+    <string name="help">Help</string>
+    <string name="feedback">Feedback</string>
+    <string name="rate_app">Rate App</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+
+    <!-- Question screen -->
+    <string name="start_auto_play">Start Auto-Play</string>
+    <string name="stop_auto_play">Stop Auto-Play</string>
+    <string name="previous_page">Previous Page</string>
+    <string name="next_page">Next Page</string>
+    <string name="page_x_of_y_showing_z">Page %1$d of %2$d • Showing %3$d questions</string>
+    <string name="question_number">Question #%1$d</string>
+    <string name="toggle_translations">Toggle Translations</string>
+    <string name="play_question_audio">Play Question Audio</string>
+    <string name="play_answer_audio">Play Answer Audio</string>
+    <string name="translation_label">Translation:</string>
+    <string name="answer_label">Answer:</string>
+
+    <!-- Generic -->
+    <string name="unknown_error">Unknown error</string>
+    <string name="mastered">Mastered</string>
+    <string name="flashcard_progress">Flashcard Progress</string>
+    <string name="cards_reviewed_due_today">%1$d cards reviewed • %2$d due today</string>
+    <string name="review_questions_with_spaced_repetition">Review questions with spaced repetition</string>
+    <string name="test_your_knowledge_with_practice_questions">Test your knowledge with practice questions</string>
+    <string name="practice_writing_sentences_for_the_test">Practice writing sentences for the test</string>
+    <string name="dictionary">Dictionary</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to U.S. Citizenship Test Prep</string>
+    <string name="onboarding_welcome_desc">Master the civics questions, writing test, and flashcards to prepare for your U.S. citizenship interview.</string>
+    <string name="onboarding_practice_title">Practice with Real Questions</string>
+    <string name="onboarding_practice_desc">Study 100 civics questions with both 2008 and 2025 versions. Take quizzes to test your knowledge.</string>
+    <string name="onboarding_bilingual_title">Bilingual Support</string>
+    <string name="onboarding_bilingual_desc">Learn in both English and Vietnamese. Toggle between languages anytime during your study sessions.</string>
+    <string name="onboarding_zipcode_title">What\'s Your Zipcode?</string>
+    <string name="onboarding_zipcode_desc">We will use this to personalize your practice questions with information about your state, senators, and representatives.</string>
+    <string name="state_information">State Information</string>
+    <string name="state">State</string>
+    <string name="capital">Capital</string>
+    <string name="governor">Governor</string>
+    <string name="senators">Senators:</string>
+    <string name="skip_for_now">Skip for now</string>
+    <string name="valid">Valid</string>
+
+    <!-- Settings -->
+    <string name="reset_to_defaults">Reset to Defaults</string>
+    <string name="settings_reset_to_defaults">Settings reset to defaults</string>
+    <string name="test_version_updated_to">Test version updated to %1$s</string>
+    <string name="zipcode_cleared">Zipcode cleared</string>
+    <string name="zipcode_updated_to">Zipcode updated to %1$s</string>
+    <string name="choose_your_preferred_app_theme">Choose your preferred app theme</string>
+    <string name="choose_your_preferred_color_palette">Choose your preferred color palette</string>
+    <string name="system_default">System Default</string>
+    <string name="color_scheme">Color Scheme</string>
+    <string name="dynamic_android_12">Dynamic (Android 12+)</string>
+    <string name="classic_purple_theme">Classic purple theme</string>
+    <string name="nature_inspired_green_theme">Nature-inspired green theme</string>
+    <string name="match_your_wallpaper">Match your wallpaper</string>
+    <string name="select_which_citizenship_test_version_to_study">Select which citizenship test version to study</string>
+    <string name="classic_test_format">100 questions</string>
+    <string name="updated_test_format_recommended">127 questions</string>
+    <string name="apply_will_reload_warning">Applying will reload all questions and reset your study progress for the selected version</string>
+    <string name="current_zipcode">Current Zipcode</string>
+    <string name="not_set">Not set</string>
+    <string name="for_personalized_civics_information">For personalized civics information</string>
+    <string name="please_enter_valid_zipcode">Please enter a valid 5-digit zipcode</string>
+    <string name="leave_empty_if_you_dont_want_to_provide">Leave empty if you don\'t want to provide</string>
+    <string name="zipcode_used_to_determine">Used to determine your Congressional representative and USCIS district</string>
+    <string name="zipcode_info_long">This zipcode is used to provide information about your state\'s senators, governor, and representative for citizenship test questions.</string>
+
+    <!-- Writing test -->
+    <string name="write_this_sentence">Write this sentence:</string>
+    <string name="speak">Speak</string>
+    <string name="hide">Hide</string>
+    <string name="show">Show</string>
+    <string name="hide_translation">Hide Translation</string>
+    <string name="show_translation">Show Translation</string>
+    <string name="show_english">Show English</string>
+    <string name="type_your_answer_here">Type your answer here</string>
+    <string name="write_the_sentence">Write the sentence…</string>
+    <string name="submit_answer">Submit Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="finish_test">Finish Test</string>
+    <string name="practice_writing_sentences">Practice writing citizenship test sentences</string>
+    <string name="number_of_sentences">Number of Sentences: %1$d</string>
+    <string name="start_test">Start Test</string>
+    <string name="no_sentences_available">No sentences available</string>
+    <string name="go_back">Go Back</string>
+    <string name="no_question_available">No question available</string>
+    <string name="light">Light</string>
+    <string name="dark">Dark</string>
+    <string name="choose_your_preferred_language">Choose your preferred language</string>
+    <string name="select_your_preferred_color_scheme">Select your preferred color scheme</string>
+    <string name="blue">Blue</string>
+    <string name="purple">Purple</string>
+    <string name="green">Green</string>
+    <string name="modern_blue_theme">Modern blue theme(Default)</string>
+    <string name="zipcode">Zipcode</string>
+    <string name="this_zipcode_is_used_to_determine_your_state_s_senators_governor_and_representative">This zipcode is used to determine your state\'s senators, governor, and representative</string>
+    <string name="about_this_app">About this app</string>
+    <string name="disclaimer">ℹ️ Disclaimer</string>
+    <string name="this_is_not_an_official_government_app">This is not an official government app. This app provides publicly available information for educational purposes only.</string>
+    <string name="app_version">Version 1.0.0</string>
+
+    <!-- Onboarding Screen -->
+    <string name="welcome_to_citizenship_prep">Welcome to U.S. Citizenship Test Prep</string>
+    <string name="master_civics_and_writing">Master the civics questions, writing test, and flashcards to prepare for your U.S. citizenship interview.</string>
+    <string name="practice_with_real_questions">Practice with Real Questions</string>
+    <string name="study_100_questions">Study 100 civics questions with both 2008 and 2025 versions. Take quizzes to test your knowledge.</string>
+    <string name="bilingual_support">Bilingual Support</string>
+    <string name="learn_english_vietnamese">Learn in both English and Vietnamese. Toggle between languages anytime during your study sessions.</string>
+    <string name="what_is_your_zipcode">What\'s Your Zipcode?</string>
+    <string name="zipcode_personalization">We\'ll use this to personalize your practice questions with information about your state, senators, and representatives.</string>
+
+    <!-- Flashcard Screen -->
+    <string name="flashcards">Flashcards</string>
+    <string name="reviewed_today">Reviewed today: %1$d</string>
+    <string name="next_review_in_days">Next review in %1$d days</string>
+    <string name="new_card">New card</string>
+    <string name="question_label">Question</string>
+    <string name="answer_label_flashcard">Answer</string>
+    <string name="tap_to_reveal_answer">Tap to reveal answer</string>
+    <string name="how_well_did_you_know">How well did you know this?</string>
+    <string name="again">Again</string>
+    <string name="again_interval">&lt; 1m</string>
+    <string name="hard_interval">1d</string>
+    <string name="good">Good</string>
+    <string name="good_interval">3d</string>
+    <string name="easy_button">Easy</string>
+    <string name="easy_interval">7d+</string>
+    <string name="previous_flashcard">← Previous</string>
+    <string name="no_flashcards_available">No flashcards available</string>
+
+    <!-- Dictionary Screen -->
+    <string name="search_vocabulary">Search vocabulary...</string>
+    <string name="writing_vocab">Writing Vocab</string>
+    <string name="question_vocab">Question Vocab</string>
+    <string name="all">All</string>
+
+    <!-- Dashboard Screen -->
+    <string name="your_progress">Your Progress</string>
+    <string name="statistics_for_version">Statistics for %1$s Version</string>
+    <string name="version_2008_name">2008</string>
+    <string name="version_2025_name">2025</string>
+    <string name="quiz_performance">Quiz Performance</string>
+    <string name="category_mastery">Category Mastery</string>
+    <string name="start_learning">Start Learning!</string>
+    <string name="mastery_progress_description">Take quizzes or review flashcards to see your category mastery progress here.</string>
+    <string name="overall_accuracy">Overall Accuracy</string>
+    <string name="mastery_progress">Mastery Progress</string>
+    <string name="attempted">Attempted: %1$d</string>
+    <string name="accuracy_format">Accuracy: %1$.0f%%</string>
+
+    <!-- StatItem Labels - Dashboard -->
+    <string name="total_questions_label">Total Questions</string>
+    <string name="attempted_label">Attempted</string>
+    <string name="correct_label">Correct</string>
+    <string name="incorrect_label">Incorrect</string>
+    <string name="total_attempts_label">Total Attempts</string>
+    <string name="total_cards_label">Total Cards</string>
+    <string name="due_today_label">Due Today</string>
+    <string name="reviewed_label">Reviewed</string>
+    <string name="avg_ease_label">Avg. Ease</string>
+    <string name="avg_interval_label">Avg. Interval</string>
+    <string name="days_format">%1$d days</string>
+
+    <!-- Quiz Select Screen -->
+    <string name="choose_quiz_length">Choose Quiz Length</string>
+    <string name="quick_quiz">Quick Quiz</string>
+    <string name="quick_quiz_description">10 questions</string>
+    <string name="medium_quiz">Medium Quiz (Standard)</string>
+    <string name="medium_quiz_description">20 questions</string>
+    <string name="full_quiz">Full Quiz</string>
+    <string name="full_quiz_description">30 questions</string>
+
+    <!-- Screen Titles -->
+    <string name="title_splash">Splash</string>
+    <string name="title_onboarding">Welcome</string>
+    <string name="title_home">Home</string>
+    <string name="title_quiz">Quiz</string>
+    <string name="title_quiz_select">Select Quiz</string>
+    <string name="title_quiz_question">Quiz Question</string>
+    <string name="title_quiz_result">Quiz Result</string>
+    <string name="title_writing_test">Writing Test</string>
+    <string name="title_writing_test_result">Writing Test Result</string>
+    <string name="title_flashcards">Flashcards</string>
+    <string name="title_dictionary">Dictionary</string>
+    <string name="title_questions">Questions</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_dashboard">Dashboard</string>
+
+</resources>

@@ -1,0 +1,4222 @@
+[
+  {
+    "id": 1,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the supreme law of the land?",
+        "answerTemplate": "the Constitution",
+        "possibleAnswers": [
+          "the Constitution"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Constitution",
+            "the Declaration of Independence",
+            "the Bill of Rights",
+            "the Articles of Confederation"
+          ],
+          "correctAnswer": "the Constitution"
+        },
+        "flashcard": "the Constitution"
+      },
+      {
+        "language": "VI",
+        "question": "Luật tối cao của quốc gia là gì?",
+        "answerTemplate": "Hiến pháp",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "Hiến pháp",
+            "Tuyên ngôn Độc lập",
+            "Tuyên ngôn Nhân quyền",
+            "Điều lệ Liên bang"
+          ],
+          "correctAnswer": "Hiến pháp"
+        },
+        "flashcard": "Hiến pháp"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What does the Constitution do?",
+        "answerTemplate": "sets up the government or defines the government or protects basic rights of Americans",
+        "possibleAnswers": [
+          "sets up the government",
+          "defines the government",
+          "protects basic rights of Americans"
+        ],
+        "multipleChoice": {
+          "options": [
+            "sets up the government",
+            "creates the national anthem",
+            "establishes state borders",
+            "declares independence from Britain"
+          ],
+          "correctAnswer": "sets up the government"
+        },
+        "flashcard": "sets up the government"
+      },
+      {
+        "language": "VI",
+        "question": "Hiến pháp làm gì?",
+        "answerTemplate": "thiết lập chính phủ hoặc định nghĩa chính phủ hoặc bảo vệ các quyền cơ bản của người Mỹ",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "thiết lập chính phủ",
+            "tạo ra quốc ca",
+            "thiết lập biên giới tiểu bang",
+            "tuyên bố độc lập khỏi Anh"
+          ],
+          "correctAnswer": "thiết lập chính phủ"
+        },
+        "flashcard": "thiết lập chính phủ"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "The idea of self-government is in the first three words of the Constitution. What are these words?",
+        "answerTemplate": "We the People",
+        "possibleAnswers": [
+          "We the People"
+        ],
+        "multipleChoice": {
+          "options": [
+            "We the People",
+            "In God We Trust",
+            "All Men Equal",
+            "United We Stand"
+          ],
+          "correctAnswer": "We the People"
+        },
+        "flashcard": "We the People"
+      },
+      {
+        "language": "VI",
+        "question": "Ý tưởng về chính quyền tự quản nằm trong ba từ đầu tiên của Hiến pháp. Đó là những từ nào?",
+        "answerTemplate": "Chúng tôi, Nhân dân",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "Chúng tôi, Nhân dân",
+            "Chúng tôi tin tưởng Chúa",
+            "Mọi người bình đẳng",
+            "Đoàn kết chúng ta đứng vững"
+          ],
+          "correctAnswer": "Chúng tôi, Nhân dân"
+        },
+        "flashcard": "Chúng tôi, Nhân dân"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "version": "VERSION_2008",
+    "category": "Rights",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is an amendment?",
+        "answerTemplate": "a change (to the Constitution) or an addition (to the Constitution)",
+        "possibleAnswers": [
+          "a change (to the Constitution)",
+          "an addition (to the Constitution)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "a change (to the Constitution)",
+            "a new law passed by Congress",
+            "a presidential order",
+            "a Supreme Court decision"
+          ],
+          "correctAnswer": "a change (to the Constitution)"
+        },
+        "flashcard": "a change (to the Constitution)"
+      },
+      {
+        "language": "VI",
+        "question": "Tu chính án là gì?",
+        "answerTemplate": "một sự thay đổi (đối với Hiến pháp) hoặc một sự bổ sung (đối với Hiến pháp)",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "một sự thay đổi (đối với Hiến pháp)",
+            "một luật mới được Quốc hội thông qua",
+            "một lệnh tổng thống",
+            "một quyết định của Tòa án Tối cao"
+          ],
+          "correctAnswer": "một sự thay đổi (đối với Hiến pháp)"
+        },
+        "flashcard": "một sự thay đổi (đối với Hiến pháp)"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What do we call the first ten amendments to the Constitution?",
+        "answerTemplate": "the Bill of Rights",
+        "possibleAnswers": [
+          "the Bill of Rights"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Bill of Rights",
+            "the Ten Commandments",
+            "the Articles of Confederation",
+            "the Federalist Papers"
+          ],
+          "correctAnswer": "the Bill of Rights"
+        },
+        "flashcard": "the Bill of Rights"
+      },
+      {
+        "language": "VI",
+        "question": "Chúng ta gọi mười tu chính án đầu tiên của Hiến pháp là gì?",
+        "answerTemplate": "Tuyên ngôn Nhân quyền",
+        "possibleAnswers": ["Tuyên ngôn Nhân quyền"],
+        "multipleChoice": {
+          "options": [
+            "Tuyên ngôn Nhân quyền",
+            "Mười Điều răn",
+            "Điều lệ Liên bang",
+            "Các bài báo Liên bang"
+          ],
+          "correctAnswer": "Tuyên ngôn Nhân quyền"
+        },
+        "flashcard": "Tuyên ngôn Nhân quyền"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "version": "VERSION_2008",
+    "category": "Rights",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is one right or freedom from the First Amendment?",
+        "answerTemplate": "speech or religion or assembly or press or petition the government",
+        "possibleAnswers": [
+          "speech",
+          "religion",
+          "assembly",
+          "press",
+          "petition the government"
+        ],
+        "multipleChoice": {
+          "options": [
+            "speech",
+            "right to bear arms",
+            "right to vote",
+            "right to a jury trial"
+          ],
+          "correctAnswer": "speech"
+        },
+        "flashcard": "speech"
+      },
+      {
+        "language": "VI",
+        "question": "Một quyền hoặc tự do trong Tu chính án thứ nhất là gì?",
+        "answerTemplate": "tự do ngôn luận hoặc tự do tôn giáo hoặc tự do hội họp hoặc tự do báo chí hoặc quyền kiến nghị với chính phủ",
+        "possibleAnswers": ["tự do ngôn luận", "tự do tôn giáo", "tự do hội họp", "tự do báo chí", "quyền kiến nghị với chính phủ"],
+        "multipleChoice": {
+          "options": [
+            "tự do ngôn luận",
+            "quyền mang vũ khí",
+            "quyền bỏ phiếu",
+            "quyền xét xử bởi bồi thẩm đoàn"
+          ],
+          "correctAnswer": "tự do ngôn luận"
+        },
+        "flashcard": "tự do ngôn luận"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "How many amendments does the Constitution have?",
+        "answerTemplate": "twenty-seven (27)",
+        "possibleAnswers": [
+          "twenty-seven (27)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "twenty-seven (27)",
+            "ten (10)",
+            "fifty (50)",
+            "thirteen (13)"
+          ],
+          "correctAnswer": "twenty-seven (27)"
+        },
+        "flashcard": "twenty-seven (27)"
+      },
+      {
+        "language": "VI",
+        "question": "Hiến pháp có bao nhiêu tu chính án?",
+        "answerTemplate": "hai mươi bảy (27)",
+        "possibleAnswers": ["hai mươi bảy (27)"],
+        "multipleChoice": {
+          "options": [
+            "hai mươi bảy (27)",
+            "mười (10)",
+            "năm mươi (50)",
+            "mười ba (13)"
+          ],
+          "correctAnswer": "hai mươi bảy (27)"
+        },
+        "flashcard": "hai mươi bảy (27)"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What did the Declaration of Independence do?",
+        "answerTemplate": "announced our independence (from Great Britain) or declared our independence (from Great Britain) or said that the United States is free (from Great Britain)",
+        "possibleAnswers": [
+          "announced our independence (from Great Britain)",
+          "declared our independence (from Great Britain)",
+          "said that the United States is free (from Great Britain)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "announced our independence (from Great Britain)",
+            "created the Constitution",
+            "established the Bill of Rights",
+            "ended slavery"
+          ],
+          "correctAnswer": "announced our independence (from Great Britain)"
+        },
+        "flashcard": "announced our independence (from Great Britain)"
+      },
+      {
+        "language": "VI",
+        "question": "Tuyên ngôn Độc lập đã làm gì?",
+        "answerTemplate": "công bố độc lập của chúng ta (khỏi Anh) hoặc tuyên bố độc lập của chúng ta (khỏi Anh) hoặc nói rằng Hoa Kỳ được tự do (khỏi Anh)",
+        "possibleAnswers": [
+          "công bố độc lập của chúng ta (khỏi Anh)",
+          "tạo ra Hiến pháp",
+          "thiết lập Tuyên ngôn Nhân quyền",
+          "chấm dứt chế độ nô lệ"
+        ],
+        "multipleChoice": {
+          "options": [
+            "công bố độc lập của chúng ta (khỏi Anh)",
+            "tạo ra Hiến pháp",
+            "thiết lập Tuyên ngôn Nhân quyền",
+            "chấm dứt chế độ nô lệ"
+          ],
+          "correctAnswer": "công bố độc lập của chúng ta (khỏi Anh)"
+        },
+        "flashcard": "công bố độc lập của chúng ta (khỏi Anh)"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What are two rights in the Declaration of Independence?",
+        "answerTemplate": "life or liberty or pursuit of happiness",
+        "possibleAnswers": [
+          "life",
+          "liberty",
+          "pursuit of happiness"
+        ],
+        "multipleChoice": {
+          "options": [
+            "life",
+            "right to vote",
+            "freedom of religion",
+            "right to bear arms"
+          ],
+          "correctAnswer": "life"
+        },
+        "flashcard": "life"
+      },
+      {
+        "language": "VI",
+        "question": "Hai quyền trong Tuyên ngôn Độc lập là gì?",
+        "answerTemplate": "sự sống hoặc tự do hoặc theo đuổi hạnh phúc",
+        "possibleAnswers": [
+          "sự sống",
+          "quyền bỏ phiếu",
+          "tự do tôn giáo",
+          "quyền mang vũ khí"
+        ],
+        "multipleChoice": {
+          "options": [
+            "sự sống",
+            "quyền bỏ phiếu",
+            "tự do tôn giáo",
+            "quyền mang vũ khí"
+          ],
+          "correctAnswer": "sự sống"
+        },
+        "flashcard": "sự sống"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "version": "VERSION_2008",
+    "category": "Rights",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is freedom of religion?",
+        "answerTemplate": "You can practice any religion, or not practice a religion.",
+        "possibleAnswers": [
+          "You can practice any religion, or not practice a religion."
+        ],
+        "multipleChoice": {
+          "options": [
+            "You can practice any religion, or not practice a religion.",
+            "You must attend church every Sunday.",
+            "Only Christianity is allowed in the United States.",
+            "The government chooses your religion."
+          ],
+          "correctAnswer": "You can practice any religion, or not practice a religion."
+        },
+        "flashcard": "You can practice any religion, or not practice a religion."
+      },
+      {
+        "language": "VI",
+        "question": "Tự do tôn giáo là gì?",
+        "answerTemplate": "Bạn có thể thực hành bất kỳ tôn giáo nào, hoặc không thực hành tôn giáo nào.",
+        "possibleAnswers": [
+          "Bạn có thể thực hành bất kỳ tôn giáo nào, hoặc không thực hành tôn giáo nào.",
+          "Bạn phải đi nhà thờ mỗi Chủ nhật.",
+          "Chỉ có Cơ đốc giáo được phép ở Hoa Kỳ.",
+          "Chính phủ chọn tôn giáo cho bạn."
+        ],
+        "multipleChoice": {
+          "options": [
+            "Bạn có thể thực hành bất kỳ tôn giáo nào, hoặc không thực hành tôn giáo nào.",
+            "Bạn phải đi nhà thờ mỗi Chủ nhật.",
+            "Chỉ có Cơ đốc giáo được phép ở Hoa Kỳ.",
+            "Chính phủ chọn tôn giáo cho bạn."
+          ],
+          "correctAnswer": "Bạn có thể thực hành bất kỳ tôn giáo nào, hoặc không thực hành tôn giáo nào."
+        },
+        "flashcard": "Bạn có thể thực hành bất kỳ tôn giáo nào, hoặc không thực hành tôn giáo nào."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the economic system in the United States?",
+        "answerTemplate": "capitalist economy or market economy",
+        "possibleAnswers": [
+          "capitalist economy",
+          "market economy"
+        ],
+        "multipleChoice": {
+          "options": [
+            "capitalist economy",
+            "socialist economy",
+            "communist economy",
+            "feudal economy"
+          ],
+          "correctAnswer": "capitalist economy"
+        },
+        "flashcard": "capitalist economy"
+      },
+      {
+        "language": "VI",
+        "question": "Hệ thống kinh tế ở Hoa Kỳ là gì?",
+        "answerTemplate": "nền kinh tế tư bản chủ nghĩa hoặc nền kinh tế thị trường",
+        "possibleAnswers": [
+          "nền kinh tế tư bản chủ nghĩa",
+          "nền kinh tế xã hội chủ nghĩa",
+          "nền kinh tế cộng sản chủ nghĩa",
+          "nền kinh tế phong kiến"
+        ],
+        "multipleChoice": {
+          "options": [
+            "nền kinh tế tư bản chủ nghĩa",
+            "nền kinh tế xã hội chủ nghĩa",
+            "nền kinh tế cộng sản chủ nghĩa",
+            "nền kinh tế phong kiến"
+          ],
+          "correctAnswer": "nền kinh tế tư bản chủ nghĩa"
+        },
+        "flashcard": "nền kinh tế tư bản chủ nghĩa"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the \"rule of law\"?",
+        "answerTemplate": "Everyone must follow the law. or Leaders must obey the law. or Government must obey the law. or No one is above the law.",
+        "possibleAnswers": [
+          "Everyone must follow the law.",
+          "Leaders must obey the law.",
+          "Government must obey the law.",
+          "No one is above the law."
+        ],
+        "multipleChoice": {
+          "options": [
+            "Everyone must follow the law.",
+            "Only citizens must follow the law.",
+            "Leaders can break the law if necessary.",
+            "The law only applies to criminals."
+          ],
+          "correctAnswer": "Everyone must follow the law."
+        },
+        "flashcard": "Everyone must follow the law."
+      },
+      {
+        "language": "VI",
+        "question": "\"Pháp quyền\" là gì?",
+        "answerTemplate": "Mọi người phải tuân theo luật pháp. hoặc Các nhà lãnh đạo phải tuân theo luật pháp. hoặc Chính phủ phải tuân theo luật pháp. hoặc Không ai được đứng trên luật pháp.",
+        "possibleAnswers": [
+          "Mọi người phải tuân theo luật pháp.",
+          "Chỉ công dân phải tuân theo luật pháp.",
+          "Các nhà lãnh đạo có thể vi phạm luật nếu cần thiết.",
+          "Luật pháp chỉ áp dụng cho tội phạm."
+        ],
+        "multipleChoice": {
+          "options": [
+            "Mọi người phải tuân theo luật pháp.",
+            "Chỉ công dân phải tuân theo luật pháp.",
+            "Các nhà lãnh đạo có thể vi phạm luật nếu cần thiết.",
+            "Luật pháp chỉ áp dụng cho tội phạm."
+          ],
+          "correctAnswer": "Mọi người phải tuân theo luật pháp."
+        },
+        "flashcard": "Mọi người phải tuân theo luật pháp."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one branch or part of the government.",
+        "answerTemplate": "Congress or legislative or President or executive or the courts or judicial",
+        "possibleAnswers": [
+          "Congress",
+          "legislative",
+          "President",
+          "executive",
+          "the courts",
+          "judicial"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Congress",
+            "the Cabinet",
+            "the Senate only",
+            "the Political Parties"
+          ],
+          "correctAnswer": "Congress"
+        },
+        "flashcard": "Congress"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một nhánh hoặc bộ phận của chính phủ.",
+        "answerTemplate": "Quốc hội hoặc lập pháp hoặc Tổng thống hoặc hành pháp hoặc tòa án hoặc tư pháp",
+        "possibleAnswers": [
+          "Quốc hội",
+          "Nội các",
+          "Chỉ có Thượng viện",
+          "Các đảng chính trị"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Quốc hội",
+            "Nội các",
+            "Chỉ có Thượng viện",
+            "Các đảng chính trị"
+          ],
+          "correctAnswer": "Quốc hội"
+        },
+        "flashcard": "Quốc hội"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What stops one branch of government from becoming too powerful?",
+        "answerTemplate": "checks and balances or separation of powers",
+        "possibleAnswers": [
+          "checks and balances",
+          "separation of powers"
+        ],
+        "multipleChoice": {
+          "options": [
+            "checks and balances",
+            "the electoral college",
+            "the two-party system",
+            "term limits only"
+          ],
+          "correctAnswer": "checks and balances"
+        },
+        "flashcard": "checks and balances"
+      },
+      {
+        "language": "VI",
+        "question": "Điều gì ngăn chặn một nhánh chính phủ trở nên quá mạnh?",
+        "answerTemplate": "kiểm tra và cân bằng hoặc phân quyền",
+        "possibleAnswers": [
+          "kiểm tra và cân bằng hoặc phân quyền"
+        ],
+        "multipleChoice": {
+          "options": [
+            "kiểm tra và cân bằng",
+            "đại cử tri đoàn",
+            "hệ thống hai đảng",
+            "chỉ có giới hạn nhiệm kỳ"
+          ],
+          "correctAnswer": "kiểm tra và cân bằng"
+        },
+        "flashcard": "kiểm tra và cân bằng"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who is in charge of the executive branch?",
+        "answerTemplate": "the President",
+        "possibleAnswers": [
+          "the President"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the President",
+            "the Vice President",
+            "the Speaker of the House",
+            "the Chief Justice"
+          ],
+          "correctAnswer": "the President"
+        },
+        "flashcard": "the President"
+      },
+      {
+        "language": "VI",
+        "question": "Ai phụ trách nhánh hành pháp?",
+        "answerTemplate": "Tổng thống",
+        "possibleAnswers": ["Tổng thống"],
+        "multipleChoice": {
+          "options": [
+            "Tổng thống",
+            "Phó Tổng thống",
+            "Chủ tịch Hạ viện",
+            "Chánh án Tòa án Tối cao"
+          ],
+          "correctAnswer": "Tổng thống"
+        },
+        "flashcard": "Tổng thống"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who makes federal laws?",
+        "answerTemplate": "Congress or Senate and House (of Representatives) or (U.S. or national) legislature",
+        "possibleAnswers": [
+          "Congress",
+          "Senate and House (of Representatives)",
+          "(U.S. or national) legislature"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Congress",
+            "the President",
+            "the Supreme Court",
+            "the Cabinet"
+          ],
+          "correctAnswer": "Congress"
+        },
+        "flashcard": "Congress"
+      },
+      {
+        "language": "VI",
+        "question": "Ai làm luật liên bang?",
+        "answerTemplate": "Quốc hội hoặc Thượng viện và Hạ viện hoặc cơ quan lập pháp (Hoa Kỳ hoặc quốc gia)",
+        "possibleAnswers": [
+          "Quốc hội",
+          "Tổng thống",
+          "Tòa án Tối cao",
+          "Nội các"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Quốc hội",
+            "Tổng thống",
+            "Tòa án Tối cao",
+            "Nội các"
+          ],
+          "correctAnswer": "Quốc hội"
+        },
+        "flashcard": "Quốc hội"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What are the two parts of the U.S. Congress?",
+        "answerTemplate": "the Senate and House (of Representatives)",
+        "possibleAnswers": [
+          "the Senate and House (of Representatives)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Senate and House (of Representatives)",
+            "the House and the Cabinet",
+            "the Congress and the Parliament",
+            "the Upper House and Lower Court"
+          ],
+          "correctAnswer": "the Senate and House (of Representatives)"
+        },
+        "flashcard": "the Senate and House (of Representatives)"
+      },
+      {
+        "language": "VI",
+        "question": "Hai bộ phận của Quốc hội Hoa Kỳ là gì?",
+        "answerTemplate": "Thượng viện và Hạ viện",
+        "possibleAnswers": ["Thượng viện và Hạ viện"],
+        "multipleChoice": {
+          "options": [
+            "Thượng viện và Hạ viện",
+            "Hạ viện và Nội các",
+            "Quốc hội và Nghị viện",
+            "Viện Thượng và Tòa Hạ"
+          ],
+          "correctAnswer": "Thượng viện và Hạ viện"
+        },
+        "flashcard": "Thượng viện và Hạ viện"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "How many U.S. Senators are there?",
+        "answerTemplate": "one hundred (100)",
+        "possibleAnswers": [
+          "one hundred (100)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "one hundred (100)",
+            "fifty (50)",
+            "four hundred thirty-five (435)",
+            "two hundred (200)"
+          ],
+          "correctAnswer": "one hundred (100)"
+        },
+        "flashcard": "one hundred (100)"
+      },
+      {
+        "language": "VI",
+        "question": "Có bao nhiêu Thượng nghị sĩ Hoa Kỳ?",
+        "answerTemplate": "một trăm (100)",
+        "possibleAnswers": ["một trăm (100)"],
+        "multipleChoice": {
+          "options": [
+            "một trăm (100)",
+            "năm mươi (50)",
+            "bốn trăm ba mươi lăm (435)",
+            "hai trăm (200)"
+          ],
+          "correctAnswer": "một trăm (100)"
+        },
+        "flashcard": "một trăm (100)"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "We elect a U.S. Senator for how many years?",
+        "answerTemplate": "six (6)",
+        "possibleAnswers": [
+          "six (6)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "six (6)",
+            "four (4)",
+            "two (2)",
+            "eight (8)"
+          ],
+          "correctAnswer": "six (6)"
+        },
+        "flashcard": "six (6)"
+      },
+      {
+        "language": "VI",
+        "question": "Chúng ta bầu Thượng nghị sĩ Hoa Kỳ trong bao nhiêu năm?",
+        "answerTemplate": "sáu (6)",
+        "possibleAnswers": ["sáu (6)"],
+        "multipleChoice": {
+          "options": [
+            "sáu (6)",
+            "bốn (4)",
+            "hai (2)",
+            "tám (8)"
+          ],
+          "correctAnswer": "sáu (6)"
+        },
+        "flashcard": "sáu (6)"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "DYNAMIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who is one of your state's U.S. Senators now?",
+        "answerTemplate": "{{SENATOR}}",
+        "possibleAnswers": [
+          "{{SENATOR}}"
+        ],
+        "multipleChoice": {
+          "options": [
+            "{{SENATOR}}",
+            "Your State Governor",
+            "Your City Mayor",
+            "Your State Representative"
+          ],
+          "correctAnswer": "{{SENATOR}}"
+        },
+        "flashcard": "{{SENATOR}}"
+      },
+      {
+        "language": "VI",
+        "question": "Một trong những Thượng nghị sĩ Hoa Kỳ của tiểu bang bạn hiện nay là ai?",
+        "answerTemplate": "{{SENATOR}}",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{SENATOR}}",
+            "Thống đốc tiểu bang của bạn",
+            "Thị trưởng thành phố của bạn",
+            "Đại diện tiểu bang của bạn"
+          ],
+          "correctAnswer": "{{SENATOR}}"
+        },
+        "flashcard": "{{SENATOR}}"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "The House of Representatives has how many voting members?",
+        "answerTemplate": "four hundred thirty-five (435)",
+        "possibleAnswers": [
+          "four hundred thirty-five (435)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "four hundred thirty-five (435)",
+            "one hundred (100)",
+            "fifty (50)",
+            "five hundred (500)"
+          ],
+          "correctAnswer": "four hundred thirty-five (435)"
+        },
+        "flashcard": "four hundred thirty-five (435)"
+      },
+      {
+        "language": "VI",
+        "question": "Hạ viện có bao nhiêu thành viên có quyền bỏ phiếu?",
+        "answerTemplate": "bốn trăm ba mươi lăm (435)",
+        "possibleAnswers": ["bốn trăm ba mươi lăm (435)"],
+        "multipleChoice": {
+          "options": [
+            "bốn trăm ba mươi lăm (435)",
+            "một trăm (100)",
+            "năm mươi (50)",
+            "năm trăm (500)"
+          ],
+          "correctAnswer": "bốn trăm ba mươi lăm (435)"
+        },
+        "flashcard": "bốn trăm ba mươi lăm (435)"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "We elect a U.S. Representative for how many years?",
+        "answerTemplate": "two (2)",
+        "possibleAnswers": [
+          "two (2)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "two (2)",
+            "four (4)",
+            "six (6)",
+            "eight (8)"
+          ],
+          "correctAnswer": "two (2)"
+        },
+        "flashcard": "two (2)"
+      },
+      {
+        "language": "VI",
+        "question": "Chúng ta bầu Dân biểu Hoa Kỳ trong bao nhiêu năm?",
+        "answerTemplate": "hai (2)",
+        "possibleAnswers": ["hai (2)"],
+        "multipleChoice": {
+          "options": [
+            "hai (2)",
+            "bốn (4)",
+            "sáu (6)",
+            "tám (8)"
+          ],
+          "correctAnswer": "hai (2)"
+        },
+        "flashcard": "hai (2)"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name your U.S. Representative.",
+        "answerTemplate": "Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may",
+        "possibleAnswers": [
+          "Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may"
+        ],
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Your State Senator",
+            "Your State Governor",
+            "The Vice President"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên Dân biểu Hoa Kỳ của bạn.",
+        "answerTemplate": "Câu trả lời sẽ khác nhau. [Cư dân của các vùng lãnh thổ có Đại biểu không có quyền bỏ phiếu hoặc Ủy viên Thường trú có thể",
+        "possibleAnswers": ["Câu trả lời sẽ khác nhau. [Cư dân của các vùng lãnh thổ có Đại biểu không có quyền bỏ phiếu hoặc Ủy viên Thường trú có thể"],
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Thượng nghị sĩ tiểu bang của bạn",
+            "Thống đốc tiểu bang của bạn",
+            "Phó Tổng thống"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who does a U.S. Senator represent?",
+        "answerTemplate": "all people of the state",
+        "possibleAnswers": [
+          "all people of the state"
+        ],
+        "multipleChoice": {
+          "options": [
+            "all people of the state",
+            "only people who voted for them",
+            "only their political party members",
+            "only the capital city residents"
+          ],
+          "correctAnswer": "all people of the state"
+        },
+        "flashcard": "all people of the state"
+      },
+      {
+        "language": "VI",
+        "question": "Thượng nghị sĩ Hoa Kỳ đại diện cho ai?",
+        "answerTemplate": "tất cả người dân của tiểu bang",
+        "possibleAnswers": ["tất cả người dân của tiểu bang"],
+        "multipleChoice": {
+          "options": [
+            "tất cả người dân của tiểu bang",
+            "chỉ những người bỏ phiếu cho họ",
+            "chỉ thành viên đảng chính trị của họ",
+            "chỉ cư dân thủ phủ"
+          ],
+          "correctAnswer": "tất cả người dân của tiểu bang"
+        },
+        "flashcard": "tất cả người dân của tiểu bang"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Why do some states have more Representatives than other states?",
+        "answerTemplate": "(because of) the state's population or (because) they have more people or (because) some states have more people",
+        "possibleAnswers": [
+          "(because of) the state's population",
+          "(because) they have more people",
+          "(because) some states have more people"
+        ],
+        "multipleChoice": {
+          "options": [
+            "(because of) the state's population",
+            "(because of) the state's land area",
+            "(because of) the state's wealth",
+            "(because of) when the state joined the Union"
+          ],
+          "correctAnswer": "(because of) the state's population"
+        },
+        "flashcard": "(because of) the state's population"
+      },
+      {
+        "language": "VI",
+        "question": "Tại sao một số tiểu bang có nhiều Dân biểu hơn các tiểu bang khác?",
+        "answerTemplate": "(vì) dân số của tiểu bang hoặc (vì) họ có nhiều người hơn hoặc (vì) một số tiểu bang có nhiều người hơn",
+        "possibleAnswers": ["(vì) dân số của tiểu bang hoặc (vì) họ có nhiều người hơn hoặc (vì) một số tiểu bang có nhiều người hơn"],
+        "multipleChoice": {
+          "options": [
+            "(vì) dân số của tiểu bang",
+            "(vì) diện tích đất của tiểu bang",
+            "(vì) sự giàu có của tiểu bang",
+            "(vì) thời điểm tiểu bang gia nhập Liên bang"
+          ],
+          "correctAnswer": "(vì) dân số của tiểu bang"
+        },
+        "flashcard": "(vì) dân số của tiểu bang"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "We elect a President for how many years?",
+        "answerTemplate": "four (4)",
+        "possibleAnswers": [
+          "four (4)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "four (4)",
+            "two (2)",
+            "six (6)",
+            "eight (8)"
+          ],
+          "correctAnswer": "four (4)"
+        },
+        "flashcard": "four (4)"
+      },
+      {
+        "language": "VI",
+        "question": "Chúng ta bầu Tổng thống trong bao nhiêu năm?",
+        "answerTemplate": "bốn (4)",
+        "possibleAnswers": ["bốn (4)"],
+        "multipleChoice": {
+          "options": [
+            "bốn (4)",
+            "hai (2)",
+            "sáu (6)",
+            "tám (8)"
+          ],
+          "correctAnswer": "bốn (4)"
+        },
+        "flashcard": "bốn (4)"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "In what month do we vote for President?",
+        "answerTemplate": "November",
+        "possibleAnswers": [
+          "November"
+        ],
+        "multipleChoice": {
+          "options": [
+            "November",
+            "September",
+            "October",
+            "December"
+          ],
+          "correctAnswer": "November"
+        },
+        "flashcard": "November"
+      },
+      {
+        "language": "VI",
+        "question": "Chúng ta bỏ phiếu bầu Tổng thống vào tháng nào?",
+        "answerTemplate": "tháng Mười Một",
+        "possibleAnswers": ["tháng Mười Một"],
+        "multipleChoice": {
+          "options": [
+            "tháng Mười Một",
+            "tháng Chín",
+            "tháng Mười",
+            "tháng Mười Hai"
+          ],
+          "correctAnswer": "tháng Mười Một"
+        },
+        "flashcard": "tháng Mười Một"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the name of the President of the United States now?",
+        "answerTemplate": "Donald Trump",
+        "possibleAnswers": [
+          "Donald Trump."
+        ],
+        "multipleChoice": {
+          "options": [
+            "Donald Trump",
+            "The Vice President",
+            "The Speaker of the House",
+            "The Chief Justice"
+          ],
+          "correctAnswer": "Donald Trump"
+        },
+        "flashcard": "Donald Trump"
+      },
+      {
+        "language": "VI",
+        "question": "Tên của Tổng thống Hoa Kỳ hiện nay là gì?",
+        "answerTemplate": "Donald Trump",
+        "possibleAnswers": ["Donald Trump"],
+        "multipleChoice": {
+          "options": [
+            "Donald Trump",
+            "Phó Tổng thống",
+            "Chủ tịch Hạ viện",
+            "Chánh án Tòa án Tối cao"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the name of the Vice President of the United States now?",
+        "answerTemplate": "Donald Trump",
+        "possibleAnswers": [
+          "Donald Trump"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Donald Trump",
+            "The President",
+            "The Senate Majority Leader",
+            "The Secretary of State"
+          ],
+          "correctAnswer": "Donald Trump"
+        },
+        "flashcard": "Donald Trump"
+      },
+      {
+        "language": "VI",
+        "question": "Tên của Phó Tổng thống Hoa Kỳ hiện nay là gì?",
+        "answerTemplate": "JD Vance",
+        "possibleAnswers": ["JD Vance"],
+        "multipleChoice": {
+          "options": [
+            "JD Vance",
+            "Tổng thống",
+            "Lãnh đạo Đa số Thượng viện",
+            "Bộ trưởng Ngoại giao"
+          ],
+          "correctAnswer": "JD Vance"
+        },
+        "flashcard": "JD Vance"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "If the President can no longer serve, who becomes President?",
+        "answerTemplate": "the Vice President",
+        "possibleAnswers": [
+          "the Vice President"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Vice President",
+            "the Speaker of the House",
+            "the Senate Majority Leader",
+            "the Secretary of State"
+          ],
+          "correctAnswer": "the Vice President"
+        },
+        "flashcard": "the Vice President"
+      },
+      {
+        "language": "VI",
+        "question": "Nếu Tổng thống không thể tiếp tục phục vụ, ai sẽ trở thành Tổng thống?",
+        "answerTemplate": "Phó Tổng thống",
+        "possibleAnswers": ["Phó Tổng thống"],
+        "multipleChoice": {
+          "options": [
+            "Phó Tổng thống",
+            "Chủ tịch Hạ viện",
+            "Lãnh đạo Đa số Thượng viện",
+            "Bộ trưởng Ngoại giao"
+          ],
+          "correctAnswer": "Phó Tổng thống"
+        },
+        "flashcard": "Phó Tổng thống"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "If both the President and the Vice President can no longer serve, who becomes President?",
+        "answerTemplate": "the Speaker of the House",
+        "possibleAnswers": [
+          "the Speaker of the House"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Speaker of the House",
+            "the Senate Majority Leader",
+            "the Chief Justice",
+            "the Secretary of Defense"
+          ],
+          "correctAnswer": "the Speaker of the House"
+        },
+        "flashcard": "the Speaker of the House"
+      },
+      {
+        "language": "VI",
+        "question": "Nếu cả Tổng thống và Phó Tổng thống đều không thể phục vụ, ai sẽ trở thành Tổng thống?",
+        "answerTemplate": "Chủ tịch Hạ viện",
+        "possibleAnswers": ["Chủ tịch Hạ viện"],
+        "multipleChoice": {
+          "options": [
+            "Chủ tịch Hạ viện",
+            "Lãnh đạo Đa số Thượng viện",
+            "Chánh án Tòa án Tối cao",
+            "Bộ trưởng Quốc phòng"
+          ],
+          "correctAnswer": "Chủ tịch Hạ viện"
+        },
+        "flashcard": "Chủ tịch Hạ viện"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who is the Commander in Chief of the military?",
+        "answerTemplate": "the President",
+        "possibleAnswers": [
+          "the President"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the President",
+            "the Secretary of Defense",
+            "the Chairman of the Joint Chiefs",
+            "the Vice President"
+          ],
+          "correctAnswer": "the President"
+        },
+        "flashcard": "the President"
+      },
+      {
+        "language": "VI",
+        "question": "Ai là Tổng Tư lệnh của quân đội?",
+        "answerTemplate": "Tổng thống",
+        "possibleAnswers": ["Tổng thống"],
+        "multipleChoice": {
+          "options": [
+            "Tổng thống",
+            "Bộ trưởng Quốc phòng",
+            "Chủ tịch Hội đồng Tham mưu trưởng Liên quân",
+            "Phó Tổng thống"
+          ],
+          "correctAnswer": "Tổng thống"
+        },
+        "flashcard": "Tổng thống"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who signs bills to become laws?",
+        "answerTemplate": "the President",
+        "possibleAnswers": [
+          "the President"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the President",
+            "the Vice President",
+            "the Speaker of the House",
+            "the Chief Justice"
+          ],
+          "correctAnswer": "the President"
+        },
+        "flashcard": "the President"
+      },
+      {
+        "language": "VI",
+        "question": "Ai ký các dự luật để trở thành luật?",
+        "answerTemplate": "Tổng thống",
+        "possibleAnswers": ["Tổng thống"],
+        "multipleChoice": {
+          "options": [
+            "Tổng thống",
+            "Phó Tổng thống",
+            "Chủ tịch Hạ viện",
+            "Chánh án Tòa án Tối cao"
+          ],
+          "correctAnswer": "Tổng thống"
+        },
+        "flashcard": "Tổng thống"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who vetoes bills?",
+        "answerTemplate": "the President",
+        "possibleAnswers": [
+          "the President"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the President",
+            "Congress",
+            "the Supreme Court",
+            "the Vice President"
+          ],
+          "correctAnswer": "the President"
+        },
+        "flashcard": "the President"
+      },
+      {
+        "language": "VI",
+        "question": "Ai phủ quyết các dự luật?",
+        "answerTemplate": "Tổng thống",
+        "possibleAnswers": ["Tổng thống"],
+        "multipleChoice": {
+          "options": [
+            "Tổng thống",
+            "Quốc hội",
+            "Tòa án Tối cao",
+            "Phó Tổng thống"
+          ],
+          "correctAnswer": "Tổng thống"
+        },
+        "flashcard": "Tổng thống"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What does the President's Cabinet do?",
+        "answerTemplate": "advises the President",
+        "possibleAnswers": [
+          "advises the President"
+        ],
+        "multipleChoice": {
+          "options": [
+            "advises the President",
+            "makes laws",
+            "interprets the Constitution",
+            "commands the military"
+          ],
+          "correctAnswer": "advises the President"
+        },
+        "flashcard": "advises the President"
+      },
+      {
+        "language": "VI",
+        "question": "Nội các Tổng thống làm gì?",
+        "answerTemplate": "tư vấn cho Tổng thống",
+        "possibleAnswers": ["tư vấn cho Tổng thống"],
+        "multipleChoice": {
+          "options": [
+            "tư vấn cho Tổng thống",
+            "làm luật",
+            "giải thích Hiến pháp",
+            "chỉ huy quân đội"
+          ],
+          "correctAnswer": "tư vấn cho Tổng thống"
+        },
+        "flashcard": "tư vấn cho Tổng thống"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What are two Cabinet-level positions?",
+        "answerTemplate": "Secretary of Agriculture or Secretary of Commerce or Secretary of Defense or Secretary of Education or Secretary of Energy or Secretary of Health and Human Services or Secretary of Homeland Security or Secretary of Housing and Urban Development or Secretary of the Interior or Secretary of Labor or Secretary of State or Secretary of Transportation or Secretary of the Treasury or Secretary of Veterans Affairs or Attorney General or Vice President",
+        "possibleAnswers": [
+          "Secretary of Agriculture",
+          "Secretary of Commerce",
+          "Secretary of Defense",
+          "Secretary of Education",
+          "Secretary of Energy",
+          "Secretary of Health and Human Services",
+          "Secretary of Homeland Security",
+          "Secretary of Housing and Urban Development",
+          "Secretary of the Interior",
+          "Secretary of Labor",
+          "Secretary of State",
+          "Secretary of Transportation",
+          "Secretary of the Treasury",
+          "Secretary of Veterans Affairs",
+          "Attorney General",
+          "Vice President"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Secretary of State",
+            "Speaker of the House",
+            "Senate Majority Leader",
+            "Chief Justice"
+          ],
+          "correctAnswer": "Secretary of State"
+        },
+        "flashcard": "Secretary of State"
+      },
+      {
+        "language": "VI",
+        "question": "Hai chức vụ cấp Nội các là gì?",
+        "answerTemplate": "Bộ trưởng Nông nghiệp hoặc Bộ trưởng Thương mại hoặc Bộ trưởng Quốc phòng hoặc Bộ trưởng Giáo dục hoặc Bộ trưởng Năng lượng hoặc Bộ trưởng Y tế và Dịch vụ Nhân sinh hoặc Bộ trưởng An ninh Nội địa hoặc Bộ trưởng Nhà ở và Phát triển Đô thị hoặc Bộ trưởng Nội vụ hoặc Bộ trưởng Lao động hoặc Bộ trưởng Ngoại giao hoặc Bộ trưởng Giao thông Vận tải hoặc Bộ trưởng Tài chính hoặc Bộ trưởng Cựu chiến binh hoặc Tổng Chám lý hoặc Phó Tổng thống",
+        "possibleAnswers": ["Bộ trưởng Nông nghiệp"," Bộ trưởng Thương mại "," Bộ trưởng Quốc phòng "," Bộ trưởng Giáo dục "," Bộ trưởng Năng lượng"," Bộ trưởng Y tế và Dịch vụ Nhân sinh"," Bộ trưởng An ninh Nội địa"," Bộ trưởng Nhà ở và Phát triển Đô thị"," Bộ trưởng Nội vụ"," Bộ trưởng Lao động hoặc Bộ trưởng Ngoại giao hoặc Bộ trưởng Giao thông Vận tải hoặc Bộ trưởng Tài chính hoặc Bộ trưởng Cựu chiến binh hoặc Tổng Chám lý hoặc Phó Tổng thống"],
+        "multipleChoice": {
+          "options": [
+            "Bộ trưởng Ngoại giao",
+            "Chủ tịch Hạ viện",
+            "Lãnh đạo Đa số Thượng viện",
+            "Chánh án Tòa án Tối cao"
+          ],
+          "correctAnswer": "Bộ trưởng Ngoại giao"
+        },
+        "flashcard": "Bộ trưởng Ngoại giao"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What does the judicial branch do?",
+        "answerTemplate": "reviews laws or explains laws or resolves disputes (disagreements) or decides if a law goes against the Constitution",
+        "possibleAnswers": [
+          "reviews laws",
+          "explains laws",
+          "resolves disputes (disagreements)",
+          "decides if a law goes against the Constitution"
+        ],
+        "multipleChoice": {
+          "options": [
+            "reviews laws",
+            "makes laws",
+            "enforces laws",
+            "vetoes laws"
+          ],
+          "correctAnswer": "reviews laws"
+        },
+        "flashcard": "reviews laws"
+      },
+      {
+        "language": "VI",
+        "question": "Nhánh tư pháp làm gì?",
+        "answerTemplate": "xem xét luật pháp hoặc giải thích luật pháp hoặc giải quyết tranh chấp (bất đồng) hoặc quyết định xem luật có vi phạm Hiến pháp không",
+        "possibleAnswers": ["xem xét luật pháp"," giải thích luật pháp"," giải quyết tranh chấp (bất đồng)"," quyết định xem luật có vi phạm Hiến pháp không"],
+        "multipleChoice": {
+          "options": [
+            "xem xét luật pháp",
+            "làm luật",
+            "thi hành luật",
+            "phủ quyết luật"
+          ],
+          "correctAnswer": "xem xét luật pháp"
+        },
+        "flashcard": "xem xét luật pháp"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the highest court in the United States?",
+        "answerTemplate": "the Supreme Court",
+        "possibleAnswers": [
+          "the Supreme Court"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Supreme Court",
+            "the Federal Court",
+            "the District Court",
+            "the Appeals Court"
+          ],
+          "correctAnswer": "the Supreme Court"
+        },
+        "flashcard": "the Supreme Court"
+      },
+      {
+        "language": "VI",
+        "question": "Tòa án cao nhất ở Hoa Kỳ là gì?",
+        "answerTemplate": "Tòa án Tối cao",
+        "possibleAnswers": ["Tòa án Tối cao"],
+        "multipleChoice": {
+          "options": [
+            "Tòa án Tối cao",
+            "Tòa án Liên bang",
+            "Tòa án Quận",
+            "Tòa Phúc thẩm"
+          ],
+          "correctAnswer": "Tòa án Tối cao"
+        },
+        "flashcard": "Tòa án Tối cao"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "How many justices are on the Supreme Court?",
+        "answerTemplate": "Visit uscis.gov/citizenship/testupdates for the number of justices on the Supreme Court.",
+        "possibleAnswers": [
+          "Visit uscis.gov/citizenship/testupdates for the number of justices on the Supreme Court."
+        ],
+        "multipleChoice": {
+          "options": [
+            "nine (9)",
+            "seven (7)",
+            "eleven (11)",
+            "five (5)"
+          ],
+          "correctAnswer": "nine (9)"
+        },
+        "flashcard": "nine (9)"
+      },
+      {
+        "language": "VI",
+        "question": "Có bao nhiêu thẩm phán trong Tòa án Tối cao?",
+        "answerTemplate": "Truy cập uscis.gov/citizenship/testupdates để biết số lượng thẩm phán trong Tòa án Tối cao.",
+        "possibleAnswers": ["Truy cập uscis.gov/citizenship/testupdates để biết số lượng thẩm phán trong Tòa án Tối cao."],
+        "multipleChoice": {
+          "options": [
+            "chín (9)",
+            "bảy (7)",
+            "mười một (11)",
+            "năm (5)"
+          ],
+          "correctAnswer": "chín (9)"
+        },
+        "flashcard": "chín (9)"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "DYNAMIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who is the Chief Justice of the United States now?",
+        "answerTemplate": "{{answer}}",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "The President",
+            "The Vice President",
+            "The Speaker of the House"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      },
+      {
+        "language": "VI",
+        "question": "Chánh án Tòa án Tối cao Hoa Kỳ hiện nay là ai?",
+        "answerTemplate": "{{answer}}",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Tổng thống",
+            "Phó Tổng thống",
+            "Chủ tịch Hạ viện"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Under our Constitution, some powers belong to the states. What is one power of the states?",
+        "answerTemplate": "provide schooling and education or provide protection (police) or provide safety (fire departments) or give a driver's license or approve zoning and land use",
+        "possibleAnswers": [
+          "provide schooling and education",
+          "provide protection (police)",
+          "provide safety (fire departments)",
+          "give a driver's license",
+          "approve zoning and land use"
+        ],
+        "multipleChoice": {
+          "options": [
+            "provide schooling and education",
+            "declare war",
+            "print money",
+            "make treaties with foreign countries"
+          ],
+          "correctAnswer": "provide schooling and education"
+        },
+        "flashcard": "provide schooling and education"
+      },
+      {
+        "language": "VI",
+        "question": "Theo Hiến pháp của chúng ta, một số quyền lực thuộc về các tiểu bang. Một quyền lực của các tiểu bang là gì?",
+        "answerTemplate": "cung cấp giáo dục và đào tạo hoặc cung cấp bảo vệ (cảnh sát) hoặc cung cấp an toàn (sở cứu hỏa) hoặc cấp bằng lái xe hoặc phê duyệt quy hoạch và sử dụng đất",
+        "possibleAnswers": ["cung cấp giáo dục và đào tạo hoặc cung cấp bảo vệ (cảnh sát) hoặc cung cấp an toàn (sở cứu hỏa) hoặc cấp bằng lái xe hoặc phê duyệt quy hoạch và sử dụng đất"],
+        "multipleChoice": {
+          "options": [
+            "cung cấp giáo dục và đào tạo",
+            "tuyên chiến",
+            "in tiền",
+            "ký hiệp ước với các nước ngoài"
+          ],
+          "correctAnswer": "cung cấp giáo dục và đào tạo"
+        },
+        "flashcard": "cung cấp giáo dục và đào tạo"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "DYNAMIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who is the Governor of your state now?",
+        "answerTemplate": "{{answer}}",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Your State Senator",
+            "Your U.S. Representative",
+            "The President"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      },
+      {
+        "language": "VI",
+        "question": "Thống đốc của tiểu bang bạn hiện nay là ai?",
+        "answerTemplate": "{{answer}}",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Thượng nghị sĩ tiểu bang của bạn",
+            "Dân biểu Hoa Kỳ của bạn",
+            "Tổng thống"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "DYNAMIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the capital of your state?",
+        "answerTemplate": "{{answer}}",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Washington, D.C.",
+            "The largest city in your state",
+            "New York City"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      },
+      {
+        "language": "VI",
+        "question": "Thủ phủ của tiểu bang bạn là gì?",
+        "answerTemplate": "{{answer}}",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Washington, D.C.",
+            "Thành phố lớn nhất trong tiểu bang của bạn",
+            "Thành phố New York"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What are the two major political parties in the United States?",
+        "answerTemplate": "Democratic and Republican",
+        "possibleAnswers": [
+          "Democratic and Republican"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Democratic and Republican",
+            "Liberal and Conservative",
+            "Federalist and Anti-Federalist",
+            "Whig and Tory"
+          ],
+          "correctAnswer": "Democratic and Republican"
+        },
+        "flashcard": "Democratic and Republican"
+      },
+      {
+        "language": "VI",
+        "question": "Hai đảng chính trị chính ở Hoa Kỳ là gì?",
+        "answerTemplate": "Đảng Dân chủ và Đảng Cộng hòa",
+        "possibleAnswers": ["Đảng Dân chủ và Đảng Cộng hòa"],
+        "multipleChoice": {
+          "options": [
+            "Đảng Dân chủ và Đảng Cộng hòa",
+            "Đảng Tự do và Đảng Bảo thủ",
+            "Đảng Liên bang và Đảng Chống Liên bang",
+            "Đảng Whig và Đảng Tory"
+          ],
+          "correctAnswer": "Đảng Dân chủ và Đảng Cộng hòa"
+        },
+        "flashcard": "Đảng Dân chủ và Đảng Cộng hòa"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the political party of the President now?",
+        "answerTemplate": "Visit uscis.gov/citizenship/testupdates for the political party of the President.",
+        "possibleAnswers": [
+          "Visit uscis.gov/citizenship/testupdates for the political party of the President."
+        ],
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Independent",
+            "Green Party",
+            "Libertarian"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      },
+      {
+        "language": "VI",
+        "question": "Đảng chính trị của Tổng thống hiện nay là gì?",
+        "answerTemplate": "Truy cập uscis.gov/citizenship/testupdates để biết đảng chính trị của Tổng thống.",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Độc lập",
+            "Đảng Xanh",
+            "Đảng Tự do"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the name of the Speaker of the House of Representatives now?",
+        "answerTemplate": "Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives.",
+        "possibleAnswers": [
+          "Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives."
+        ],
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "The Vice President",
+            "The Chief Justice",
+            "The Senate Majority Leader"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      },
+      {
+        "language": "VI",
+        "question": "Tên của Chủ tịch Hạ viện hiện nay là gì?",
+        "answerTemplate": "Truy cập uscis.gov/citizenship/testupdates để biết tên Chủ tịch Hạ viện.",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "{{answer}}",
+            "Phó Tổng thống",
+            "Chánh án Tòa án Tối cao",
+            "Lãnh đạo Đa số Thượng viện"
+          ],
+          "correctAnswer": "{{answer}}"
+        },
+        "flashcard": "{{answer}}"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "version": "VERSION_2008",
+    "category": "Rights",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "There are four amendments to the Constitution about who can vote. Describe one of them.",
+        "answerTemplate": "Citizens eighteen (18) and older (can vote). or You don't have to pay (a poll tax) to vote. or Any citizen can vote. (Women and men can vote.) or A male citizen of any race (can vote).",
+        "possibleAnswers": [
+          "Citizens eighteen (18) and older (can vote).",
+          "You don't have to pay (a poll tax) to vote.",
+          "Any citizen can vote. (Women and men can vote.)",
+          "A male citizen of any race (can vote)."
+        ],
+        "multipleChoice": {
+          "options": [
+            "Citizens eighteen (18) and older (can vote).",
+            "Only property owners can vote.",
+            "Only college graduates can vote.",
+            "Only married citizens can vote."
+          ],
+          "correctAnswer": "Citizens eighteen (18) and older (can vote)."
+        },
+        "flashcard": "Citizens eighteen (18) and older (can vote)."
+      },
+      {
+        "language": "VI",
+        "question": "Có bốn tu chính án về ai có thể bỏ phiếu. Mô tả một trong số đó.",
+        "answerTemplate": "Công dân mười tám (18) tuổi trở lên (có thể bỏ phiếu). hoặc Bạn không phải trả (thuế bầu cử) để bỏ phiếu. hoặc Bất kỳ công dân nào cũng có thể bỏ phiếu. (Phụ nữ và nam giới có thể bỏ phiếu.) hoặc Công dân nam của bất kỳ chủng tộc nào (có thể bỏ phiếu).",
+        "possibleAnswers": ["Công dân mười tám (18) tuổi trở lên (có thể bỏ phiếu)."," Bạn không phải trả (thuế bầu cử) để bỏ phiếu."," Bất kỳ công dân nào cũng có thể bỏ phiếu. (Phụ nữ và nam giới có thể bỏ phiếu.)"," Công dân nam của bất kỳ chủng tộc nào (có thể bỏ phiếu)."],
+        "multipleChoice": {
+          "options": [
+            "Công dân mười tám (18) tuổi trở lên (có thể bỏ phiếu).",
+            "Chỉ chủ sở hữu tài sản mới có thể bỏ phiếu.",
+            "Chỉ sinh viên tốt nghiệp đại học mới có thể bỏ phiếu.",
+            "Chỉ công dân đã kết hôn mới có thể bỏ phiếu."
+          ],
+          "correctAnswer": "Công dân mười tám (18) tuổi trở lên (có thể bỏ phiếu)."
+        },
+        "flashcard": "Công dân mười tám (18) tuổi trở lên (có thể bỏ phiếu)."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is one responsibility that is only for United States citizens?",
+        "answerTemplate": "serve on a jury or vote in a federal election",
+        "possibleAnswers": [
+          "serve on a jury",
+          "vote in a federal election"
+        ],
+        "multipleChoice": {
+          "options": [
+            "serve on a jury",
+            "pay taxes",
+            "obey the law",
+            "get a driver's license"
+          ],
+          "correctAnswer": "serve on a jury"
+        },
+        "flashcard": "serve on a jury"
+      },
+      {
+        "language": "VI",
+        "question": "Một trách nhiệm chỉ dành cho công dân Hoa Kỳ là gì?",
+        "answerTemplate": "phục vụ trong bồi thẩm đoàn hoặc bỏ phiếu trong cuộc bầu cử liên bang",
+        "possibleAnswers": ["phục vụ trong bồi thẩm đoàn"," bỏ phiếu trong cuộc bầu cử liên bang"],
+        "multipleChoice": {
+          "options": [
+            "phục vụ trong bồi thẩm đoàn",
+            "nộp thuế",
+            "tuân theo luật pháp",
+            "lấy bằng lái xe"
+          ],
+          "correctAnswer": "phục vụ trong bồi thẩm đoàn"
+        },
+        "flashcard": "phục vụ trong bồi thẩm đoàn"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one right only for United States citizens.",
+        "answerTemplate": "vote in a federal election or run for federal office",
+        "possibleAnswers": [
+          "vote in a federal election",
+          "run for federal office"
+        ],
+        "multipleChoice": {
+          "options": [
+            "vote in a federal election",
+            "freedom of speech",
+            "freedom of religion",
+            "right to bear arms"
+          ],
+          "correctAnswer": "vote in a federal election"
+        },
+        "flashcard": "vote in a federal election"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một quyền chỉ dành cho công dân Hoa Kỳ.",
+        "answerTemplate": "bỏ phiếu trong cuộc bầu cử liên bang hoặc tranh cử văn phòng liên bang",
+        "possibleAnswers": ["bỏ phiếu trong cuộc bầu cử liên bang"," tranh cử văn phòng liên bang"],
+        "multipleChoice": {
+          "options": [
+            "bỏ phiếu trong cuộc bầu cử liên bang",
+            "tự do ngôn luận",
+            "tự do tôn giáo",
+            "quyền mang vũ khí"
+          ],
+          "correctAnswer": "bỏ phiếu trong cuộc bầu cử liên bang"
+        },
+        "flashcard": "bỏ phiếu trong cuộc bầu cử liên bang"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What are two rights of everyone living in the United States?",
+        "answerTemplate": "freedom of expression or freedom of speech or freedom of assembly or freedom to petition the government or freedom of religion or the right to bear arms",
+        "possibleAnswers": [
+          "freedom of expression",
+          "freedom of speech",
+          "freedom of assembly",
+          "freedom to petition the government",
+          "freedom of religion",
+          "the right to bear arms"
+        ],
+        "multipleChoice": {
+          "options": [
+            "freedom of speech",
+            "right to vote in federal elections",
+            "right to run for federal office",
+            "right to serve on a jury"
+          ],
+          "correctAnswer": "freedom of speech"
+        },
+        "flashcard": "freedom of speech"
+      },
+      {
+        "language": "VI",
+        "question": "Hai quyền của mọi người sống ở Hoa Kỳ là gì?",
+        "answerTemplate": "tự do ngôn luận hoặc tự do biểu đạt hoặc tự do hội họp hoặc tự do kiến nghị với chính phủ hoặc tự do tôn giáo hoặc quyền mang vũ khí",
+        "possibleAnswers": ["tự do ngôn luận hoặc tự do biểu đạt hoặc tự do hội họp hoặc tự do kiến nghị với chính phủ hoặc tự do tôn giáo hoặc quyền mang vũ khí"],
+        "multipleChoice": {
+          "options": [
+            "tự do ngôn luận",
+            "quyền bỏ phiếu trong bầu cử liên bang",
+            "quyền tranh cử văn phòng liên bang",
+            "quyền phục vụ trong bồi thẩm đoàn"
+          ],
+          "correctAnswer": "tự do ngôn luận"
+        },
+        "flashcard": "tự do ngôn luận"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What do we show loyalty to when we say the Pledge of Allegiance?",
+        "answerTemplate": "the United States or the flag",
+        "possibleAnswers": [
+          "the United States",
+          "the flag"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the United States",
+            "the President",
+            "our state",
+            "our city"
+          ],
+          "correctAnswer": "the United States"
+        },
+        "flashcard": "the United States"
+      },
+      {
+        "language": "VI",
+        "question": "Chúng ta thể hiện lòng trung thành với ai khi chúng ta nói Lời Tuyên thệ Trung thành?",
+        "answerTemplate": "Hoa Kỳ hoặc lá cờ",
+        "possibleAnswers": ["Hoa Kỳ hoặc lá cờ"],
+        "multipleChoice": {
+          "options": [
+            "Hoa Kỳ",
+            "Tổng thống",
+            "tiểu bang của chúng ta",
+            "thành phố của chúng ta"
+          ],
+          "correctAnswer": "Hoa Kỳ"
+        },
+        "flashcard": "Hoa Kỳ"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is one promise you make when you become a United States citizen?",
+        "answerTemplate": "give up loyalty to other countries or defend the Constitution and laws of the United States or obey the laws of the United States or serve in the U.S. military (if needed) or serve (do important work for) the nation (if needed) or be loyal to the United States",
+        "possibleAnswers": [
+          "give up loyalty to other countries",
+          "defend the Constitution and laws of the United States",
+          "obey the laws of the United States",
+          "serve in the U.S. military (if needed)",
+          "serve (do important work for) the nation (if needed)",
+          "be loyal to the United States"
+        ],
+        "multipleChoice": {
+          "options": [
+            "be loyal to the United States",
+            "pay higher taxes",
+            "speak only English",
+            "never leave the country"
+          ],
+          "correctAnswer": "be loyal to the United States"
+        },
+        "flashcard": "be loyal to the United States"
+      },
+      {
+        "language": "VI",
+        "question": "Một lời hứa bạn thực hiện khi trở thành công dân Hoa Kỳ là gì?",
+        "answerTemplate": "từ bỏ lòng trung thành với các quốc gia khác hoặc bảo vệ Hiến pháp và luật pháp của Hoa Kỳ hoặc tuân theo luật pháp của Hoa Kỳ hoặc phục vụ trong quân đội Hoa Kỳ (nếu cần) hoặc phục vụ (làm công việc quan trọng cho) quốc gia (nếu cần) hoặc trung thành với Hoa Kỳ",
+        "possibleAnswers": ["từ bỏ lòng trung thành với các quốc gia khác hoặc bảo vệ Hiến pháp và luật pháp của Hoa Kỳ hoặc tuân theo luật pháp của Hoa Kỳ hoặc phục vụ trong quân đội Hoa Kỳ (nếu cần) hoặc phục vụ (làm công việc quan trọng cho) quốc gia (nếu cần) hoặc trung thành với Hoa Kỳ"],
+        "multipleChoice": {
+          "options": [
+            "trung thành với Hoa Kỳ",
+            "nộp thuế cao hơn",
+            "chỉ nói tiếng Anh",
+            "không bao giờ rời khỏi đất nước"
+          ],
+          "correctAnswer": "trung thành với Hoa Kỳ"
+        },
+        "flashcard": "trung thành với Hoa Kỳ"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "version": "VERSION_2008",
+    "category": "Rights",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "How old do citizens have to be to vote for President?",
+        "answerTemplate": "eighteen (18) and older",
+        "possibleAnswers": [
+          "eighteen (18) and older"
+        ],
+        "multipleChoice": {
+          "options": [
+            "eighteen (18) and older",
+            "twenty-one (21) and older",
+            "sixteen (16) and older",
+            "twenty-five (25) and older"
+          ],
+          "correctAnswer": "eighteen (18) and older"
+        },
+        "flashcard": "eighteen (18) and older"
+      },
+      {
+        "language": "VI",
+        "question": "Công dân phải bao nhiêu tuổi để bỏ phiếu cho Tổng thống?",
+        "answerTemplate": "mười tám (18) tuổi trở lên",
+        "possibleAnswers": ["mười tám (18) tuổi trở lên"],
+        "multipleChoice": {
+          "options": [
+            "mười tám (18) tuổi trở lên",
+            "hai mươi mốt (21) tuổi trở lên",
+            "mười sáu (16) tuổi trở lên",
+            "hai mươi lăm (25) tuổi trở lên"
+          ],
+          "correctAnswer": "mười tám (18) tuổi trở lên"
+        },
+        "flashcard": "mười tám (18) tuổi trở lên"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What are two ways that Americans can participate in their democracy?",
+        "answerTemplate": "vote or join a political party or help with a campaign or join a civic group or join a community group or give an elected official your opinion on an issue or call Senators and Representatives or publicly support or oppose an issue or policy or run for office or write to a newspaper",
+        "possibleAnswers": [
+          "vote",
+          "join a political party",
+          "help with a campaign",
+          "join a civic group",
+          "join a community group",
+          "give an elected official your opinion on an issue",
+          "call Senators and Representatives",
+          "publicly support or oppose an issue or policy",
+          "run for office",
+          "write to a newspaper"
+        ],
+        "multipleChoice": {
+          "options": [
+            "vote",
+            "pay taxes only",
+            "avoid politics completely",
+            "move to another country"
+          ],
+          "correctAnswer": "vote"
+        },
+        "flashcard": "vote"
+      },
+      {
+        "language": "VI",
+        "question": "Hai cách mà người Mỹ có thể tham gia vào nền dân chủ của họ là gì?",
+        "answerTemplate": "bỏ phiếu hoặc tham gia đảng chính trị hoặc giúp đỡ chiến dịch hoặc tham gia nhóm dân sự hoặc tham gia nhóm cộng đồng hoặc đưa ra ý kiến của bạn cho quan chức được bầu về một vấn đề hoặc gọi cho Thượng nghị sĩ và Dân biểu hoặc công khai ủng hộ hoặc phản đối một vấn đề hoặc chính sách hoặc tranh cử hoặc viết cho báo",
+        "possibleAnswers": ["bỏ phiếu hoặc tham gia đảng chính trị hoặc giúp đỡ chiến dịch hoặc tham gia nhóm dân sự hoặc tham gia nhóm cộng đồng hoặc đưa ra ý kiến của bạn cho quan chức được bầu về một vấn đề hoặc gọi cho Thượng nghị sĩ và Dân biểu hoặc công khai ủng hộ hoặc phản đối một vấn đề hoặc chính sách hoặc tranh cử hoặc viết cho báo"],
+        "multipleChoice": {
+          "options": [
+            "bỏ phiếu",
+            "chỉ nộp thuế",
+            "tránh chính trị hoàn toàn",
+            "chuyển đến quốc gia khác"
+          ],
+          "correctAnswer": "bỏ phiếu"
+        },
+        "flashcard": "bỏ phiếu"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "When is the last day you can send in federal income tax forms?",
+        "answerTemplate": "April 15",
+        "possibleAnswers": [
+          "April 15"
+        ],
+        "multipleChoice": {
+          "options": [
+            "April 15",
+            "December 31",
+            "January 1",
+            "July 4"
+          ],
+          "correctAnswer": "April 15"
+        },
+        "flashcard": "April 15"
+      },
+      {
+        "language": "VI",
+        "question": "Ngày cuối cùng bạn có thể gửi mẫu thuế thu nhập liên bang là khi nào?",
+        "answerTemplate": "ngày 15 tháng 4",
+        "possibleAnswers": ["ngày 15 tháng 4"],
+        "multipleChoice": {
+          "options": [
+            "ngày 15 tháng 4",
+            "ngày 31 tháng 12",
+            "ngày 1 tháng 1",
+            "ngày 4 tháng 7"
+          ],
+          "correctAnswer": "ngày 15 tháng 4"
+        },
+        "flashcard": "ngày 15 tháng 4"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "When must all men register for the Selective Service?",
+        "answerTemplate": "at age eighteen (18) or between eighteen (18) and twenty-six (26)",
+        "possibleAnswers": [
+          "at age eighteen (18)",
+          "between eighteen (18) and twenty-six (26)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "at age eighteen (18)",
+            "at age twenty-one (21)",
+            "at age sixteen (16)",
+            "at age thirty (30)"
+          ],
+          "correctAnswer": "at age eighteen (18)"
+        },
+        "flashcard": "at age eighteen (18)"
+      },
+      {
+        "language": "VI",
+        "question": "Khi nào tất cả nam giới phải đăng ký Dịch vụ Tuyển chọn?",
+        "answerTemplate": "ở tuổi mười tám (18) hoặc giữa mười tám (18) và hai mươi sáu (26)",
+        "possibleAnswers": ["ở tuổi mười tám (18) hoặc giữa mười tám (18) và hai mươi sáu (26)"],
+        "multipleChoice": {
+          "options": [
+            "ở tuổi mười tám (18)",
+            "ở tuổi hai mươi mốt (21)",
+            "ở tuổi mười sáu (16)",
+            "ở tuổi ba mươi (30)"
+          ],
+          "correctAnswer": "ở tuổi mười tám (18)"
+        },
+        "flashcard": "ở tuổi mười tám (18)"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is one reason colonists came to America?",
+        "answerTemplate": "freedom or political liberty or religious freedom or economic opportunity or practice their religion or escape persecution",
+        "possibleAnswers": [
+          "freedom",
+          "political liberty",
+          "religious freedom",
+          "economic opportunity",
+          "practice their religion",
+          "escape persecution"
+        ],
+        "multipleChoice": {
+          "options": [
+            "freedom",
+            "better weather",
+            "to find gold easily",
+            "because they were forced by the King"
+          ],
+          "correctAnswer": "freedom"
+        },
+        "flashcard": "freedom"
+      },
+      {
+        "language": "VI",
+        "question": "Một lý do thực dân đến Mỹ là gì?",
+        "answerTemplate": "tự do hoặc tự do chính trị hoặc tự do tôn giáo hoặc cơ hội kinh tế hoặc thực hành tôn giáo của họ hoặc thoát khỏi sự bức hại",
+        "possibleAnswers": ["tự do hoặc tự do chính trị hoặc tự do tôn giáo hoặc cơ hội kinh tế hoặc thực hành tôn giáo của họ hoặc thoát khỏi sự bức hại"],
+        "multipleChoice": {
+          "options": [
+            "tự do",
+            "thời tiết tốt hơn",
+            "để tìm vàng dễ dàng",
+            "vì họ bị Vua ép buộc"
+          ],
+          "correctAnswer": "tự do"
+        },
+        "flashcard": "tự do"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who lived in America before the Europeans arrived?",
+        "answerTemplate": "American Indians or Native Americans",
+        "possibleAnswers": [
+          "American Indians",
+          "Native Americans"
+        ],
+        "multipleChoice": {
+          "options": [
+            "American Indians",
+            "Africans",
+            "British colonists",
+            "Spanish conquistadors"
+          ],
+          "correctAnswer": "American Indians"
+        },
+        "flashcard": "American Indians"
+      },
+      {
+        "language": "VI",
+        "question": "Ai sống ở Mỹ trước khi người Châu Âu đến?",
+        "answerTemplate": "thổ dân Mỹ hoặc người Mỹ bản địa",
+        "possibleAnswers": ["thổ dân Mỹ hoặc người Mỹ bản địa"],
+        "multipleChoice": {
+          "options": [
+            "thổ dân Mỹ",
+            "người Châu Phi",
+            "thực dân Anh",
+            "người chinh phục Tây Ban Nha"
+          ],
+          "correctAnswer": "thổ dân Mỹ"
+        },
+        "flashcard": "thổ dân Mỹ"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What group of people was taken to America and sold as slaves?",
+        "answerTemplate": "Africans or people from Africa",
+        "possibleAnswers": [
+          "Africans",
+          "people from Africa"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Africans",
+            "Native Americans",
+            "Europeans",
+            "Asians"
+          ],
+          "correctAnswer": "Africans"
+        },
+        "flashcard": "Africans"
+      },
+      {
+        "language": "VI",
+        "question": "Nhóm người nào đã bị đưa đến Mỹ và bán làm nô lệ?",
+        "answerTemplate": "người Châu Phi hoặc người từ Châu Phi",
+        "possibleAnswers": ["người Châu Phi", "người từ Châu Phi"],
+        "multipleChoice": {
+          "options": [
+            "người Châu Phi",
+            "người Mỹ bản địa",
+            "người Châu Âu",
+            "người Châu Á"
+          ],
+          "correctAnswer": "người Châu Phi"
+        },
+        "flashcard": "người Châu Phi"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Why did the colonists fight the British?",
+        "answerTemplate": "because of high taxes (taxation without representation) or because the British army stayed in their houses (boarding, quartering) or because they didn't have self-government",
+        "possibleAnswers": [
+          "because of high taxes (taxation without representation)",
+          "because the British army stayed in their houses (boarding, quartering)",
+          "because they didn't have self-government"
+        ],
+        "multipleChoice": {
+          "options": [
+            "because of high taxes (taxation without representation)",
+            "because of bad weather",
+            "because they didn't like tea",
+            "because the British spoke differently"
+          ],
+          "correctAnswer": "because of high taxes (taxation without representation)"
+        },
+        "flashcard": "because of high taxes (taxation without representation)"
+      },
+      {
+        "language": "VI",
+        "question": "Tại sao thực dân chiến đấu với người Anh?",
+        "answerTemplate": "vì thuế cao (đánh thuế mà không có đại diện) hoặc vì quân đội Anh ở trong nhà của họ (trú đóng quân) hoặc vì họ không có chính quyền tự quản",
+        "possibleAnswers": ["vì thuế cao (đánh thuế mà không có đại diện) hoặc vì quân đội Anh ở trong nhà của họ (trú đóng quân) hoặc vì họ không có chính quyền tự quản"],
+        "multipleChoice": {
+          "options": [
+            "vì thuế cao (đánh thuế mà không có đại diện)",
+            "vì thời tiết xấu",
+            "vì họ không thích trà",
+            "vì người Anh nói khác"
+          ],
+          "correctAnswer": "vì thuế cao (đánh thuế mà không có đại diện)"
+        },
+        "flashcard": "vì thuế cao (đánh thuế mà không có đại diện)"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who wrote the Declaration of Independence?",
+        "answerTemplate": "(Thomas) Jefferson",
+        "possibleAnswers": [
+          "(Thomas) Jefferson"
+        ],
+        "multipleChoice": {
+          "options": [
+            "(Thomas) Jefferson",
+            "(George) Washington",
+            "(Benjamin) Franklin",
+            "(John) Adams"
+          ],
+          "correctAnswer": "(Thomas) Jefferson"
+        },
+        "flashcard": "(Thomas) Jefferson"
+      },
+      {
+        "language": "VI",
+        "question": "Ai đã viết Tuyên ngôn Độc lập?",
+        "answerTemplate": "(Thomas) Jefferson",
+        "possibleAnswers": ["(Thomas) Jefferson"],
+        "multipleChoice": {
+          "options": [
+            "(Thomas) Jefferson",
+            "(George) Washington",
+            "(Benjamin) Franklin",
+            "(John) Adams"
+          ],
+          "correctAnswer": "(Thomas) Jefferson"
+        },
+        "flashcard": "(Thomas) Jefferson"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "When was the Declaration of Independence adopted?",
+        "answerTemplate": "July 4, 1776",
+        "possibleAnswers": [
+          "July 4, 1776"
+        ],
+        "multipleChoice": {
+          "options": [
+            "July 4, 1776",
+            "July 4, 1787",
+            "September 17, 1787",
+            "July 4, 1789"
+          ],
+          "correctAnswer": "July 4, 1776"
+        },
+        "flashcard": "July 4, 1776"
+      },
+      {
+        "language": "VI",
+        "question": "Tuyên ngôn Độc lập được thông qua khi nào?",
+        "answerTemplate": "ngày 4 tháng 7 năm 1776",
+        "possibleAnswers": ["ngày 4 tháng 7 năm 1776"],
+        "multipleChoice": {
+          "options": [
+            "ngày 4 tháng 7 năm 1776",
+            "ngày 4 tháng 7 năm 1787",
+            "ngày 17 tháng 9 năm 1787",
+            "ngày 4 tháng 7 năm 1789"
+          ],
+          "correctAnswer": "ngày 4 tháng 7 năm 1776"
+        },
+        "flashcard": "ngày 4 tháng 7 năm 1776"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "There were 13 original states. Name three.",
+        "answerTemplate": "New Hampshire or Massachusetts or Rhode Island or Connecticut or New York or New Jersey or Pennsylvania or Delaware or Maryland or Virginia or North Carolina or South Carolina or Georgia",
+        "possibleAnswers": [
+          "New Hampshire",
+          "Massachusetts",
+          "Rhode Island",
+          "Connecticut",
+          "New York",
+          "New Jersey",
+          "Pennsylvania",
+          "Delaware",
+          "Maryland",
+          "Virginia",
+          "North Carolina",
+          "South Carolina",
+          "Georgia"
+        ],
+        "multipleChoice": {
+          "options": [
+            "New York",
+            "California",
+            "Texas",
+            "Florida"
+          ],
+          "correctAnswer": "New York"
+        },
+        "flashcard": "New York"
+      },
+      {
+        "language": "VI",
+        "question": "Có 13 tiểu bang ban đầu. Kể tên ba tiểu bang.",
+        "answerTemplate": "New Hampshire hoặc Massachusetts hoặc Rhode Island hoặc Connecticut hoặc New York hoặc New Jersey hoặc Pennsylvania hoặc Delaware hoặc Maryland hoặc Virginia hoặc North Carolina hoặc South Carolina hoặc Georgia",
+        "possibleAnswers": ["New Hampshire", "Massachusetts","Rhode Island"," Connecticut hoặc New York hoặc New Jersey hoặc Pennsylvania hoặc Delaware hoặc Maryland hoặc Virginia hoặc North Carolina hoặc South Carolina hoặc Georgia"],
+        "multipleChoice": {
+          "options": [
+            "New York",
+            "California",
+            "Texas",
+            "Florida"
+          ],
+          "correctAnswer": "New York"
+        },
+        "flashcard": "New York"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What happened at the Constitutional Convention?",
+        "answerTemplate": "The Constitution was written. or The Founding Fathers wrote the Constitution.",
+        "possibleAnswers": [
+          "The Constitution was written.",
+          "The Founding Fathers wrote the Constitution."
+        ],
+        "multipleChoice": {
+          "options": [
+            "The Constitution was written.",
+            "The Declaration of Independence was signed.",
+            "The Bill of Rights was created.",
+            "The Revolutionary War began."
+          ],
+          "correctAnswer": "The Constitution was written."
+        },
+        "flashcard": "The Constitution was written."
+      },
+      {
+        "language": "VI",
+        "question": "Điều gì đã xảy ra tại Đại hội Lập hiến?",
+        "answerTemplate": "Hiến pháp đã được viết. hoặc Các Quốc phụ sáng lập đã viết Hiến pháp.",
+        "possibleAnswers": ["Hiến pháp đã được viết. hoặc Các Quốc phụ sáng lập đã viết Hiến pháp."],
+        "multipleChoice": {
+          "options": [
+            "Hiến pháp đã được viết.",
+            "Tuyên ngôn Độc lập đã được ký.",
+            "Tuyên ngôn Nhân quyền đã được tạo ra.",
+            "Cuộc Cách mạng bắt đầu."
+          ],
+          "correctAnswer": "Hiến pháp đã được viết."
+        },
+        "flashcard": "Hiến pháp đã được viết."
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "When was the Constitution written?",
+        "answerTemplate": "1787",
+        "possibleAnswers": [
+          "1787"
+        ],
+        "multipleChoice": {
+          "options": [
+            "1787",
+            "1776",
+            "1789",
+            "1791"
+          ],
+          "correctAnswer": "1787"
+        },
+        "flashcard": "1787"
+      },
+      {
+        "language": "VI",
+        "question": "Hiến pháp được viết khi nào?",
+        "answerTemplate": "năm 1787",
+        "possibleAnswers": ["năm 1787"],
+        "multipleChoice": {
+          "options": [
+            "năm 1787",
+            "năm 1776",
+            "năm 1789",
+            "năm 1791"
+          ],
+          "correctAnswer": "năm 1787"
+        },
+        "flashcard": "năm 1787"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
+        "answerTemplate": "(James) Madison or (Alexander) Hamilton or (John) Jay or Publius",
+        "possibleAnswers": [
+          "(James) Madison",
+          "(Alexander) Hamilton",
+          "(John) Jay",
+          "Publius"
+        ],
+        "multipleChoice": {
+          "options": [
+            "(James) Madison",
+            "(Thomas) Jefferson",
+            "(George) Washington",
+            "(Benjamin) Franklin"
+          ],
+          "correctAnswer": "(James) Madison"
+        },
+        "flashcard": "(James) Madison"
+      },
+      {
+        "language": "VI",
+        "question": "Các Bài báo Liên bang đã ủng hộ việc thông qua Hiến pháp Hoa Kỳ. Kể tên một trong những tác giả.",
+        "answerTemplate": "(James) Madison hoặc (Alexander) Hamilton hoặc (John) Jay hoặc Publius",
+        "possibleAnswers": ["(James) Madison hoặc (Alexander) Hamilton hoặc (John) Jay hoặc Publius"],
+        "multipleChoice": {
+          "options": [
+            "(James) Madison",
+            "(Thomas) Jefferson",
+            "(George) Washington",
+            "(Benjamin) Franklin"
+          ],
+          "correctAnswer": "(James) Madison"
+        },
+        "flashcard": "(James) Madison"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is one thing Benjamin Franklin is famous for?",
+        "answerTemplate": "U.S. diplomat or oldest member of the Constitutional Convention or first Postmaster General of the United States or writer of \"Poor Richard's Almanac\" or started the first free libraries",
+        "possibleAnswers": [
+          "U.S. diplomat",
+          "oldest member of the Constitutional Convention",
+          "first Postmaster General of the United States",
+          "writer of \"Poor Richard's Almanac\"",
+          "started the first free libraries"
+        ],
+        "multipleChoice": {
+          "options": [
+            "U.S. diplomat",
+            "first President",
+            "wrote the Constitution",
+            "led the Revolutionary Army"
+          ],
+          "correctAnswer": "U.S. diplomat"
+        },
+        "flashcard": "U.S. diplomat"
+      },
+      {
+        "language": "VI",
+        "question": "Một điều Benjamin Franklin nổi tiếng là gì?",
+        "answerTemplate": "nhà ngoại giao Hoa Kỳ hoặc thành viên lớn tuổi nhất của Đại hội Lập hiến hoặc Tổng giám đốc Bưu điện đầu tiên của Hoa Kỳ hoặc tác giả của \"Niên giám của Richard Nghèo\" hoặc bắt đầu các thư viện miễn phí đầu tiên",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "nhà ngoại giao Hoa Kỳ",
+            "Tổng thống đầu tiên",
+            "viết Hiến pháp",
+            "lãnh đạo Quân đội Cách mạng"
+          ],
+          "correctAnswer": "nhà ngoại giao Hoa Kỳ"
+        },
+        "flashcard": "nhà ngoại giao Hoa Kỳ"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who is the \"Father of Our Country\"?",
+        "answerTemplate": "(George) Washington",
+        "possibleAnswers": [
+          "(George) Washington"
+        ],
+        "multipleChoice": {
+          "options": [
+            "(George) Washington",
+            "(Thomas) Jefferson",
+            "(Benjamin) Franklin",
+            "(Abraham) Lincoln"
+          ],
+          "correctAnswer": "(George) Washington"
+        },
+        "flashcard": "(George) Washington"
+      },
+      {
+        "language": "VI",
+        "question": "Ai là \"Quốc phụ của Đất nước chúng ta\"?",
+        "answerTemplate": "(George) Washington",
+        "possibleAnswers": ["(George) Washington"],
+        "multipleChoice": {
+          "options": [
+            "(George) Washington",
+            "(Thomas) Jefferson",
+            "(Benjamin) Franklin",
+            "(Abraham) Lincoln"
+          ],
+          "correctAnswer": "(George) Washington"
+        },
+        "flashcard": "(George) Washington"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who was the first President?",
+        "answerTemplate": "(George) Washington",
+        "possibleAnswers": [
+          "(George) Washington"
+        ],
+        "multipleChoice": {
+          "options": [
+            "(George) Washington",
+            "(John) Adams",
+            "(Thomas) Jefferson",
+            "(Benjamin) Franklin"
+          ],
+          "correctAnswer": "(George) Washington"
+        },
+        "flashcard": "(George) Washington"
+      },
+      {
+        "language": "VI",
+        "question": "Ai là Tổng thống đầu tiên?",
+        "answerTemplate": "(George) Washington",
+        "possibleAnswers": ["(George) Washington"],
+        "multipleChoice": {
+          "options": [
+            "(George) Washington",
+            "(John) Adams",
+            "(Thomas) Jefferson",
+            "(Benjamin) Franklin"
+          ],
+          "correctAnswer": "(George) Washington"
+        },
+        "flashcard": "(George) Washington"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What territory did the United States buy from France in 1803?",
+        "answerTemplate": "the Louisiana Territory or Louisiana",
+        "possibleAnswers": [
+          "the Louisiana Territory",
+          "Louisiana"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Louisiana Territory",
+            "Alaska",
+            "Texas",
+            "Florida"
+          ],
+          "correctAnswer": "the Louisiana Territory"
+        },
+        "flashcard": "the Louisiana Territory"
+      },
+      {
+        "language": "VI",
+        "question": "Lãnh thổ nào Hoa Kỳ mua từ Pháp vào năm 1803?",
+        "answerTemplate": "Lãnh thổ Louisiana hoặc Louisiana",
+        "possibleAnswers": ["Lãnh thổ Louisiana hoặc Louisiana"],
+        "multipleChoice": {
+          "options": [
+            "Lãnh thổ Louisiana",
+            "Alaska",
+            "Texas",
+            "Florida"
+          ],
+          "correctAnswer": "Lãnh thổ Louisiana"
+        },
+        "flashcard": "Lãnh thổ Louisiana"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one war fought by the United States in the 1800s.",
+        "answerTemplate": "War of 1812 or Mexican-American War or Civil War or Spanish-American War",
+        "possibleAnswers": [
+          "War of 1812",
+          "Mexican-American War",
+          "Civil War",
+          "Spanish-American War"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Civil War",
+            "World War I",
+            "World War II",
+            "Vietnam War"
+          ],
+          "correctAnswer": "Civil War"
+        },
+        "flashcard": "Civil War"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một cuộc chiến mà Hoa Kỳ đã chiến đấu trong những năm 1800.",
+        "answerTemplate": "Chiến tranh 1812 hoặc Chiến tranh Mexico-Mỹ hoặc Nội chiến hoặc Chiến tranh Tây Ban Nha-Mỹ",
+        "possibleAnswers": ["Chiến tranh 1812 hoặc Chiến tranh Mexico-Mỹ", "Nội chiến hoặc Chiến tranh Tây Ban Nha-Mỹ"],
+        "multipleChoice": {
+          "options": [
+            "Nội chiến",
+            "Chiến tranh Thế giới thứ nhất",
+            "Chiến tranh Thế giới thứ hai",
+            "Chiến tranh Việt Nam"
+          ],
+          "correctAnswer": "Nội chiến"
+        },
+        "flashcard": "Nội chiến"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name the U.S. war between the North and the South.",
+        "answerTemplate": "the Civil War or the War between the States",
+        "possibleAnswers": [
+          "the Civil War",
+          "the War between the States"
+        ],
+        "multipleChoice": {
+          "options": [
+            "the Civil War",
+            "the Revolutionary War",
+            "the War of 1812",
+            "World War I"
+          ],
+          "correctAnswer": "the Civil War"
+        },
+        "flashcard": "the Civil War"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên cuộc chiến tranh của Hoa Kỳ giữa miền Bắc và miền Nam.",
+        "answerTemplate": "Nội chiến hoặc Chiến tranh giữa các Tiểu bang",
+        "possibleAnswers": ["Nội chiến hoặc Chiến tranh giữa các Tiểu bang"],
+        "multipleChoice": {
+          "options": [
+            "Nội chiến",
+            "Chiến tranh Cách mạng",
+            "Chiến tranh 1812",
+            "Chiến tranh Thế giới thứ nhất"
+          ],
+          "correctAnswer": "Nội chiến"
+        },
+        "flashcard": "Nội chiến"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one problem that led to the Civil War.",
+        "answerTemplate": "slavery or economic reasons or states' rights",
+        "possibleAnswers": [
+          "slavery",
+          "economic reasons",
+          "states' rights"
+        ],
+        "multipleChoice": {
+          "options": [
+            "slavery",
+            "taxation without representation",
+            "foreign invasion",
+            "religious freedom"
+          ],
+          "correctAnswer": "slavery"
+        },
+        "flashcard": "slavery"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một vấn đề dẫn đến Nội chiến.",
+        "answerTemplate": "chế độ nô lệ hoặc lý do kinh tế hoặc quyền của các tiểu bang",
+        "possibleAnswers": ["chế độ nô lệ hoặc lý do kinh tế hoặc quyền của các tiểu bang"],
+        "multipleChoice": {
+          "options": [
+            "chế độ nô lệ",
+            "đánh thuế mà không có đại diện",
+            "xâm lược nước ngoài",
+            "tự do tôn giáo"
+          ],
+          "correctAnswer": "chế độ nô lệ"
+        },
+        "flashcard": "chế độ nô lệ"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What was one important thing that Abraham Lincoln did?",
+        "answerTemplate": "freed the slaves (Emancipation Proclamation) or saved (or preserved) the Union or led the United States during the Civil War",
+        "possibleAnswers": [
+          "freed the slaves (Emancipation Proclamation)",
+          "saved (or preserved) the Union",
+          "led the United States during the Civil War"
+        ],
+        "multipleChoice": {
+          "options": [
+            "freed the slaves (Emancipation Proclamation)",
+            "wrote the Declaration of Independence",
+            "was the first President",
+            "bought the Louisiana Territory"
+          ],
+          "correctAnswer": "freed the slaves (Emancipation Proclamation)"
+        },
+        "flashcard": "freed the slaves (Emancipation Proclamation)"
+      },
+      {
+        "language": "VI",
+        "question": "Một điều quan trọng mà Abraham Lincoln đã làm là gì?",
+        "answerTemplate": "giải phóng nô lệ (Tuyên ngôn Giải phóng) hoặc cứu (hoặc bảo tồn) Liên bang hoặc lãnh đạo Hoa Kỳ trong Nội chiến",
+        "possibleAnswers": ["giải phóng nô lệ (Tuyên ngôn Giải phóng) hoặc cứu (hoặc bảo tồn) Liên bang hoặc lãnh đạo Hoa Kỳ trong Nội chiến"],
+        "multipleChoice": {
+          "options": [
+            "giải phóng nô lệ (Tuyên ngôn Giải phóng)",
+            "viết Tuyên ngôn Độc lập",
+            "là Tổng thống đầu tiên",
+            "mua Lãnh thổ Louisiana"
+          ],
+          "correctAnswer": "giải phóng nô lệ (Tuyên ngôn Giải phóng)"
+        },
+        "flashcard": "giải phóng nô lệ (Tuyên ngôn Giải phóng)"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What did the Emancipation Proclamation do?",
+        "answerTemplate": "freed the slaves or freed slaves in the Confederacy or freed slaves in the Confederate states or freed slaves in most Southern states",
+        "possibleAnswers": [
+          "freed the slaves",
+          "freed slaves in the Confederacy",
+          "freed slaves in the Confederate states",
+          "freed slaves in most Southern states"
+        ],
+        "multipleChoice": {
+          "options": [
+            "freed the slaves",
+            "declared independence from Britain",
+            "ended the Civil War",
+            "gave women the right to vote"
+          ],
+          "correctAnswer": "freed the slaves"
+        },
+        "flashcard": "freed the slaves"
+      },
+      {
+        "language": "VI",
+        "question": "Tuyên ngôn Giải phóng đã làm gì?",
+        "answerTemplate": "giải phóng nô lệ hoặc giải phóng nô lệ ở Liên minh miền Nam hoặc giải phóng nô lệ ở các tiểu bang Liên minh hoặc giải phóng nô lệ ở hầu hết các tiểu bang miền Nam",
+        "possibleAnswers": ["giải phóng nô lệ hoặc giải phóng nô lệ ở Liên minh miền Nam hoặc giải phóng nô lệ ở các tiểu bang Liên minh hoặc giải phóng nô lệ ở hầu hết các tiểu bang miền Nam"],
+        "multipleChoice": {
+          "options": [
+            "giải phóng nô lệ",
+            "tuyên bố độc lập khỏi Anh",
+            "kết thúc Nội chiến",
+            "cho phụ nữ quyền bỏ phiếu"
+          ],
+          "correctAnswer": "giải phóng nô lệ"
+        },
+        "flashcard": "giải phóng nô lệ"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What did Susan B. Anthony do?",
+        "answerTemplate": "fought for women's rights or fought for civil rights",
+        "possibleAnswers": [
+          "fought for women's rights",
+          "fought for civil rights"
+        ],
+        "multipleChoice": {
+          "options": [
+            "fought for women's rights",
+            "was the first female President",
+            "wrote the Constitution",
+            "led the Civil War"
+          ],
+          "correctAnswer": "fought for women's rights"
+        },
+        "flashcard": "fought for women's rights"
+      },
+      {
+        "language": "VI",
+        "question": "Susan B. Anthony đã làm gì?",
+        "answerTemplate": "đấu tranh cho quyền phụ nữ hoặc đấu tranh cho quyền dân sự",
+        "possibleAnswers": ["đấu tranh cho quyền phụ nữ hoặc đấu tranh cho quyền dân sự"],
+        "multipleChoice": {
+          "options": [
+            "đấu tranh cho quyền phụ nữ",
+            "là Tổng thống nữ đầu tiên",
+            "viết Hiến pháp",
+            "lãnh đạo Nội chiến"
+          ],
+          "correctAnswer": "đấu tranh cho quyền phụ nữ"
+        },
+        "flashcard": "đấu tranh cho quyền phụ nữ"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one war fought by the United States in the 1900s.",
+        "answerTemplate": "World War I or World War II or Korean War or Vietnam War or (Persian) Gulf War",
+        "possibleAnswers": [
+          "World War I",
+          "World War II",
+          "Korean War",
+          "Vietnam War",
+          "(Persian) Gulf War"
+        ],
+        "multipleChoice": {
+          "options": [
+            "World War II",
+            "Civil War",
+            "Revolutionary War",
+            "War of 1812"
+          ],
+          "correctAnswer": "World War II"
+        },
+        "flashcard": "World War II"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một cuộc chiến mà Hoa Kỳ đã chiến đấu trong những năm 1900.",
+        "answerTemplate": "Chiến tranh Thế giới thứ nhất hoặc Chiến tranh Thế giới thứ hai hoặc Chiến tranh Triều Tiên hoặc Chiến tranh Việt Nam hoặc Chiến tranh Vùng Vịnh (Ba Tư)",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "Chiến tranh Thế giới thứ hai",
+            "Nội chiến",
+            "Chiến tranh Cách mạng",
+            "Chiến tranh 1812"
+          ],
+          "correctAnswer": "Chiến tranh Thế giới thứ hai"
+        },
+        "flashcard": "Chiến tranh Thế giới thứ hai"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who was President during World War I?",
+        "answerTemplate": "(Woodrow) Wilson",
+        "possibleAnswers": [
+          "(Woodrow) Wilson"
+        ],
+        "multipleChoice": {
+          "options": [
+            "(Woodrow) Wilson",
+            "(Franklin) Roosevelt",
+            "(Theodore) Roosevelt",
+            "(Herbert) Hoover"
+          ],
+          "correctAnswer": "(Woodrow) Wilson"
+        },
+        "flashcard": "(Woodrow) Wilson"
+      },
+      {
+        "language": "VI",
+        "question": "Ai là Tổng thống trong Chiến tranh Thế giới thứ nhất?",
+        "answerTemplate": "(Woodrow) Wilson",
+        "possibleAnswers": ["(Woodrow) Wilson"],
+        "multipleChoice": {
+          "options": [
+            "(Woodrow) Wilson",
+            "(Franklin) Roosevelt",
+            "(Theodore) Roosevelt",
+            "(Herbert) Hoover"
+          ],
+          "correctAnswer": "(Woodrow) Wilson"
+        },
+        "flashcard": "(Woodrow) Wilson"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who was President during the Great Depression and World War II?",
+        "answerTemplate": "(Franklin) Roosevelt",
+        "possibleAnswers": [
+          "(Franklin) Roosevelt"
+        ],
+        "multipleChoice": {
+          "options": [
+            "(Franklin) Roosevelt",
+            "(Woodrow) Wilson",
+            "(Harry) Truman",
+            "(Herbert) Hoover"
+          ],
+          "correctAnswer": "(Franklin) Roosevelt"
+        },
+        "flashcard": "(Franklin) Roosevelt"
+      },
+      {
+        "language": "VI",
+        "question": "Ai là Tổng thống trong Đại Khủng hoảng và Chiến tranh Thế giới thứ hai?",
+        "answerTemplate": "(Franklin) Roosevelt",
+        "possibleAnswers": ["(Franklin) Roosevelt"],
+        "multipleChoice": {
+          "options": [
+            "(Franklin) Roosevelt",
+            "(Woodrow) Wilson",
+            "(Harry) Truman",
+            "(Herbert) Hoover"
+          ],
+          "correctAnswer": "(Franklin) Roosevelt"
+        },
+        "flashcard": "(Franklin) Roosevelt"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Who did the United States fight in World War II?",
+        "answerTemplate": "Japan, Germany, and Italy",
+        "possibleAnswers": [
+          "Japan, Germany, and Italy"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Japan, Germany, and Italy",
+            "Russia, China, and France",
+            "England, Spain, and Mexico",
+            "Korea, Vietnam, and Iraq"
+          ],
+          "correctAnswer": "Japan, Germany, and Italy"
+        },
+        "flashcard": "Japan, Germany, and Italy"
+      },
+      {
+        "language": "VI",
+        "question": "Hoa Kỳ đã chiến đấu với ai trong Chiến tranh Thế giới thứ hai?",
+        "answerTemplate": "Nhật Bản, Đức và Ý",
+        "possibleAnswers": ["Nhật Bản, Đức và Ý"],
+        "multipleChoice": {
+          "options": [
+            "Nhật Bản, Đức và Ý",
+            "Nga, Trung Quốc và Pháp",
+            "Anh, Tây Ban Nha và Mexico",
+            "Triều Tiên, Việt Nam và Iraq"
+          ],
+          "correctAnswer": "Nhật Bản, Đức và Ý"
+        },
+        "flashcard": "Nhật Bản, Đức và Ý"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Before he was President, Eisenhower was a general. What war was he in?",
+        "answerTemplate": "World War II",
+        "possibleAnswers": [
+          "World War II"
+        ],
+        "multipleChoice": {
+          "options": [
+            "World War II",
+            "World War I",
+            "Korean War",
+            "Vietnam War"
+          ],
+          "correctAnswer": "World War II"
+        },
+        "flashcard": "World War II"
+      },
+      {
+        "language": "VI",
+        "question": "Trước khi trở thành Tổng thống, Eisenhower là một vị tướng. Ông ấy tham gia cuộc chiến nào?",
+        "answerTemplate": "Chiến tranh Thế giới thứ hai",
+        "possibleAnswers": ["Chiến tranh Thế giới thứ hai"],
+        "multipleChoice": {
+          "options": [
+            "Chiến tranh Thế giới thứ hai",
+            "Chiến tranh Thế giới thứ nhất",
+            "Chiến tranh Triều Tiên",
+            "Chiến tranh Việt Nam"
+          ],
+          "correctAnswer": "Chiến tranh Thế giới thứ hai"
+        },
+        "flashcard": "Chiến tranh Thế giới thứ hai"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "During the Cold War, what was the main concern of the United States?",
+        "answerTemplate": "Communism",
+        "possibleAnswers": [
+          "Communism"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Communism",
+            "Terrorism",
+            "Economic depression",
+            "Natural disasters"
+          ],
+          "correctAnswer": "Communism"
+        },
+        "flashcard": "Communism"
+      },
+      {
+        "language": "VI",
+        "question": "Trong Chiến tranh Lạnh, mối quan tâm chính của Hoa Kỳ là gì?",
+        "answerTemplate": "Chủ nghĩa Cộng sản",
+        "possibleAnswers": ["Chủ nghĩa Cộng sản"],
+        "multipleChoice": {
+          "options": [
+            "Chủ nghĩa Cộng sản",
+            "Chủ nghĩa khủng bố",
+            "Suy thoái kinh tế",
+            "Thiên tai"
+          ],
+          "correctAnswer": "Chủ nghĩa Cộng sản"
+        },
+        "flashcard": "Chủ nghĩa Cộng sản"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What movement tried to end racial discrimination?",
+        "answerTemplate": "civil rights (movement)",
+        "possibleAnswers": [
+          "civil rights (movement)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "civil rights (movement)",
+            "labor movement",
+            "women's suffrage movement",
+            "environmental movement"
+          ],
+          "correctAnswer": "civil rights (movement)"
+        },
+        "flashcard": "civil rights (movement)"
+      },
+      {
+        "language": "VI",
+        "question": "Phong trào nào cố gắng chấm dứt phân biệt chủng tộc?",
+        "answerTemplate": "phong trào dân quyền",
+        "possibleAnswers": ["phong trào dân quyền"],
+        "multipleChoice": {
+          "options": [
+            "phong trào dân quyền",
+            "phong trào lao động",
+            "phong trào bầu cử của phụ nữ",
+            "phong trào môi trường"
+          ],
+          "correctAnswer": "phong trào dân quyền"
+        },
+        "flashcard": "phong trào dân quyền"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What did Martin Luther King, Jr. do?",
+        "answerTemplate": "fought for civil rights or worked for equality for all Americans",
+        "possibleAnswers": [
+          "fought for civil rights",
+          "worked for equality for all Americans"
+        ],
+        "multipleChoice": {
+          "options": [
+            "fought for civil rights",
+            "was a U.S. President",
+            "wrote the Constitution",
+            "led the Revolutionary War"
+          ],
+          "correctAnswer": "fought for civil rights"
+        },
+        "flashcard": "fought for civil rights"
+      },
+      {
+        "language": "VI",
+        "question": "Martin Luther King, Jr. đã làm gì?",
+        "answerTemplate": "đấu tranh cho quyền dân sự hoặc làm việc vì sự bình đẳng cho tất cả người Mỹ",
+        "possibleAnswers": ["đấu tranh cho quyền dân sự", "làm việc vì sự bình đẳng cho tất cả người Mỹ"],
+        "multipleChoice": {
+          "options": [
+            "đấu tranh cho quyền dân sự",
+            "là Tổng thống Hoa Kỳ",
+            "viết Hiến pháp",
+            "lãnh đạo Chiến tranh Cách mạng"
+          ],
+          "correctAnswer": "đấu tranh cho quyền dân sự"
+        },
+        "flashcard": "đấu tranh cho quyền dân sự"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What major event happened on September 11, 2001, in the United States?",
+        "answerTemplate": "Terrorists attacked the United States.",
+        "possibleAnswers": [
+          "Terrorists attacked the United States."
+        ],
+        "multipleChoice": {
+          "options": [
+            "Terrorists attacked the United States.",
+            "A major hurricane hit the coast.",
+            "The President was inaugurated.",
+            "A new Constitution was signed."
+          ],
+          "correctAnswer": "Terrorists attacked the United States."
+        },
+        "flashcard": "Terrorists attacked the United States."
+      },
+      {
+        "language": "VI",
+        "question": "Sự kiện lớn nào xảy ra vào ngày 11 tháng 9 năm 2001 ở Hoa Kỳ?",
+        "answerTemplate": "Khủng bố tấn công Hoa Kỳ.",
+        "possibleAnswers": ["Khủng bố tấn công Hoa Kỳ."],
+        "multipleChoice": {
+          "options": [
+            "Khủng bố tấn công Hoa Kỳ.",
+            "Một cơn bão lớn đổ bộ vào bờ biển.",
+            "Tổng thống nhậm chức.",
+            "Một Hiến pháp mới được ký."
+          ],
+          "correctAnswer": "Khủng bố tấn công Hoa Kỳ."
+        },
+        "flashcard": "Khủng bố tấn công Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one of the two longest rivers in the United States.",
+        "answerTemplate": "Missouri (River) or Mississippi (River)",
+        "possibleAnswers": [
+          "Missouri (River)",
+          "Mississippi (River)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Missouri (River)",
+            "Colorado (River)",
+            "Hudson (River)",
+            "Potomac (River)"
+          ],
+          "correctAnswer": "Missouri (River)"
+        },
+        "flashcard": "Missouri (River)"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một trong hai con sông dài nhất ở Hoa Kỳ.",
+        "answerTemplate": "Sông Missouri hoặc Sông Mississippi",
+        "possibleAnswers": ["Sông Missouri","Sông Mississippi"],
+        "multipleChoice": {
+          "options": [
+            "Sông Missouri",
+            "Sông Colorado",
+            "Sông Hudson",
+            "Sông Potomac"
+          ],
+          "correctAnswer": "Sông Missouri"
+        },
+        "flashcard": "Sông Missouri"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What ocean is on the West Coast of the United States?",
+        "answerTemplate": "Pacific (Ocean)",
+        "possibleAnswers": [
+          "Pacific (Ocean)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Pacific (Ocean)",
+            "Atlantic (Ocean)",
+            "Indian (Ocean)",
+            "Arctic (Ocean)"
+          ],
+          "correctAnswer": "Pacific (Ocean)"
+        },
+        "flashcard": "Pacific (Ocean)"
+      },
+      {
+        "language": "VI",
+        "question": "Đại dương nào nằm ở Bờ Tây của Hoa Kỳ?",
+        "answerTemplate": "Thái Bình Dương",
+        "possibleAnswers": ["Thái Bình Dương"],
+        "multipleChoice": {
+          "options": [
+            "Thái Bình Dương",
+            "Đại Tây Dương",
+            "Ấn Độ Dương",
+            "Bắc Băng Dương"
+          ],
+          "correctAnswer": "Thái Bình Dương"
+        },
+        "flashcard": "Thái Bình Dương"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What ocean is on the East Coast of the United States?",
+        "answerTemplate": "Atlantic (Ocean)",
+        "possibleAnswers": [
+          "Atlantic (Ocean)"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Atlantic (Ocean)",
+            "Pacific (Ocean)",
+            "Indian (Ocean)",
+            "Arctic (Ocean)"
+          ],
+          "correctAnswer": "Atlantic (Ocean)"
+        },
+        "flashcard": "Atlantic (Ocean)"
+      },
+      {
+        "language": "VI",
+        "question": "Đại dương nào nằm ở Bờ Đông của Hoa Kỳ?",
+        "answerTemplate": "Đại Tây Dương",
+        "possibleAnswers": ["Đại Tây Dương"],
+        "multipleChoice": {
+          "options": [
+            "Đại Tây Dương",
+            "Thái Bình Dương",
+            "Ấn Độ Dương",
+            "Bắc Băng Dương"
+          ],
+          "correctAnswer": "Đại Tây Dương"
+        },
+        "flashcard": "Đại Tây Dương"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one U.S. territory.",
+        "answerTemplate": "Puerto Rico or U.S. Virgin Islands or American Samoa or Northern Mariana Islands or Guam",
+        "possibleAnswers": [
+          "Puerto Rico",
+          "U.S. Virgin Islands",
+          "American Samoa",
+          "Northern Mariana Islands",
+          "Guam"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Puerto Rico",
+            "Hawaii",
+            "Alaska",
+            "California"
+          ],
+          "correctAnswer": "Puerto Rico"
+        },
+        "flashcard": "Puerto Rico"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một lãnh thổ của Hoa Kỳ.",
+        "answerTemplate": "Puerto Rico hoặc Quần đảo Virgin thuộc Hoa Kỳ hoặc Samoa thuộc Mỹ hoặc Quần đảo Bắc Mariana hoặc Guam",
+        "possibleAnswers": ["Puerto Rico"],
+        "multipleChoice": {
+          "options": [
+            "Puerto Rico",
+            "Hawaii",
+            "Alaska",
+            "California"
+          ],
+          "correctAnswer": "Puerto Rico"
+        },
+        "flashcard": "Puerto Rico"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one state that borders Canada.",
+        "answerTemplate": "Maine or New Hampshire or Vermont or New York or Pennsylvania or Ohio or Michigan or Minnesota or North Dakota or Montana or Idaho or Washington or Alaska",
+        "possibleAnswers": [
+          "Maine",
+          "New Hampshire",
+          "Vermont",
+          "New York",
+          "Pennsylvania",
+          "Ohio",
+          "Michigan",
+          "Minnesota",
+          "North Dakota",
+          "Montana",
+          "Idaho",
+          "Washington",
+          "Alaska"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Alaska",
+            "California",
+            "Texas",
+            "Florida"
+          ],
+          "correctAnswer": "Alaska"
+        },
+        "flashcard": "Alaska"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một tiểu bang giáp với Canada.",
+        "answerTemplate": "Maine hoặc New Hampshire hoặc Vermont hoặc New York hoặc Pennsylvania hoặc Ohio hoặc Michigan hoặc Minnesota hoặc North Dakota hoặc Montana hoặc Idaho hoặc Washington hoặc Alaska",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "Alaska",
+            "California",
+            "Texas",
+            "Florida"
+          ],
+          "correctAnswer": "Alaska"
+        },
+        "flashcard": "Alaska"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name one state that borders Mexico.",
+        "answerTemplate": "California or Arizona or New Mexico or Texas",
+        "possibleAnswers": [
+          "California",
+          "Arizona",
+          "New Mexico",
+          "Texas"
+        ],
+        "multipleChoice": {
+          "options": [
+            "California",
+            "Florida",
+            "Nevada",
+            "Louisiana"
+          ],
+          "correctAnswer": "California"
+        },
+        "flashcard": "California"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên một tiểu bang giáp với Mexico.",
+        "answerTemplate": "California hoặc Arizona hoặc New Mexico hoặc Texas",
+        "possibleAnswers": ["California","Arizona","New Mexico","Texas"],
+        "multipleChoice": {
+          "options": [
+            "California",
+            "Florida",
+            "Nevada",
+            "Louisiana"
+          ],
+          "correctAnswer": "California"
+        },
+        "flashcard": "California"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "version": "VERSION_2008",
+    "category": "Geography",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the capital of the United States?",
+        "answerTemplate": "Washington, D.C.",
+        "possibleAnswers": [
+          "Washington, D.C."
+        ],
+        "multipleChoice": {
+          "options": [
+            "Washington, D.C.",
+            "New York City",
+            "Philadelphia",
+            "Boston"
+          ],
+          "correctAnswer": "Washington, D.C."
+        },
+        "flashcard": "Washington, D.C."
+      },
+      {
+        "language": "VI",
+        "question": "Thủ đô của Hoa Kỳ là gì?",
+        "answerTemplate": "Washington, D.C.",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "Washington, D.C.",
+            "Thành phố New York",
+            "Philadelphia",
+            "Boston"
+          ],
+          "correctAnswer": "Washington, D.C."
+        },
+        "flashcard": "Washington, D.C."
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Where is the Statue of Liberty?",
+        "answerTemplate": "New York (Harbor) or Liberty Island",
+        "possibleAnswers": [
+          "New York (Harbor)",
+          "Liberty Island"
+        ],
+        "multipleChoice": {
+          "options": [
+            "New York (Harbor)",
+            "Washington, D.C.",
+            "Philadelphia",
+            "Boston Harbor"
+          ],
+          "correctAnswer": "New York (Harbor)"
+        },
+        "flashcard": "New York (Harbor)"
+      },
+      {
+        "language": "VI",
+        "question": "Tượng Nữ thần Tự do ở đâu?",
+        "answerTemplate": "Cảng New York hoặc Đảo Tự do",
+        "possibleAnswers": ["Cảng New York"," Đảo Tự do"],
+        "multipleChoice": {
+          "options": [
+            "Cảng New York",
+            "Washington, D.C.",
+            "Philadelphia",
+            "Cảng Boston"
+          ],
+          "correctAnswer": "Cảng New York"
+        },
+        "flashcard": "Cảng New York"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "version": "VERSION_2008",
+    "category": "Symbols",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Why does the flag have 13 stripes?",
+        "answerTemplate": "because there were 13 original colonies or because the stripes represent the original colonies",
+        "possibleAnswers": [
+          "because there were 13 original colonies",
+          "because the stripes represent the original colonies"
+        ]
+      },
+      {
+        "language": "VI",
+        "question": "Tại sao lá cờ có 13 sọc?",
+        "answerTemplate": "vì có 13 thuộc địa ban đầu hoặc vì các sọc đại diện cho các thuộc địa ban đầu",
+        "possibleAnswers": null
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "version": "VERSION_2008",
+    "category": "Symbols",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Why does the flag have 50 stars?",
+        "answerTemplate": "because there is one star for each state or because each star represents a state or because there are 50 states",
+        "possibleAnswers": [
+          "because there is one star for each state",
+          "because each star represents a state",
+          "because there are 50 states"
+        ]
+      },
+      {
+        "language": "VI",
+        "question": "Tại sao lá cờ có 50 ngôi sao?",
+        "answerTemplate": "vì có một ngôi sao cho mỗi tiểu bang hoặc vì mỗi ngôi sao đại diện cho một tiểu bang hoặc vì có 50 tiểu bang",
+        "possibleAnswers": null
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "version": "VERSION_2008",
+    "category": "Symbols",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "What is the name of the national anthem?",
+        "answerTemplate": "The Star-Spangled Banner",
+        "possibleAnswers": [
+          "The Star-Spangled Banner"
+        ]
+      },
+      {
+        "language": "VI",
+        "question": "Tên của quốc ca là gì?",
+        "answerTemplate": "The Star-Spangled Banner",
+        "possibleAnswers": null
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "version": "VERSION_2008",
+    "category": "History",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "When do we celebrate Independence Day?",
+        "answerTemplate": "July 4",
+        "possibleAnswers": [
+          "July 4"
+        ]
+      },
+      {
+        "language": "VI",
+        "question": "Chúng ta kỷ niệm Ngày Độc lập khi nào?",
+        "answerTemplate": "ngày 4 tháng 7",
+        "possibleAnswers": null
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "version": "VERSION_2008",
+    "category": "Government",
+    "type": "STATIC",
+    "translations": [
+      {
+        "language": "EN",
+        "question": "Name two national U.S. holidays.",
+        "answerTemplate": "New Year's Day or Martin Luther King, Jr. Day or Presidents' Day or Memorial Day or Independence Day or Labor Day or Columbus Day or Veterans Day or Thanksgiving or Christmas",
+        "possibleAnswers": [
+          "New Year's Day",
+          "Martin Luther King, Jr. Day",
+          "Presidents' Day",
+          "Memorial Day",
+          "Independence Day",
+          "Labor Day",
+          "Columbus Day",
+          "Veterans Day",
+          "Thanksgiving",
+          "Christmas"
+        ],
+        "multipleChoice": {
+          "options": [
+            "Independence Day",
+            "Valentine's Day",
+            "Halloween",
+            "April Fools' Day"
+          ],
+          "correctAnswer": "Independence Day"
+        },
+        "flashcard": "Independence Day"
+      },
+      {
+        "language": "VI",
+        "question": "Kể tên hai ngày lễ quốc gia của Hoa Kỳ.",
+        "answerTemplate": "Tết Dương lịch hoặc Ngày Martin Luther King, Jr. hoặc Ngày của các Tổng thống hoặc Ngày Tưởng niệm hoặc Ngày Độc lập hoặc Ngày Lao động hoặc Ngày Columbus hoặc Ngày Cựu chiến binh hoặc Lễ Tạ ơn hoặc Giáng sinh",
+        "possibleAnswers": null,
+        "multipleChoice": {
+          "options": [
+            "Ngày Độc lập",
+            "Ngày lễ tình nhân",
+            "Lễ hội Halloween",
+            "Ngày Cá tháng Tư"
+          ],
+          "correctAnswer": "Ngày Độc lập"
+        },
+        "flashcard": "Ngày Độc lập"
+      }
+    ]
+  }
+]

@@ -1,0 +1,357 @@
+{
+  "metadata": {
+    "title": "Writing Vocabulary for the Naturalization Test",
+    "revision": "08/08",
+    "description": "Vocabulary words used in the naturalization test writing component"
+  },
+  "categories": {
+    "people": {
+      "en": "People",
+      "vi": "Người",
+      "words": [
+        {
+          "en": "Adams",
+          "vi": "Adams"
+        },
+        {
+          "en": "Lincoln",
+          "vi": "Lincoln"
+        },
+        {
+          "en": "Washington",
+          "vi": "Washington"
+        }
+      ]
+    },
+    "civics": {
+      "en": "Civics",
+      "vi": "Giáo dục Công dân",
+      "words": [
+        {
+          "en": "American Indians",
+          "vi": "Người Mỹ da đỏ"
+        },
+        {
+          "en": "capital",
+          "vi": "thủ đô"
+        },
+        {
+          "en": "citizens",
+          "vi": "công dân"
+        },
+        {
+          "en": "Civil War",
+          "vi": "Nội chiến"
+        },
+        {
+          "en": "Congress",
+          "vi": "Quốc hội"
+        },
+        {
+          "en": "Father of Our Country",
+          "vi": "Cha đẻ của Đất nước"
+        },
+        {
+          "en": "flag",
+          "vi": "lá cờ"
+        },
+        {
+          "en": "free",
+          "vi": "tự do"
+        },
+        {
+          "en": "freedom of speech",
+          "vi": "tự do ngôn luận"
+        },
+        {
+          "en": "President",
+          "vi": "Tổng thống"
+        },
+        {
+          "en": "right",
+          "vi": "quyền"
+        },
+        {
+          "en": "Senators",
+          "vi": "Thượng nghị sĩ"
+        },
+        {
+          "en": "state/states",
+          "vi": "tiểu bang/các tiểu bang"
+        },
+        {
+          "en": "White House",
+          "vi": "Nhà Trắng"
+        }
+      ]
+    },
+    "places": {
+      "en": "Places",
+      "vi": "Địa điểm",
+      "words": [
+        {
+          "en": "Alaska",
+          "vi": "Alaska"
+        },
+        {
+          "en": "California",
+          "vi": "California"
+        },
+        {
+          "en": "Canada",
+          "vi": "Canada"
+        },
+        {
+          "en": "Delaware",
+          "vi": "Delaware"
+        },
+        {
+          "en": "Mexico",
+          "vi": "Mexico"
+        },
+        {
+          "en": "New York City",
+          "vi": "Thành phố New York"
+        },
+        {
+          "en": "United States",
+          "vi": "Hoa Kỳ"
+        },
+        {
+          "en": "Washington",
+          "vi": "Washington"
+        },
+        {
+          "en": "Washington, D.C.",
+          "vi": "Washington, D.C."
+        }
+      ]
+    },
+    "months": {
+      "en": "Months",
+      "vi": "Tháng",
+      "words": [
+        {
+          "en": "February",
+          "vi": "tháng Hai"
+        },
+        {
+          "en": "May",
+          "vi": "tháng Năm"
+        },
+        {
+          "en": "June",
+          "vi": "tháng Sáu"
+        },
+        {
+          "en": "July",
+          "vi": "tháng Bảy"
+        },
+        {
+          "en": "September",
+          "vi": "tháng Chín"
+        },
+        {
+          "en": "October",
+          "vi": "tháng Mười"
+        },
+        {
+          "en": "November",
+          "vi": "tháng Mười Một"
+        }
+      ]
+    },
+    "holidays": {
+      "en": "Holidays",
+      "vi": "Ngày lễ",
+      "words": [
+        {
+          "en": "Presidents' Day",
+          "vi": "Ngày Tổng thống"
+        },
+        {
+          "en": "Memorial Day",
+          "vi": "Ngày Tưởng niệm"
+        },
+        {
+          "en": "Flag Day",
+          "vi": "Ngày Quốc kỳ"
+        },
+        {
+          "en": "Independence Day",
+          "vi": "Ngày Độc lập"
+        },
+        {
+          "en": "Labor Day",
+          "vi": "Ngày Lao động"
+        },
+        {
+          "en": "Columbus Day",
+          "vi": "Ngày Columbus"
+        },
+        {
+          "en": "Thanksgiving",
+          "vi": "Lễ Tạ ơn"
+        }
+      ]
+    },
+    "verbs": {
+      "en": "Verbs",
+      "vi": "Động từ",
+      "words": [
+        {
+          "en": "can",
+          "vi": "có thể"
+        },
+        {
+          "en": "come",
+          "vi": "đến"
+        },
+        {
+          "en": "elect",
+          "vi": "bầu"
+        },
+        {
+          "en": "have/has",
+          "vi": "có"
+        },
+        {
+          "en": "is/was/be",
+          "vi": "là"
+        },
+        {
+          "en": "lives/lived",
+          "vi": "sống"
+        },
+        {
+          "en": "meets",
+          "vi": "họp"
+        },
+        {
+          "en": "pay",
+          "vi": "trả"
+        },
+        {
+          "en": "vote",
+          "vi": "bỏ phiếu"
+        },
+        {
+          "en": "want",
+          "vi": "muốn"
+        }
+      ]
+    },
+    "function_words": {
+      "en": "Other (Function)",
+      "vi": "Khác (Chức năng)",
+      "words": [
+        {
+          "en": "and",
+          "vi": "và"
+        },
+        {
+          "en": "during",
+          "vi": "trong"
+        },
+        {
+          "en": "for",
+          "vi": "cho"
+        },
+        {
+          "en": "here",
+          "vi": "ở đây"
+        },
+        {
+          "en": "in",
+          "vi": "trong"
+        },
+        {
+          "en": "of",
+          "vi": "của"
+        },
+        {
+          "en": "on",
+          "vi": "trên"
+        },
+        {
+          "en": "the",
+          "vi": "các/cái"
+        },
+        {
+          "en": "to",
+          "vi": "đến/để"
+        },
+        {
+          "en": "we",
+          "vi": "chúng ta"
+        }
+      ]
+    },
+    "content_words": {
+      "en": "Other (Content)",
+      "vi": "Khác (Nội dung)",
+      "words": [
+        {
+          "en": "blue",
+          "vi": "xanh dương"
+        },
+        {
+          "en": "dollar bill",
+          "vi": "tờ đô la"
+        },
+        {
+          "en": "fifty/50",
+          "vi": "năm mươi/50"
+        },
+        {
+          "en": "first",
+          "vi": "thứ nhất/đầu tiên"
+        },
+        {
+          "en": "largest",
+          "vi": "lớn nhất"
+        },
+        {
+          "en": "most",
+          "vi": "nhất"
+        },
+        {
+          "en": "north",
+          "vi": "phía bắc"
+        },
+        {
+          "en": "one",
+          "vi": "một"
+        },
+        {
+          "en": "one hundred/100",
+          "vi": "một trăm/100"
+        },
+        {
+          "en": "people",
+          "vi": "người dân"
+        },
+        {
+          "en": "red",
+          "vi": "đỏ"
+        },
+        {
+          "en": "second",
+          "vi": "thứ hai"
+        },
+        {
+          "en": "south",
+          "vi": "phía nam"
+        },
+        {
+          "en": "taxes",
+          "vi": "thuế"
+        },
+        {
+          "en": "white",
+          "vi": "trắng"
+        }
+      ]
+    }
+  }
+}

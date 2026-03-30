@@ -1,0 +1,55 @@
+# Gradle
+.gradle/
+/build/
+/app/build/
+build_output.txt
+
+# Build outputs
+*.apk
+*.aab
+*.aar
+
+# IDE
+*.iml
+.idea/
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Captures
+/captures
+.externalNativeBuild
+.cxx
+
+# Configuration files
+/local.properties
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Editor temp files
+*.swp
+*.swo
+
+# Eclipse
+.classpath
+.project
+
+# Security & Keystores
+*.jks
+*.keystore
+keystore.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.class
+
+/docs
+
