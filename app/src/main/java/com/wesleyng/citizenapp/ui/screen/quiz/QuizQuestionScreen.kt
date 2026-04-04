@@ -287,7 +287,7 @@ fun QuestionCard(
             // Show Vietnamese translations for all answer options if translation is toggled
             if (showTranslation) {
                 val vietnameseAnswerTranslations = question.optionsTranslations[
-                    com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI
+                    LanguageCode.VI
                 ] ?: question.options
 
                 Spacer(modifier = Modifier.height(8.dp))
