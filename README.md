@@ -1,5 +1,8 @@
-<img src="https://github.com/TQuanNg/CitiPrep/blob/main/assets/app_icon.png" width="48"/>
-# CitizenApp
+<p align="center">
+  <img src="https://github.com/TQuanNg/CitiPrep/blob/main/assets/app_icon.png" width="96" style="border-radius:16px; border:1px solid rgba(128,128,128,0.4);"/>
+</p>
+
+<h1 align="center">CitizenApp</h1>
 
 An interactive Android application designed to help users prepare for U.S. citizenship exams. The app provides comprehensive study materials, quizzes, flashcards, and performance tracking across multiple USCIS question banks.
 
