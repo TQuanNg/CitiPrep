@@ -36,16 +36,17 @@ class ScheduleFlashcardsUseCase @Inject constructor() {
             )
         }
 
-        // Sort all cards by priority
+        // Combine all cards
         val allCards = scheduledNewCards + reviewedCards
-        return allCards.sortedWith(compareBy { card ->
-            val stat = card.stats
 
-            when {
-                stat == null -> 0L // Should not happen now, but just in case
-                stat.nextReviewAt <= now -> 1L // Due for review, high priority
-                else -> stat.nextReviewAt // Not due, sort by next review time
-            }
+        // Filter to show ONLY due cards (nextReviewAt <= now)
+        val dueCards = allCards.filter { card ->
+            card.stats?.nextReviewAt ?: now <= now
+        }
+
+        // Sort due cards: cards due long ago first (highest priority)
+        return dueCards.sortedWith(compareBy { card ->
+            card.stats?.nextReviewAt ?: now
         })
     }
 }

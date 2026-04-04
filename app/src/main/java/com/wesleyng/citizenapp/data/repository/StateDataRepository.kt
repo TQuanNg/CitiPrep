@@ -16,7 +16,7 @@ import javax.inject.Singleton
  */
 @Singleton
 class StateDataRepository @Inject constructor(
-    @ApplicationContext private val context: Context,
+    @param:ApplicationContext private val context: Context,
     private val apiService: StateDataApiService,
     private val jsonParser: GsonJsonParser
 ) {
@@ -40,14 +40,6 @@ class StateDataRepository @Inject constructor(
             // Network error, fallback to local JSON
             loadFromLocalAssetsResponse()
         }
-    }
-
-    /**
-     * Fetch state data from network
-     * Falls back to local JSON if network fails
-     */
-    suspend fun getStateData(): Result<List<StateData>> = withContext(Dispatchers.IO) {
-        getStateDataResponse().mapCatching { it.states }
     }
 
     /**
@@ -88,13 +80,6 @@ class StateDataRepository @Inject constructor(
         } catch (e: Exception) {
             Result.failure(e)
         }
-    }
-
-    /**
-     * Force refresh from network only
-     */
-    suspend fun refreshFromNetwork(): Result<List<StateData>> = withContext(Dispatchers.IO) {
-        refreshFromNetworkResponse().mapCatching { it.states }
     }
 }
 

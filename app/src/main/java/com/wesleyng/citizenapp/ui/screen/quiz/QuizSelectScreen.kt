@@ -42,21 +42,18 @@ fun QuizSelectScreen(
         QuizOptionCard(
             title = stringResource(R.string.quick_quiz),
             description = stringResource(R.string.quick_quiz_description),
-            questionCount = 10,
             onClick = { onNavigateToQuiz(10) }
         )
 
         QuizOptionCard(
             title = stringResource(R.string.medium_quiz),
             description = stringResource(R.string.medium_quiz_description),
-            questionCount = 20,
             onClick = { onNavigateToQuiz(20) }
         )
 
         QuizOptionCard(
             title = stringResource(R.string.full_quiz),
             description = stringResource(R.string.full_quiz_description),
-            questionCount = 30,
             onClick = { onNavigateToQuiz(30) }
         )
 
@@ -75,7 +72,6 @@ fun QuizSelectScreen(
 fun QuizOptionCard(
     title: String,
     description: String,
-    questionCount: Int,
     onClick: () -> Unit
 ) {
     Card(

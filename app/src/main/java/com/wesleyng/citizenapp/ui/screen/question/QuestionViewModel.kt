@@ -133,27 +133,6 @@ class QuestionViewModel @Inject constructor(
     }
 
     /**
-     * Navigate to previous question
-     */
-    fun previousQuestion() {
-        val currentState = _uiState.value
-        val prevIndex = currentState.currentQuestionIndex - 1
-
-        if (prevIndex >= 0) {
-            // Move to previous question in current page
-            _uiState.update {
-                it.copy(
-                    currentQuestionIndex = prevIndex,
-                    currentQuestion = it.currentPageQuestions.getOrNull(prevIndex)
-                )
-            }
-        } else if (currentState.currentPage > 0) {
-            // Move to previous page
-            previousPage()
-        }
-    }
-
-    /**
      * Navigate to next page
      */
     fun nextPage() {
@@ -250,35 +229,6 @@ class QuestionViewModel @Inject constructor(
         val question = allQuestions.find { it.id == questionId }
         // Always use English translation for audio since English is always displayed
         val translation = question?.translations?.find { it.language == LanguageCode.EN }
-
-        translation?.possibleAnswers?.let { answers ->
-            val answerText = answers.joinToString(", ")
-            ttsEngine.speak(answerText)
-        }
-    }
-
-    /**
-     * Speak question text using TTS
-     * Always uses English since English is always displayed
-     */
-    fun speakQuestion(language: LanguageCode = LanguageCode.EN) {
-        val currentQuestion = _uiState.value.currentQuestion
-        // Always use English translation for audio
-        val translation = currentQuestion?.translations?.find { it.language == LanguageCode.EN }
-
-        translation?.let {
-            ttsEngine.speak(it.question)
-        }
-    }
-
-    /**
-     * Speak answer text using TTS
-     * Always uses English since English is always displayed
-     */
-    fun speakAnswer(language: LanguageCode = LanguageCode.EN) {
-        val currentQuestion = _uiState.value.currentQuestion
-        // Always use English translation for audio
-        val translation = currentQuestion?.translations?.find { it.language == LanguageCode.EN }
 
         translation?.possibleAnswers?.let { answers ->
             val answerText = answers.joinToString(", ")

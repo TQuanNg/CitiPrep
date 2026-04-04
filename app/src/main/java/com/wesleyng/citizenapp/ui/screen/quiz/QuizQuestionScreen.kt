@@ -14,7 +14,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
-import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -259,7 +258,7 @@ fun QuestionCard(
             // Show translations if toggled - get Vietnamese translation from the map
             if (showTranslation) {
                 val vietnameseQuestionTranslation = question.questionTranslations[
-                    com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI
+                   LanguageCode.VI
                 ] ?: question.question
 
                 Text(
@@ -470,16 +469,16 @@ fun QuizScreenPreview() {
                     id = 1,
                     question = "What is the capital of France?",
                     questionTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.EN to "What is the capital of France?",
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to "Thủ đô của Pháp là gì?"
+                        LanguageCode.EN to "What is the capital of France?",
+                        LanguageCode.VI to "Thủ đô của Pháp là gì?"
                     ),
                     options = listOf("Berlin", "Madrid", "Paris", "Rome"),
                     optionsTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to listOf("Berlin", "Madrid", "Paris", "Rome")
+                        LanguageCode.VI to listOf("Berlin", "Madrid", "Paris", "Rome")
                     ),
                     correctAnswer = "Paris",
                     correctAnswerTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to "Paris"
+                        LanguageCode.VI to "Paris"
                     ),
                     category = "Geography"
                 ),
@@ -487,16 +486,16 @@ fun QuizScreenPreview() {
                     id = 2,
                     question = "What is 2 + 2?",
                     questionTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.EN to "What is 2 + 2?",
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to "2 + 2 bằng bao nhiêu?"
+                        LanguageCode.EN to "What is 2 + 2?",
+                        LanguageCode.VI to "2 + 2 bằng bao nhiêu?"
                     ),
                     options = listOf("3", "4", "5", "22"),
                     optionsTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to listOf("3", "4", "5", "22")
+                        LanguageCode.VI to listOf("3", "4", "5", "22")
                     ),
                     correctAnswer = "4",
                     correctAnswerTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to "4"
+                        LanguageCode.VI to "4"
                     ),
                     category = "Math"
                 ),
@@ -504,16 +503,16 @@ fun QuizScreenPreview() {
                     id = 3,
                     question = "What is the capital of Germany?",
                     questionTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.EN to "What is the capital of Germany?",
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to "Thủ đô của Đức là gì?"
+                        LanguageCode.EN to "What is the capital of Germany?",
+                        LanguageCode.VI to "Thủ đô của Đức là gì?"
                     ),
                     options = listOf("Berlin", "Madrid", "Paris", "Rome"),
                     optionsTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to listOf("Berlin", "Madrid", "Paris", "Rome")
+                        LanguageCode.VI to listOf("Berlin", "Madrid", "Paris", "Rome")
                     ),
                     correctAnswer = "Berlin",
                     correctAnswerTranslations = mapOf(
-                        com.wesleyng.citizenapp.data.model.enums.LanguageCode.VI to "Berlin"
+                        LanguageCode.VI to "Berlin"
                     ),
                     category = "Geography"
                 )

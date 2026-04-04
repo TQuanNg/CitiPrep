@@ -50,6 +50,7 @@ class FlashcardViewModel @Inject constructor(
 
     init {
         // Observe user preferences to get the daily review count
+        // The DataStore automatically resets cardsReviewedToday at midnight
         viewModelScope.launch {
             userPreferencesRepository.userPreferences.collect { prefs ->
                 _uiState.update { it.copy(cardsReviewedToday = prefs.cardsReviewedToday) }

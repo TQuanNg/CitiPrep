@@ -15,7 +15,7 @@ import kotlinx.coroutines.withContext
 import javax.inject.Inject
 
 class CivicsRepositoryImpl @Inject constructor(
-    @ApplicationContext private val context: Context,
+    @param:ApplicationContext private val context: Context,
     private val jsonParser: JsonParser,
     private val dynamicAnswerResolver: DynamicAnswerResolver,
     private val userPreferencesRepository: UserPreferencesRepository

@@ -7,6 +7,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -304,7 +305,11 @@ private fun FlipCard(
 
                     if (showTranslation && frontTranslation.isNotEmpty()) {
                         Spacer(modifier = Modifier.height(16.dp))
-                        Divider()
+                        HorizontalDivider(
+                            Modifier,
+                            DividerDefaults.Thickness,
+                            DividerDefaults.color
+                        )
                         Spacer(modifier = Modifier.height(16.dp))
                         Text(
                             text = frontTranslation,
@@ -344,7 +349,11 @@ private fun FlipCard(
 
                     if (showTranslation && backTranslation.isNotEmpty()) {
                         Spacer(modifier = Modifier.height(16.dp))
-                        Divider()
+                        HorizontalDivider(
+                            Modifier,
+                            DividerDefaults.Thickness,
+                            DividerDefaults.color
+                        )
                         Spacer(modifier = Modifier.height(16.dp))
                         Text(
                             text = backTranslation,

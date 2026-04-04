@@ -12,7 +12,7 @@ import javax.inject.Singleton
 
 @Singleton
 class WritingTestRepositoryImpl @Inject constructor(
-    @ApplicationContext private val context: Context,
+    @param:ApplicationContext private val context: Context,
     private val jsonParser: JsonParser,
     private val writingTestResultDao: WritingTestResultDao
 ) : WritingTestRepository {

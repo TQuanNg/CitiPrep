@@ -208,7 +208,7 @@ fun CitizenAppTheme(
     if (!view.isInEditMode) {
         SideEffect {
             val window = (view.context as Activity).window
-            window.statusBarColor = selectedColorScheme.primary.toArgb()
+            window. statusBarColor = selectedColorScheme.primary.toArgb()
             WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = !useDarkTheme
         }
     }

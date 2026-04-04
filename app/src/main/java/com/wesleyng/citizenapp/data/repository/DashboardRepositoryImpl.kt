@@ -146,30 +146,33 @@ class DashboardRepositoryImpl @Inject constructor(
                 val progress = progressMap[question.id]
                 val flashcard = flashcardMap[question.id]
 
-                // Calculate per-question mastery using new formula
-                val questionMastery = calculateQuestionMastery(progress, flashcard)
-                totalMasteryScore += questionMastery
-
-                // Track attempt stats
-                if (progress != null) {
+                // Only include questions that have been attempted
+                if (progress != null || flashcard != null) {
+                    // Calculate per-question mastery using new formula
+                    val questionMastery = calculateQuestionMastery(progress, flashcard)
+                    totalMasteryScore += questionMastery
                     attemptedQuestions++
-                    totalCorrect += progress.correctCount
-                    totalIncorrect += progress.incorrectCount
-                    totalWritingCorrect += progress.writingCorrectCount
-                    totalWritingIncorrect += progress.writingIncorrectCount
 
-                    // Question is mastered if both score is high AND flashcard level is 4
-                    if (questionMastery >= 0.8 && (flashcard?.level ?: 1) >= 4) {
-                        masteredQuestions++
+                    // Track attempt stats
+                    if (progress != null) {
+                        totalCorrect += progress.correctCount
+                        totalIncorrect += progress.incorrectCount
+                        totalWritingCorrect += progress.writingCorrectCount
+                        totalWritingIncorrect += progress.writingIncorrectCount
+
+                        // Question is mastered if both score is high AND flashcard level is 4
+                        if (questionMastery >= 0.8 && (flashcard?.level ?: 1) >= 4) {
+                            masteredQuestions++
+                        }
                     }
                 }
             }
 
             val totalAnswers = totalCorrect + totalIncorrect
 
-            // Overall category mastery = average of all question mastery scores
-            val categoryMasteryPercentage = if (totalQuestions > 0) {
-                (totalMasteryScore / totalQuestions) * 100
+            // Overall category mastery = average of ATTEMPTED questions only
+            val categoryMasteryPercentage = if (attemptedQuestions > 0) {
+                (totalMasteryScore / attemptedQuestions) * 100
             } else {
                 0.0
             }

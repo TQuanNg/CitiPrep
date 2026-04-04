@@ -222,13 +222,6 @@ class QuizViewModel @Inject constructor(
     }
 
     /**
-     * Stop TTS
-     */
-    fun stopSpeaking() {
-        ttsEngine.stop()
-    }
-
-    /**
      * Toggle showing translation (if needed in the future)
      */
     fun toggleTranslation() {

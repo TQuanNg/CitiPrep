@@ -117,25 +117,6 @@ class OnboardingViewModel @Inject constructor(
             }
         }
     }
-
-    /**
-     * Skip zipcode setup (for testing or if user wants to set it later)
-     */
-    fun skipZipcodeSetup(onComplete: () -> Unit) {
-        viewModelScope.launch {
-            try {
-                // Mark onboarding as completed without zipcode
-                userPreferencesDataStore.completeOnboarding()
-                onComplete()
-            } catch (e: Exception) {
-                _uiState.update {
-                    it.copy(
-                        zipcodeError = "Error completing onboarding: ${e.message}"
-                    )
-                }
-            }
-        }
-    }
 }
 
 data class OnboardingUiState(
