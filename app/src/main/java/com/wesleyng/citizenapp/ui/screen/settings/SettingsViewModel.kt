@@ -5,19 +5,26 @@ import androidx.lifecycle.viewModelScope
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.enums.ColorScheme
 import com.wesleyng.citizenapp.data.model.enums.LanguageCode
+import com.wesleyng.citizenapp.data.model.enums.PlaybackSpeed
 import com.wesleyng.citizenapp.data.model.enums.Theme
 import com.wesleyng.citizenapp.data.model.preferences.UserPreferences
 import com.wesleyng.citizenapp.data.repository.UserPreferencesRepository
+import com.wesleyng.citizenapp.data.model.remote.StateInfo
+import com.wesleyng.citizenapp.data.util.resolver.StateDataProvider
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
 @HiltViewModel
 class SettingsViewModel @Inject constructor(
-    private val userPreferencesRepository: UserPreferencesRepository
+    private val userPreferencesRepository: UserPreferencesRepository,
+    private val stateDataProvider: StateDataProvider
 ) : ViewModel() {
 
     /**
@@ -78,12 +85,50 @@ class SettingsViewModel @Inject constructor(
         }
     }
 
+    fun updateFlashcardAudioMuted(isMuted: Boolean) {
+        viewModelScope.launch {
+            userPreferencesRepository.updateFlashcardAudioMuted(isMuted)
+        }
+    }
+
+    fun updatePlaybackSpeed(speed: PlaybackSpeed) {
+        viewModelScope.launch {
+            userPreferencesRepository.updatePlaybackSpeed(speed)
+        }
+    }
+
     /**
      * Reset all preferences to defaults
      */
     fun resetPreferences() {
         viewModelScope.launch {
             userPreferencesRepository.resetPreferences()
+        }
+    }
+
+    private val _stateInfo = MutableStateFlow<StateInfo?>(null)
+    val stateInfo = _stateInfo.asStateFlow()
+
+    private var lastZipcode: String? = null
+
+    init {
+        viewModelScope.launch {
+            userPreferencesRepository.userPreferences.collect { prefs ->
+                if (prefs.zipcode != lastZipcode) {
+                    lastZipcode = prefs.zipcode
+                    loadStateInfo(prefs.zipcode)
+                }
+            }
+        }
+    }
+
+    private fun loadStateInfo(zipcode: String) {
+        if (zipcode.length != 5 || !zipcode.all { it.isDigit() }) {
+            _stateInfo.update { null }
+            return
+        }
+        viewModelScope.launch {
+            _stateInfo.update { stateDataProvider.getStateByZipcode(zipcode) }
         }
     }
 }

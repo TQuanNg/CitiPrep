@@ -5,4 +5,5 @@ interface TextToSpeechEngine {
     fun stop()
     fun release()
     fun isSpeaking(): Boolean
+    fun setSpeechRate(rate: Float)
 }

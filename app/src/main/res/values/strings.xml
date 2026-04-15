@@ -340,4 +340,18 @@
     <string name="title_settings">Settings</string>
     <string name="title_dashboard">Dashboard</string>
 
+    <!-- Daily Study Streak Notification -->
+    <string name="study_streak_title">Keep your streak alive!</string>
+    <string name="study_streak_body">Complete a quiz, writing test, or 10 flashcards today.</string>
+
+    <!-- Flashcard Audio Settings -->
+    <string name="flashcard_audio">Flashcard Audio</string>
+    <string name="flashcard_audio_desc">Mute or enable flashcard audio playback</string>
+    <string name="mute_audio">Mute Audio</string>
+    <string name="playback_speed">Playback Speed</string>
+    <string name="playback_speed_desc">Adjust speech playback speed</string>
+    <string name="playback_speed_slow">Slow</string>
+    <string name="playback_speed_normal">Normal</string>
+    <string name="playback_speed_fast">Fast</string>
+
 </resources>

@@ -3,13 +3,15 @@ package com.wesleyng.citizenapp.domain.usecase.writing
 import com.wesleyng.citizenapp.data.model.local.WritingTestResultEntity
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.repository.WritingTestRepository
+import com.wesleyng.citizenapp.data.repository.UserPreferencesRepository
 import javax.inject.Inject
 
 /**
  * Use case to save writing test results
  */
 class SaveWritingTestResultUseCase @Inject constructor(
-    private val repository: WritingTestRepository
+    private val repository: WritingTestRepository,
+    private val userPreferencesRepository: UserPreferencesRepository
 ) {
     /**
      * Save a writing test result to the database
@@ -42,6 +44,6 @@ class SaveWritingTestResultUseCase @Inject constructor(
         )
 
         repository.saveTestResult(result)
+        userPreferencesRepository.markWritingCompletedToday()
     }
 }
-

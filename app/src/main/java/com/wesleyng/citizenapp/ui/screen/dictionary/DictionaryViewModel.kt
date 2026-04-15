@@ -7,6 +7,7 @@ import com.wesleyng.citizenapp.data.model.WritingVocab
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.enums.FeatureType
 import com.wesleyng.citizenapp.data.repository.BookmarkRepository
+import com.wesleyng.citizenapp.data.repository.UserPreferencesRepository
 import com.wesleyng.citizenapp.domain.repository.TextToSpeechEngine
 import com.wesleyng.citizenapp.domain.usecase.dictionary.GetDictionaryUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -49,13 +50,22 @@ enum class VocabType {
 class DictionaryViewModel @Inject constructor(
     private val getDictionaryUseCase: GetDictionaryUseCase,
     private val bookmarkRepository: BookmarkRepository,
-    private val ttsEngine: TextToSpeechEngine
+    private val ttsEngine: TextToSpeechEngine,
+    private val userPreferencesRepository: UserPreferencesRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(DictionaryUiState())
     val uiState: StateFlow<DictionaryUiState> = _uiState.asStateFlow()
 
     private var isInitialized = false
+
+    init {
+        viewModelScope.launch {
+            userPreferencesRepository.userPreferences.collect { prefs ->
+                ttsEngine.setSpeechRate(prefs.playbackSpeed.rate)
+            }
+        }
+    }
 
     /**
      * Initialize vocabulary - call this from UI instead of init block

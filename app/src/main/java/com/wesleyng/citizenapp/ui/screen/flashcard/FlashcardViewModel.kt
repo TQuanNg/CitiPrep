@@ -48,11 +48,15 @@ class FlashcardViewModel @Inject constructor(
     private val _uiState = MutableStateFlow(FlashcardUiState())
     val uiState: StateFlow<FlashcardUiState> = _uiState.asStateFlow()
 
+    private var isFlashcardMuted: Boolean = false
+
     init {
         // Observe user preferences to get the daily review count
         // The DataStore automatically resets cardsReviewedToday at midnight
         viewModelScope.launch {
             userPreferencesRepository.userPreferences.collect { prefs ->
+                isFlashcardMuted = prefs.flashcardAudioMuted
+                ttsEngine.setSpeechRate(prefs.playbackSpeed.rate)
                 _uiState.update { it.copy(cardsReviewedToday = prefs.cardsReviewedToday) }
             }
         }
@@ -120,6 +124,7 @@ class FlashcardViewModel @Inject constructor(
     }
 
     fun playCardSound(card: Flashcard, isAnswer: Boolean = false) {
+        if (isFlashcardMuted) return
         val text = if (isAnswer) card.answer else card.question
         if (text.isNotEmpty()) {
             ttsEngine.speak(text)

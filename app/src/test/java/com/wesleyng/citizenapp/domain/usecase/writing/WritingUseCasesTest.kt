@@ -3,6 +3,7 @@ package com.wesleyng.citizenapp.domain.usecase.writing
 import com.wesleyng.citizenapp.data.model.WritingTestSentence
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.local.WritingTestResultEntity
+import com.wesleyng.citizenapp.data.repository.UserPreferencesRepository
 import com.wesleyng.citizenapp.data.repository.WritingTestRepository
 import io.mockk.coEvery
 import io.mockk.coVerify
@@ -93,12 +94,14 @@ class GenerateWritingTestUseCaseTest {
 class SaveWritingTestResultUseCaseTest {
 
     private lateinit var repository: WritingTestRepository
+    private lateinit var userPreferencesRepository: UserPreferencesRepository
     private lateinit var useCase: SaveWritingTestResultUseCase
 
     @Before
     fun setup() {
         repository = mockk(relaxed = true)
-        useCase = SaveWritingTestResultUseCase(repository)
+        userPreferencesRepository = mockk(relaxed = true)
+        useCase = SaveWritingTestResultUseCase(repository, userPreferencesRepository)
     }
 
     @Test
@@ -117,6 +120,7 @@ class SaveWritingTestResultUseCaseTest {
 
         // Then
         coVerify(exactly = 1) { repository.saveTestResult(any()) }
+        coVerify(exactly = 1) { userPreferencesRepository.markWritingCompletedToday() }
         val capturedResult = resultSlot.captured
         assertEquals(version, capturedResult.version)
         assertEquals(questionCount, capturedResult.questionCount)
@@ -257,4 +261,3 @@ class GetWritingTestStatsUseCaseTest {
         assertEquals(110.0, result.bestScore, 0.01)
     }
 }
-

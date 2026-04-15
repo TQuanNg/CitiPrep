@@ -3,6 +3,7 @@ package com.wesleyng.citizenapp.domain.usecase.quiz
 import com.wesleyng.citizenapp.data.dao.QuizResultDao
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.local.QuizResultEntity
+import com.wesleyng.citizenapp.data.repository.UserPreferencesRepository
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.mockk
@@ -15,12 +16,14 @@ import org.junit.Test
 class SaveQuizResultUseCaseTest {
 
     private lateinit var quizResultDao: QuizResultDao
+    private lateinit var userPreferencesRepository: UserPreferencesRepository
     private lateinit var useCase: SaveQuizResultUseCase
 
     @Before
     fun setup() {
         quizResultDao = mockk(relaxed = true)
-        useCase = SaveQuizResultUseCase(quizResultDao)
+        userPreferencesRepository = mockk(relaxed = true)
+        useCase = SaveQuizResultUseCase(quizResultDao, userPreferencesRepository)
     }
 
     @Test
@@ -38,6 +41,7 @@ class SaveQuizResultUseCaseTest {
 
         // Then
         coVerify(exactly = 1) { quizResultDao.insert(any()) }
+        coVerify(exactly = 1) { userPreferencesRepository.markQuizCompletedToday() }
         val capturedResult = resultSlot.captured
         assertEquals(version, capturedResult.version)
         assertEquals(questionCount, capturedResult.questionCount)
@@ -160,4 +164,3 @@ class SaveQuizResultUseCaseTest {
         assertEquals(0.0, resultSlot.captured.score, 0.01)
     }
 }
-

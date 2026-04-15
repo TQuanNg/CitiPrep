@@ -11,9 +11,12 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.enums.ColorScheme
+import com.wesleyng.citizenapp.data.model.enums.PlaybackSpeed
 import com.wesleyng.citizenapp.data.model.enums.Theme
+import com.wesleyng.citizenapp.data.model.remote.StateInfo
 import kotlinx.coroutines.launch
 import com.wesleyng.citizenapp.R
+import androidx.compose.ui.text.font.FontWeight
 
 
 /**
@@ -25,6 +28,7 @@ fun SettingsScreen(
     viewModel: SettingsViewModel = hiltViewModel()
 ) {
     val preferences by viewModel.userPreferences.collectAsState()
+    val stateInfo by viewModel.stateInfo.collectAsState()
     val snackbarHostState = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
 
@@ -54,14 +58,28 @@ fun SettingsScreen(
 
             HorizontalDivider()
 
-            HorizontalDivider()
-
             // Color Scheme Section
             ColorSchemeSection(
                 currentColorScheme = preferences.colorScheme,
                 onColorSchemeChange = {
                     viewModel.updateColorScheme(it)
                 }
+            )
+
+            HorizontalDivider()
+
+            // Flashcard Audio Section
+            FlashcardAudioSection(
+                isMuted = preferences.flashcardAudioMuted,
+                onMutedChange = { viewModel.updateFlashcardAudioMuted(it) }
+            )
+
+            HorizontalDivider()
+
+            // Playback Speed Section
+            PlaybackSpeedSection(
+                currentSpeed = preferences.playbackSpeed,
+                onSpeedChange = { viewModel.updatePlaybackSpeed(it) }
             )
 
             HorizontalDivider()
@@ -86,6 +104,7 @@ fun SettingsScreen(
             // Zipcode Section
             ZipcodeSection(
                 currentZipcode = preferences.zipcode,
+                stateInfo = stateInfo,
                 onZipcodeChange = {
                     viewModel.updateZipcode(it)
                     // Show confirmation
@@ -200,9 +219,9 @@ private fun ColorSchemeSection(
                             ColorScheme.DYNAMIC -> "Dynamic (Android 12+)"
                         },
                         fontWeight = if (currentColorScheme == scheme)
-                            androidx.compose.ui.text.font.FontWeight.Bold
+                            FontWeight.Bold
                         else
-                            androidx.compose.ui.text.font.FontWeight.Normal
+                            FontWeight.Normal
                     )
                     Text(
                         text = when (scheme) {
@@ -271,9 +290,9 @@ private fun VersionSection(
                                 },
                                 style = MaterialTheme.typography.bodyLarge,
                                 fontWeight = if (selectedVersion == version)
-                                    androidx.compose.ui.text.font.FontWeight.Bold
+                                    FontWeight.Bold
                                 else
-                                    androidx.compose.ui.text.font.FontWeight.Normal
+                                    FontWeight.Normal
                             )
                             Text(
                                 text = when (version) {
@@ -324,6 +343,7 @@ private fun VersionSection(
 @Composable
 private fun ZipcodeSection(
     currentZipcode: String,
+    stateInfo: StateInfo?,
     onZipcodeChange: (String) -> Unit
 ) {
     var isEditing by remember { mutableStateOf(false) }
@@ -455,6 +475,44 @@ private fun ZipcodeSection(
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
+
+                    if (stateInfo != null) {
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Card(
+                            modifier = Modifier.fillMaxWidth(),
+                            colors = CardDefaults.cardColors(
+                                containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.3f)
+                            )
+                        ) {
+                            Column(
+                                modifier = Modifier.padding(12.dp),
+                                verticalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                Text(
+                                    text = stringResource(R.string.state_information),
+                                    style = MaterialTheme.typography.titleSmall,
+                                    fontWeight = FontWeight.SemiBold
+                                )
+                                StateInfoRow(stringResource(R.string.state), stateInfo.name)
+                                StateInfoRow(stringResource(R.string.capital), stateInfo.capital)
+                                StateInfoRow(stringResource(R.string.governor), stateInfo.governor)
+                                if (stateInfo.senators.isNotEmpty()) {
+                                    Text(
+                                        text = stringResource(R.string.senators),
+                                        style = MaterialTheme.typography.bodySmall,
+                                        fontWeight = FontWeight.SemiBold
+                                    )
+                                    stateInfo.senators.forEach { senator ->
+                                        Text(
+                                            text = "• $senator",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            modifier = Modifier.padding(start = 8.dp)
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
                 }
             }
         }
@@ -496,6 +554,90 @@ private fun AboutSection() {
             text = stringResource(R.string.app_version),
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+}
+
+@Composable
+private fun FlashcardAudioSection(
+    isMuted: Boolean,
+    onMutedChange: (Boolean) -> Unit
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(
+            text = stringResource(R.string.flashcard_audio),
+            style = MaterialTheme.typography.titleMedium
+        )
+        Text(
+            text = stringResource(R.string.flashcard_audio_desc),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text(text = stringResource(R.string.mute_audio))
+            Switch(
+                checked = isMuted,
+                onCheckedChange = onMutedChange
+            )
+        }
+    }
+}
+
+@Composable
+private fun PlaybackSpeedSection(
+    currentSpeed: PlaybackSpeed,
+    onSpeedChange: (PlaybackSpeed) -> Unit
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(
+            text = stringResource(R.string.playback_speed),
+            style = MaterialTheme.typography.titleMedium
+        )
+        Text(
+            text = stringResource(R.string.playback_speed_desc),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+
+        PlaybackSpeed.entries.forEach { speed ->
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                RadioButton(
+                    selected = currentSpeed == speed,
+                    onClick = { onSpeedChange(speed) }
+                )
+                Text(
+                    text = when (speed) {
+                        PlaybackSpeed.SLOW -> stringResource(R.string.playback_speed_slow)
+                        PlaybackSpeed.NORMAL -> stringResource(R.string.playback_speed_normal)
+                        PlaybackSpeed.FAST -> stringResource(R.string.playback_speed_fast)
+                    },
+                    modifier = Modifier.padding(start = 8.dp)
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun StateInfoRow(label: String, value: String) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceBetween
+    ) {
+        Text(
+            text = "$label:",
+            style = MaterialTheme.typography.bodySmall,
+            fontWeight = FontWeight.SemiBold
+        )
+        Text(
+            text = value,
+            style = MaterialTheme.typography.bodySmall
         )
     }
 }

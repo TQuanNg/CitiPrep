@@ -24,6 +24,7 @@ An interactive Android application designed to help users prepare for U.S. citiz
   -  **Quiz Mode**: Timed quizzes with performance tracking
   -  **Writing Tests**: Practice writing answers to test questions
   -  **Text-to-Speech**: Audio pronunciation support for all content
+- **Daily Study Reminders**: Once-per-day streak notification if no activity is completed
 - **Personalization**:
   -  Zipcode-based dynamic answers (Representatives, Senators, Capital, etc.)
   -  Multiple theme options (Light, Dark, Purple, Green) with adaptive layouts
@@ -41,6 +42,8 @@ An interactive Android application designed to help users prepare for U.S. citiz
 - Question bank version selection (2008 vs 2025)
 - Zipcode management for location-based answers
 - Language preference (English/Vietnamese)
+- Flashcard audio mute toggle
+- Adjustable playback speed (Slow, Normal, Fast)
 
 ## 🏗️ Architecture
 
@@ -220,26 +223,7 @@ The app handles location-specific questions via `StateDataProvider`:
 - Fallback to local JSON if network unavailable
 
 ### DataStore
-- User preferences stored in encrypted DataStore
+- User preferences stored in DataStore
 - Theme, language, zipcode, and version selections
-- Automatic persistence without manual writes
-
-## 📄 License
-
-This is not an official government app. This app provides publicly available information for educational purposes only.
-
-## 👨‍💻 Development Notes
-
-### Code Guidelines
-- Follow Kotlin coding conventions
-- Use proper dependency injection with Hilt
-- Leverage coroutines for async operations
-- Prefer Flow over LiveData for state management
-- Use sealed classes for type-safe state
-
-
-**Current Version**: 1.0 (Build 8)  
-**Target SDK**: 36  
-**Min SDK**: 24  
-**Last Updated**: March 2026
-
+- Flashcard audio mute and playback speed preferences
+- Daily streak reminder tracking

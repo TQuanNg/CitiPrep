@@ -5,6 +5,7 @@ import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.enums.ColorScheme
 import com.wesleyng.citizenapp.data.model.enums.LanguageCode
 import com.wesleyng.citizenapp.data.model.enums.Theme
+import com.wesleyng.citizenapp.data.model.enums.PlaybackSpeed
 import kotlinx.coroutines.flow.Flow
 
 interface UserPreferencesRepository {
@@ -53,4 +54,29 @@ interface UserPreferencesRepository {
      * Automatically resets if it's a new day
      */
     suspend fun incrementCardsReviewedToday()
+
+    /**
+     * Mark quiz completion for today
+     */
+    suspend fun markQuizCompletedToday()
+
+    /**
+     * Mark writing test completion for today
+     */
+    suspend fun markWritingCompletedToday()
+
+    /**
+     * Update flashcard audio mute preference
+     */
+    suspend fun updateFlashcardAudioMuted(isMuted: Boolean)
+
+    /**
+     * Update playback speed preference
+     */
+    suspend fun updatePlaybackSpeed(speed: PlaybackSpeed)
+
+    /**
+     * Update last streak notification date
+     */
+    suspend fun updateLastStreakNotificationDate(date: String)
 }

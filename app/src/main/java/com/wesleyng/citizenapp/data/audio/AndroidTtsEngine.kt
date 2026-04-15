@@ -56,6 +56,10 @@ class AndroidTtsEngine @Inject constructor(
         tts.speak(cleanedText, TextToSpeech.QUEUE_FLUSH, null, utteranceId)
     }
 
+    override fun setSpeechRate(rate: Float) {
+        tts.setSpeechRate(rate)
+    }
+
     override fun stop() {
         tts.stop()
         isCurrentlySpeaking = false
@@ -71,4 +75,3 @@ class AndroidTtsEngine @Inject constructor(
         tts.shutdown()
     }
 }
-

@@ -5,7 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.wesleyng.citizenapp.data.audio.AndroidTtsEngine
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.enums.LanguageCode
-import com.wesleyng.citizenapp.data.repository.ProgressRepository
+import com.wesleyng.citizenapp.domain.usecase.progress.RecordQuizAnswerUseCase
 import com.wesleyng.citizenapp.domain.usecase.quiz.GenerateQuizUseCase
 import com.wesleyng.citizenapp.domain.usecase.quiz.QuizQuestion
 import com.wesleyng.citizenapp.domain.usecase.quiz.SaveQuizResultUseCase
@@ -21,7 +21,7 @@ import javax.inject.Inject
 class QuizViewModel @Inject constructor(
     private val generateQuizUseCase: GenerateQuizUseCase,
     private val saveQuizResultUseCase: SaveQuizResultUseCase,
-    private val progressRepository: ProgressRepository,
+    private val recordQuizAnswerUseCase: RecordQuizAnswerUseCase,
     private val ttsEngine: AndroidTtsEngine
 ): ViewModel()  {
 
@@ -101,7 +101,7 @@ class QuizViewModel @Inject constructor(
             // Record progress for this question
             viewModelScope.launch {
                 try {
-                    progressRepository.recordAnswer(
+                    recordQuizAnswerUseCase(
                         questionId = currentQuestion.id,
                         version = currentState.version,
                         isCorrect = isCorrect

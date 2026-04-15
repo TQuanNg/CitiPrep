@@ -5,12 +5,10 @@ import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import kotlinx.coroutines.flow.Flow
 
 interface ProgressRepository {
+    // Data access methods
     suspend fun getProgress(questionId: Int, version: CivicVersion): ProgressEntity?
     suspend fun updateProgress(progress: ProgressEntity)
-    suspend fun recordAnswer(questionId: Int, version: CivicVersion, isCorrect: Boolean)
-    suspend fun markAsMastered(questionId: Int, version: CivicVersion)
     fun observeAllProgress(): Flow<List<ProgressEntity>>
-    suspend fun getProgressStats(version: CivicVersion): ProgressStats
 }
 
 data class ProgressStats(

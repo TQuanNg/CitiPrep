@@ -4,15 +4,18 @@ import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
-import com.wesleyng.citizenapp.data.model.preferences.UserPreferences
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.enums.ColorScheme
 import com.wesleyng.citizenapp.data.model.enums.LanguageCode
+import com.wesleyng.citizenapp.data.model.enums.PlaybackSpeed
 import com.wesleyng.citizenapp.data.model.enums.Theme
+import com.wesleyng.citizenapp.data.model.preferences.UserPreferences
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -37,6 +40,12 @@ class UserPreferencesDataStore @Inject constructor(
         private val CARDS_REVIEWED_TODAY_KEY = intPreferencesKey("cards_reviewed_today")
         private val LAST_CARD_REVIEW_RESET_DATE_KEY = stringPreferencesKey("last_card_review_reset_date")
         private val IS_ONBOARDING_COMPLETED_KEY = stringPreferencesKey("is_onboarding_completed")
+        private val LAST_QUIZ_COMPLETED_DATE_KEY = stringPreferencesKey("last_quiz_completed_date")
+        private val LAST_WRITING_COMPLETED_DATE_KEY = stringPreferencesKey("last_writing_completed_date")
+        private val LAST_STREAK_COMPLETED_DATE_KEY = stringPreferencesKey("last_streak_completed_date")
+        private val LAST_STREAK_NOTIFICATION_DATE_KEY = stringPreferencesKey("last_streak_notification_date")
+        private val FLASHCARD_AUDIO_MUTED_KEY = booleanPreferencesKey("flashcard_audio_muted")
+        private val PLAYBACK_SPEED_KEY = stringPreferencesKey("playback_speed")
     }
 
     /**
@@ -45,14 +54,7 @@ class UserPreferencesDataStore @Inject constructor(
     val userPreferencesFlow: Flow<UserPreferences> = context.dataStore.data
         .map { preferences ->
             val today = getCurrentDate()
-            val lastResetDate = preferences[LAST_CARD_REVIEW_RESET_DATE_KEY] ?: ""
-
-            // Auto-reset counter if it's a new day
-            val (cardsReviewedToday, resetDate) = if (lastResetDate != today) {
-                Pair(0, today)
-            } else {
-                Pair(preferences[CARDS_REVIEWED_TODAY_KEY] ?: 0, lastResetDate)
-            }
+            val (cardsReviewedToday, resetDate) = resolveCardsReviewedToday(preferences, today)
 
             UserPreferences(
                 theme = preferences[THEME_KEY]?.let {
@@ -87,7 +89,19 @@ class UserPreferencesDataStore @Inject constructor(
                 lastReviewDate = preferences[LAST_REVIEW_DATE_KEY] ?: "",
                 cardsReviewedToday = cardsReviewedToday,
                 lastCardReviewResetDate = resetDate,
-                isOnboardingCompleted = preferences[IS_ONBOARDING_COMPLETED_KEY]?.toBoolean() ?: false
+                isOnboardingCompleted = preferences[IS_ONBOARDING_COMPLETED_KEY]?.toBoolean() ?: false,
+                lastQuizCompletedDate = preferences[LAST_QUIZ_COMPLETED_DATE_KEY] ?: "",
+                lastWritingCompletedDate = preferences[LAST_WRITING_COMPLETED_DATE_KEY] ?: "",
+                lastStreakCompletedDate = preferences[LAST_STREAK_COMPLETED_DATE_KEY] ?: "",
+                lastStreakNotificationDate = preferences[LAST_STREAK_NOTIFICATION_DATE_KEY] ?: "",
+                flashcardAudioMuted = preferences[FLASHCARD_AUDIO_MUTED_KEY] ?: false,
+                playbackSpeed = preferences[PLAYBACK_SPEED_KEY]?.let {
+                    try {
+                        PlaybackSpeed.valueOf(it)
+                    } catch (_: IllegalArgumentException) {
+                        PlaybackSpeed.NORMAL
+                    }
+                } ?: PlaybackSpeed.NORMAL
             )
         }
 
@@ -137,6 +151,24 @@ class UserPreferencesDataStore @Inject constructor(
     }
 
     /**
+     * Update flashcard audio mute preference
+     */
+    suspend fun updateFlashcardAudioMuted(isMuted: Boolean) {
+        context.dataStore.edit { preferences ->
+            preferences[FLASHCARD_AUDIO_MUTED_KEY] = isMuted
+        }
+    }
+
+    /**
+     * Update playback speed preference
+     */
+    suspend fun updatePlaybackSpeed(speed: PlaybackSpeed) {
+        context.dataStore.edit { preferences ->
+            preferences[PLAYBACK_SPEED_KEY] = speed.name
+        }
+    }
+
+    /**
      * Update all preferences at once
      */
     suspend fun updatePreferences(userPreferences: UserPreferences) {
@@ -150,6 +182,12 @@ class UserPreferencesDataStore @Inject constructor(
             preferences[CARDS_REVIEWED_TODAY_KEY] = userPreferences.cardsReviewedToday
             preferences[LAST_CARD_REVIEW_RESET_DATE_KEY] = userPreferences.lastCardReviewResetDate
             preferences[IS_ONBOARDING_COMPLETED_KEY] = userPreferences.isOnboardingCompleted.toString()
+            preferences[LAST_QUIZ_COMPLETED_DATE_KEY] = userPreferences.lastQuizCompletedDate
+            preferences[LAST_WRITING_COMPLETED_DATE_KEY] = userPreferences.lastWritingCompletedDate
+            preferences[LAST_STREAK_COMPLETED_DATE_KEY] = userPreferences.lastStreakCompletedDate
+            preferences[LAST_STREAK_NOTIFICATION_DATE_KEY] = userPreferences.lastStreakNotificationDate
+            preferences[FLASHCARD_AUDIO_MUTED_KEY] = userPreferences.flashcardAudioMuted
+            preferences[PLAYBACK_SPEED_KEY] = userPreferences.playbackSpeed.name
         }
     }
 
@@ -187,9 +225,105 @@ class UserPreferencesDataStore @Inject constructor(
             } else {
                 // Same day, increment the counter
                 val currentCount = preferences[CARDS_REVIEWED_TODAY_KEY] ?: 0
-                preferences[CARDS_REVIEWED_TODAY_KEY] = currentCount + 1
+                val newCount = currentCount + 1
+                preferences[CARDS_REVIEWED_TODAY_KEY] = newCount
+                if (newCount >= 10) {
+                    preferences[LAST_STREAK_COMPLETED_DATE_KEY] = today
+                }
             }
         }
+    }
+
+    /**
+     * Mark quiz completion for today
+     */
+    suspend fun markQuizCompletedToday() {
+        val today = getCurrentDate()
+        context.dataStore.edit { preferences ->
+            preferences[LAST_QUIZ_COMPLETED_DATE_KEY] = today
+            preferences[LAST_STREAK_COMPLETED_DATE_KEY] = today
+        }
+    }
+
+    /**
+     * Mark writing test completion for today
+     */
+    suspend fun markWritingCompletedToday() {
+        val today = getCurrentDate()
+        context.dataStore.edit { preferences ->
+            preferences[LAST_WRITING_COMPLETED_DATE_KEY] = today
+            preferences[LAST_STREAK_COMPLETED_DATE_KEY] = today
+        }
+    }
+
+    /**
+     * Update last streak notification date
+     */
+    suspend fun updateLastStreakNotificationDate(date: String) {
+        context.dataStore.edit { preferences ->
+            preferences[LAST_STREAK_NOTIFICATION_DATE_KEY] = date
+        }
+    }
+
+    /**
+     * Snapshot user preferences for background work
+     */
+    suspend fun getUserPreferencesSnapshot(): UserPreferences {
+        val preferences = context.dataStore.data.first()
+        val today = getCurrentDate()
+        val (cardsReviewedToday, resetDate) = resolveCardsReviewedToday(preferences, today)
+
+        return UserPreferences(
+            theme = preferences[THEME_KEY]?.let {
+                try {
+                    Theme.valueOf(it)
+                } catch (_: IllegalArgumentException) {
+                    Theme.SYSTEM
+                }
+            } ?: Theme.SYSTEM,
+            colorScheme = preferences[COLOR_SCHEME_KEY]?.let {
+                try {
+                    ColorScheme.valueOf(it)
+                } catch (_: IllegalArgumentException) {
+                    ColorScheme.BLUE
+                }
+            } ?: ColorScheme.BLUE,
+            version = preferences[VERSION_KEY]?.let {
+                try {
+                    CivicVersion.valueOf(it)
+                } catch (_: IllegalArgumentException) {
+                    CivicVersion.VERSION_2025
+                }
+            } ?: CivicVersion.VERSION_2025,
+            language = preferences[LANGUAGE_KEY]?.let {
+                try {
+                    LanguageCode.valueOf(it)
+                } catch (_: IllegalArgumentException) {
+                    LanguageCode.EN
+                }
+            } ?: LanguageCode.EN,
+            zipcode = preferences[ZIPCODE_KEY] ?: "",
+            lastReviewDate = preferences[LAST_REVIEW_DATE_KEY] ?: "",
+            cardsReviewedToday = cardsReviewedToday,
+            lastCardReviewResetDate = resetDate,
+            isOnboardingCompleted = preferences[IS_ONBOARDING_COMPLETED_KEY]?.toBoolean() ?: false,
+            lastQuizCompletedDate = preferences[LAST_QUIZ_COMPLETED_DATE_KEY] ?: "",
+            lastWritingCompletedDate = preferences[LAST_WRITING_COMPLETED_DATE_KEY] ?: "",
+            lastStreakCompletedDate = preferences[LAST_STREAK_COMPLETED_DATE_KEY] ?: "",
+            lastStreakNotificationDate = preferences[LAST_STREAK_NOTIFICATION_DATE_KEY] ?: "",
+            flashcardAudioMuted = preferences[FLASHCARD_AUDIO_MUTED_KEY] ?: false,
+            playbackSpeed = preferences[PLAYBACK_SPEED_KEY]?.let {
+                try {
+                    PlaybackSpeed.valueOf(it)
+                } catch (_: IllegalArgumentException) {
+                    PlaybackSpeed.NORMAL
+                }
+            } ?: PlaybackSpeed.NORMAL
+        )
+    }
+
+    fun getCurrentDateForWorker(): String {
+        return getCurrentDate()
     }
 
     /**
@@ -199,5 +333,17 @@ class UserPreferencesDataStore @Inject constructor(
         val dateFormat = SimpleDateFormat("yyyy-MM-dd", Locale.US)
         return dateFormat.format(Date())
     }
-}
 
+    private fun resolveCardsReviewedToday(
+        preferences: Preferences,
+        today: String
+    ): Pair<Int, String> {
+        val lastResetDate = preferences[LAST_CARD_REVIEW_RESET_DATE_KEY] ?: ""
+
+        return if (lastResetDate != today) {
+            Pair(0, today)
+        } else {
+            Pair(preferences[CARDS_REVIEWED_TODAY_KEY] ?: 0, lastResetDate)
+        }
+    }
+}

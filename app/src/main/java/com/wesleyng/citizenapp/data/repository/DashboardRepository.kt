@@ -1,36 +1,56 @@
 package com.wesleyng.citizenapp.data.repository
 
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
-import com.wesleyng.citizenapp.domain.model.CategoryMastery
-import com.wesleyng.citizenapp.domain.model.DashboardData
-import com.wesleyng.citizenapp.domain.model.FlashcardStats
-import com.wesleyng.citizenapp.domain.model.QuizStats
+import com.wesleyng.citizenapp.data.model.local.FlashcardStats
+import com.wesleyng.citizenapp.data.model.local.ProgressEntity
 import kotlinx.coroutines.flow.Flow
 
 interface DashboardRepository {
-    /**
-     * Get complete dashboard data including quiz stats, flashcard stats, and category mastery
-     */
-    suspend fun getDashboardData(version: CivicVersion): DashboardData
+    // Raw data access methods for use cases to orchestrate
 
     /**
-     * Get overall quiz statistics
+     * Get total correct answers for a version
      */
-    suspend fun getQuizStats(version: CivicVersion): QuizStats
+    suspend fun getTotalCorrectAnswers(version: CivicVersion): Int?
 
     /**
-     * Get flashcard progress statistics
+     * Get total incorrect answers for a version
      */
-    suspend fun getFlashcardStats(version: CivicVersion): FlashcardStats
+    suspend fun getTotalIncorrectAnswers(version: CivicVersion): Int?
 
     /**
-     * Get mastery percentage for each category
+     * Get total quiz attempts count for a version
      */
-    suspend fun getCategoryMastery(version: CivicVersion): List<CategoryMastery>
+    suspend fun getTotalQuizzesCount(version: CivicVersion): Int
 
     /**
-     * Observe dashboard data for real-time updates
+     * Get all progress records for a version
      */
-    fun observeDashboardData(version: CivicVersion): Flow<DashboardData>
+    suspend fun getAllProgress(version: CivicVersion): List<ProgressEntity>
+
+    /**
+     * Get all flashcard stats for a version
+     */
+    suspend fun getAllFlashcardStats(version: CivicVersion): List<FlashcardStats>
+
+    /**
+     * Get count of cards due for review
+     */
+    suspend fun getDueCardsCount(version: CivicVersion, currentTime: Long): Int
+
+    /**
+     * Get average ease factor for flashcards
+     */
+    suspend fun getAverageEaseFactor(version: CivicVersion): Double?
+
+    /**
+     * Get average interval for flashcards
+     */
+    suspend fun getAverageInterval(version: CivicVersion): Double?
+
+    /**
+     * Observe all progress changes (for triggering dashboard updates)
+     */
+    fun observeDashboardDataFlow(version: CivicVersion): Flow<Unit>
 }
 

@@ -3,10 +3,12 @@ package com.wesleyng.citizenapp.domain.usecase.quiz
 import com.wesleyng.citizenapp.data.dao.QuizResultDao
 import com.wesleyng.citizenapp.data.model.local.QuizResultEntity
 import com.wesleyng.citizenapp.data.model.enums.CivicVersion
+import com.wesleyng.citizenapp.data.repository.UserPreferencesRepository
 import javax.inject.Inject
 
 class SaveQuizResultUseCase @Inject constructor(
-    private val quizResultDao: QuizResultDao
+    private val quizResultDao: QuizResultDao,
+    private val userPreferencesRepository: UserPreferencesRepository
 ) {
     suspend operator fun invoke(
         version: CivicVersion,
@@ -30,5 +32,6 @@ class SaveQuizResultUseCase @Inject constructor(
 
         quizResultDao.insert(result)
         quizResultDao.keepLast200(version)
+        userPreferencesRepository.markQuizCompletedToday()
     }
 }

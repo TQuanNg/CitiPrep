@@ -6,6 +6,7 @@ import com.wesleyng.citizenapp.data.model.enums.CivicVersion
 import com.wesleyng.citizenapp.data.model.enums.ColorScheme
 import com.wesleyng.citizenapp.data.model.enums.LanguageCode
 import com.wesleyng.citizenapp.data.model.enums.Theme
+import com.wesleyng.citizenapp.data.model.enums.PlaybackSpeed
 import kotlinx.coroutines.flow.Flow
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -47,5 +48,25 @@ class UserPreferencesRepositoryImpl @Inject constructor(
 
     override suspend fun incrementCardsReviewedToday() {
         dataStore.incrementCardsReviewedToday()
+    }
+
+    override suspend fun markQuizCompletedToday() {
+        dataStore.markQuizCompletedToday()
+    }
+
+    override suspend fun markWritingCompletedToday() {
+        dataStore.markWritingCompletedToday()
+    }
+
+    override suspend fun updateFlashcardAudioMuted(isMuted: Boolean) {
+        dataStore.updateFlashcardAudioMuted(isMuted)
+    }
+
+    override suspend fun updatePlaybackSpeed(speed: PlaybackSpeed) {
+        dataStore.updatePlaybackSpeed(speed)
+    }
+
+    override suspend fun updateLastStreakNotificationDate(date: String) {
+        dataStore.updateLastStreakNotificationDate(date)
     }
 }

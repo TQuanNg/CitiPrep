@@ -9,6 +9,7 @@ import com.wesleyng.citizenapp.data.model.enums.FeatureType
 import com.wesleyng.citizenapp.data.model.enums.LanguageCode
 import com.wesleyng.citizenapp.data.repository.BookmarkRepository
 import com.wesleyng.citizenapp.data.repository.CivicsRepository
+import com.wesleyng.citizenapp.data.repository.UserPreferencesRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -21,7 +22,8 @@ import javax.inject.Inject
 class QuestionViewModel @Inject constructor(
     private val civicsRepository: CivicsRepository,
     private val bookmarkRepository: BookmarkRepository,
-    private val ttsEngine: AndroidTtsEngine
+    private val ttsEngine: AndroidTtsEngine,
+    private val userPreferencesRepository: UserPreferencesRepository
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(QuestionUiState())
@@ -30,6 +32,14 @@ class QuestionViewModel @Inject constructor(
     private var allQuestions: List<CitizenshipQuestion> = emptyList()
     private val questionsPerPage = 20
     private var isInitialized = false
+
+    init {
+        viewModelScope.launch {
+            userPreferencesRepository.userPreferences.collect { prefs ->
+                ttsEngine.setSpeechRate(prefs.playbackSpeed.rate)
+            }
+        }
+    }
 
     /**
      * Initialize questions - call this from UI instead of init block

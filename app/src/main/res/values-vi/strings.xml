@@ -343,5 +343,18 @@
     <string name="title_settings">Cài đặt</string>
     <string name="title_dashboard">Bảng điều khiển</string>
 
+    <!-- Daily Study Streak Notification -->
+    <string name="study_streak_title">Hãy duy trì chuỗi học tập của bạn!</string>
+    <string name="study_streak_body">Hoàn thành một bài trắc nghiệm, bài viết, hoặc 10 thẻ ghi nhớ hôm nay.</string>
+
+    <!-- Flashcard Audio Settings -->
+    <string name="flashcard_audio">Âm thanh thẻ ghi nhớ</string>
+    <string name="flashcard_audio_desc">Bật hoặc tắt phát âm thanh cho thẻ ghi nhớ</string>
+    <string name="mute_audio">Tắt âm thanh</string>
+    <string name="playback_speed">Tốc độ phát</string>
+    <string name="playback_speed_desc">Điều chỉnh tốc độ phát giọng nói</string>
+    <string name="playback_speed_slow">Chậm</string>
+    <string name="playback_speed_normal">Bình thường</string>
+    <string name="playback_speed_fast">Nhanh</string>
 </resources>
 
